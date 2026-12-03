@@ -5311,3 +5311,5 @@ html:not(#_):not(#_)[data-ly-card="boxed"] .pcard .pw.pw--go { width: 36px !impo
 html:not(#_):not(#_)[data-ly-card="boxed"] .pcard .pw.pw--go::before { content: ""; width: 18px; height: 18px; background: currentColor;
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;
           mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat; }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard .pw.pw--go { justify-content: center !important; align-content: center !important; }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard .pw.pw--go::before { position: absolute; inset: 0; margin: auto; }
