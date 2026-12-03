@@ -5302,3 +5302,6 @@ html:not(#_):not(#_) .pcard .callout--offer { background: #FFE1EA !important; }
 html:not(#_):not(#_) .pcard .callout--limited { background: #E5E9F3 !important; }
 html:not(#_):not(#_) .pcard .callout--fast { background: #FFF1C9 !important; }
 html:not(#_):not(#_) .pcard .pcard__badge:not(.callout) { background: #FFE1EA !important; }
+
+/* Section eyebrows: deep sky box, white text */
+html:not(#_) :is(.section-head .eyebrow, .home-about .eyebrow, .abx-head .abx-eyebrow) { background: var(--sky-ink); color: #fff !important; border-radius: 6px; padding: 5px 12px 6px; }
