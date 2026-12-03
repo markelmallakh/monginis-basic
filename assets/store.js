@@ -4897,7 +4897,6 @@ window.OB_STORE = {
   "banners": [
     "images/banners/banner-1.png",
     "images/banners/banner-2.png",
-    "images/banners/banner-3.jpg",
     "images/banners/banner-4.png",
     "images/banners/banner-5.png",
     "images/banners/banner-6.png"

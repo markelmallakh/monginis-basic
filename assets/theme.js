@@ -26,7 +26,7 @@
   };
 
   // Basic — neutral free template: no brand colours, fonts, stickers or customise panel
-  var DEFAULT = {"preset": "brand", "brand": "#E0185E", "accent": "#1B2A4A", "mode": "light", "radius": "round", "fontEn": "poppins", "fontAr": "tajawal", "fontEyebrow": "body", "nav": "mega", "hero": "product", "card": "boxed", "filters": "chips", "cats": "circles", "about": "basic", "nutrition": "label", "dots": "numbers", "flash": "off", "overlay": "off", "stickers": "off", "claims": "off", "panel": "off", "floaties": "off", "promos": "off", "features": "off", "story": "off", "brandicons": "off"};
+  var DEFAULT = {"preset": "brand", "brand": "#E0185E", "accent": "#1B2A4A", "mode": "light", "radius": "round", "fontEn": "poppins", "fontAr": "tajawal", "fontEyebrow": "body", "nav": "mega", "hero": "peek", "card": "boxed", "filters": "chips", "cats": "circles", "about": "basic", "nutrition": "label", "dots": "numbers", "flash": "off", "overlay": "off", "stickers": "off", "claims": "off", "panel": "off", "floaties": "off", "promos": "off", "features": "off", "story": "off", "brandicons": "off"};
   var LAYOUTS = {
     nav:     [["classic", "Classic"], ["mega", "All-products menu"], ["inline", "Inline categories"], ["centered", "Centered logo"]],
     hero:    [["full", "Full width"], ["peek", "Center + peek"], ["product", "3D product"], ["split", "Banner + 2 side"], ["stacked", "Full + 2 below"], ["pop", "Brand pop"]],
