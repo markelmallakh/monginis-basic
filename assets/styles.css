@@ -5272,3 +5272,33 @@ html:not(#_) .hero-peek .slider-arrow--next { right: calc(6vw - 24px); }
 /* Home categories: two rows only (rest behind "View all categories") */
 html:not(#_) [data-cats-v="circles"] > .cat:nth-child(n+13) { display: none; }
 @media (max-width: 899px) { html:not(#_) [data-cats-v="circles"] > .cat:nth-child(n+7) { display: none; } }
+
+/* Compact card, tighter: name hugs its text, price sits on the bottom line next to the "+" */
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard { padding-bottom: 10px; }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard__body { gap: 2px; padding-top: 8px; }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard__name { min-height: 0; }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard__price { margin-top: auto; min-height: 36px; padding-top: 4px; }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard .pw { bottom: 10px !important; right: 10px !important; }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard .pw__add { width: 36px !important; height: 36px !important; min-height: 36px !important; }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard:has(.pw__counter:not([hidden])) { padding-bottom: 52px; }
+/* in-cart counter shares the price line on wider cards, so rows stay short */
+@media (min-width: 700px) {
+  html:not(#_):not(#_)[data-ly-card="boxed"] .pcard:has(.pw__counter:not([hidden])) { padding-bottom: 10px; }
+  html:not(#_):not(#_)[data-ly-card="boxed"] .pcard:has(.pw__counter:not([hidden])) .pw { left: auto !important; }
+  html:not(#_):not(#_)[data-ly-card="boxed"] .pcard:has(.pw__counter:not([hidden])) .pw__counter { width: auto; height: 36px; gap: 2px; padding: 0 2px; }
+  html:not(#_):not(#_)[data-ly-card="boxed"] .pcard:has(.pw__counter:not([hidden])) .pw__counter :is(button) { width: 30px; height: 30px; }
+  html:not(#_):not(#_)[data-ly-card="boxed"] .pcard:has(.pw__counter:not([hidden])) .pcard__price { padding-right: 112px; }
+}
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard .pw { height: auto !important; }
+
+/* Badges: soft light tints, dark text, inset in the photo with rounded corners matching the card */
+html:not(#_):not(#_) .pcard .pcard__badge, html:not(#_):not(#_) .pcard .pcard__badge.callout {
+  top: 16px !important; left: 16px !important; border-radius: 10px !important; border: 0 !important;
+  padding: 6px 12px !important; font-size: 12px; font-weight: 700; letter-spacing: .01em; color: var(--ink) !important;
+  box-shadow: 0 2px 8px -3px color-mix(in srgb, var(--ink) 25%, transparent);
+}
+html:not(#_):not(#_) .pcard .callout--new { background: #DDF1FB !important; }
+html:not(#_):not(#_) .pcard .callout--offer { background: #FFE1EA !important; }
+html:not(#_):not(#_) .pcard .callout--limited { background: #E5E9F3 !important; }
+html:not(#_):not(#_) .pcard .callout--fast { background: #FFF1C9 !important; }
+html:not(#_):not(#_) .pcard .pcard__badge:not(.callout) { background: #FFE1EA !important; }
