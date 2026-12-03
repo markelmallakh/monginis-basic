@@ -137,7 +137,7 @@
     { name: "Gold", from: 2500, perk: "1.5× points + free delivery" },
     { name: "Platinum", from: 5000, perk: "2× points + gifts" }
   ];
-  var USER = { first: "Nour", last: "Sharma", email: "priya.sharma@example.com", phone: "9876543210", birthday: "1995-01-01" };
+  var USER = { first: "Nour", last: "Hassan", email: "nour.hassan@example.com", phone: "9876543210", birthday: "1995-01-01" };
 
   /* ---- Store data: assets/store.js (OrderBase Generator) ---- */
   // Demo content (orders, demo cart, favourites, thank-you page) only ever uses products with real photos,
