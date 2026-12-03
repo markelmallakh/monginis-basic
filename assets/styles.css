@@ -5157,10 +5157,9 @@ body { background: #FFFBF7; }
 /* Tag-style labels, like the pink/blue word boxes in Monginis posts */
 .eyebrow, .abx-eyebrow {
   display: inline-block; background: var(--brand); color: #fff !important; opacity: 1 !important;
-  padding: 4px 12px 5px; border-radius: 6px; font-weight: 700; letter-spacing: 0; line-height: 1.3;
-  transform: rotate(-2deg); transform-origin: left center;
+  padding: 4px 12px 5px; border-radius: 3px; font-weight: 700; letter-spacing: 0; line-height: 1.3;
 }
-.section-head .eyebrow, .home-about .eyebrow, .abx-head .abx-eyebrow { background: var(--sky); color: var(--ink) !important; transform: rotate(1.5deg); }
+.section-head .eyebrow, .home-about .eyebrow, .abx-head .abx-eyebrow { background: var(--sky); color: var(--ink) !important; }
 
 /* Top bar in sky blue */
 html:not(#_):not(#_) body .topbar { background: var(--sky) !important; color: var(--ink) !important; }
@@ -5225,3 +5224,23 @@ html:not(#_):not(#_)[data-ly-card="boxed"] .pcard .pw--go { background: var(--sk
 html:not(#_):not(#_)[data-ly-card="boxed"] .pcard:has(.pw__counter:not([hidden])) { padding-bottom: 56px; }
 html:not(#_):not(#_)[data-ly-card="boxed"] .pcard:has(.pw__counter:not([hidden])) .pw { left: 12px !important; }
 html:not(#_):not(#_)[data-ly-card="boxed"] .pcard:has(.pw__counter:not([hidden])) .pw__counter { width: 100%; justify-content: space-between; box-shadow: 0 0 0 1.5px var(--line); }
+
+/* Monginis callouts: flat "word box" ribbons on the photo edge (like the boxes in their posts), no rotation */
+html:not(#_):not(#_) .pcard .pcard__badge.callout, html:not(#_):not(#_)[data-ly-card="boxed"] .pcard__badge {
+  top: 18px; left: 8px; right: auto; height: auto; line-height: 1.2; padding: 5px 10px 5px 9px; gap: 0;
+  border-radius: 0 4px 4px 0; transform: none !important; box-shadow: none;
+  font-family: var(--font-body); font-size: 11.5px; font-weight: 700; letter-spacing: 0; text-transform: none;
+}
+html:not(#_):not(#_) .pcard .pcard__badge.callout .i { display: none; }
+html:not(#_):not(#_) .pcard:hover .callout { transform: none !important; }
+html:not(#_):not(#_) .pcard .callout--new { background: var(--sky) !important; color: var(--ink) !important; }
+html:not(#_):not(#_) .pcard .callout--offer { background: var(--brand) !important; color: #fff !important; }
+html:not(#_):not(#_) .pcard .callout--limited { background: var(--ink) !important; color: #fff !important; }
+html:not(#_):not(#_) .pcard .callout--fast { background: #FFE8A3 !important; color: var(--ink) !important; }
+html:not(#_):not(#_) .pcard .pcard__badge:not(.callout) { background: var(--brand); color: #fff; }
+
+/* Hero chips become square word boxes too */
+html:not(#_) body .hero-3d__chip { border-radius: 6px; }
+html:not(#_) body .hero-3d__chip--a { background: var(--sky); color: var(--ink); }
+html:not(#_) body .hero-3d__chip--a .i { color: var(--ink); }
+html:not(#_) body .hero-3d__chip--c { background: #fff; color: var(--ink); }
