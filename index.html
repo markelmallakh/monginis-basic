@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home — Monginis</title>
+  <meta name="description" content="Monginis has been baking cakes and treats in India since 1956.">
+  <meta name="theme-color" content="#E5087E">
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+  <script src="assets/theme.js"></script>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script defer src="assets/store.js"></script>
+  <script defer src="assets/app.js"></script>
+  <script defer src="assets/store-media.js"></script>
+</head>
+<body data-page="home">
+<div id="site-header"></div>
+<main>
+<div class="floaties" aria-hidden="true">
+  <img class="floaty floaty--0" src="assets/floaties/strawberry.svg" alt="" style="left:2.5%;top:150px;--s:86px;--speed:0.34;--rot:-18deg">
+  <img class="floaty floaty--1" src="assets/floaties/chocolate.svg" alt="" style="right:2%;top:110px;--s:70px;--speed:0.22;--rot:24deg">
+  <img class="floaty floaty--2" src="assets/floaties/pistachio.svg" alt="" style="left:41%;top:640px;--s:58px;--speed:0.52;--rot:12deg">
+  <img class="floaty floaty--0" src="assets/floaties/blackberry.svg" alt="" style="right:5%;top:700px;--s:66px;--speed:0.3;--rot:-10deg">
+  <img class="floaty floaty--1" src="assets/floaties/chocolate.svg" alt="" style="left:1.5%;top:980px;--s:60px;--speed:0.44;--rot:-30deg">
+  <img class="floaty floaty--2" src="assets/floaties/strawberry.svg" alt="" style="right:2.5%;top:1320px;--s:74px;--speed:0.26;--rot:16deg">
+  <img class="floaty floaty--0" src="assets/floaties/pistachio.svg" alt="" style="left:3%;top:1700px;--s:56px;--speed:0.36;--rot:-22deg">
+  <img class="floaty floaty--1" src="assets/floaties/blackberry.svg" alt="" style="right:3%;top:2050px;--s:62px;--speed:0.4;--rot:20deg">
+  <img class="floaty floaty--2" src="assets/floaties/chocolate.svg" alt="" style="right:4%;top:2500px;--s:64px;--speed:0.3;--rot:-14deg">
+  <img class="floaty floaty--0" src="assets/floaties/strawberry.svg" alt="" style="left:2.5%;top:2800px;--s:70px;--speed:0.38;--rot:10deg">
+</div>
+<section class="hero hero-v" data-hero-v="full" data-slider="fade" aria-roledescription="carousel" aria-label="Featured">
+  <div class="hero__slides">
+    <div class="hero__slide is-active" role="group" aria-roledescription="slide" data-slide>
+      <div class="hero__bg"><div data-ph="Campaign image 1920×800" data-ar="auto" class="ph--dark ph--flat"></div></div>
+      <div class="container hero__content">
+        <span class="eyebrow">Since 1956</span>
+        <h1>Bring home a box of happiness.</h1>
+        <p class="lead">Fresh cream cakes and treats, delivered the same day. Free delivery over ₹399.</p>
+        <div class="row wrap"><a href="shop.html?cat=cakes" class="btn btn--light btn--lg">Shop now <span data-i="arrow" class="i-18"></span></a></div>
+      </div>
+    </div>
+    <div class="hero__slide" role="group" aria-roledescription="slide" data-slide>
+      <div class="hero__bg"><div data-ph="Sale banner 1920×800" data-ar="auto" class="ph--dark ph--flat"></div></div>
+      <div class="container hero__content">
+        <span class="eyebrow">Pastries</span>
+        <h1>The favourites everyone orders.</h1>
+        <p class="lead">Shop the pastries collection. First order? Take 10% off with code <b>WELCOME10</b>.</p>
+        <div class="row wrap"><a href="shop.html?cat=pastries" class="btn btn--light btn--lg">Shop now <span data-i="arrow" class="i-18"></span></a></div>
+      </div>
+    </div>
+    <div class="hero__slide" role="group" aria-roledescription="slide" data-slide>
+      <div class="hero__bg"><div data-ph="Gift guide image 1920×800" data-ar="auto" class="ph--dark ph--flat"></div></div>
+      <div class="container hero__content">
+        <span class="eyebrow">Savouries</span>
+        <h1>Fresh to your door, right on time.</h1>
+        <p class="lead">Free delivery on orders over ₹399. Pay by card, wallet or cash on delivery.</p>
+        <div class="row wrap"><a href="shop.html?cat=savouries" class="btn btn--light btn--lg">Shop now <span data-i="arrow" class="i-18"></span></a></div>
+      </div>
+    </div>
+  </div>
+  <button type="button" class="hero__arrow hero__arrow--prev" data-prev aria-label="Previous slide"><span data-i="left" class="i-24"></span></button>
+  <button type="button" class="hero__arrow hero__arrow--next" data-next aria-label="Next slide"><span data-i="right" class="i-24"></span></button>
+  <div class="container hero__nav"><div class="hero__dots" data-dots></div></div>
+</section>
+<section class="hero-v hero-peek" data-hero-v="peek" data-slider="track" aria-roledescription="carousel" aria-label="Featured">
+  <div class="peek__viewport"><div class="peek__track" data-track>
+    <div class="peek__slide" data-slide>
+      <div class="ov-slide__bg"><div data-ph="Campaign image 1400×620" data-ar="auto" class="ph--dark ph--flat"></div></div>
+      <div class="ov-slide__body"><span class="eyebrow">Since 1956</span><h2>Bring home a box of happiness.</h2><p>Fresh cream cakes and treats, delivered the same day. Free delivery over ₹399.</p><a href="shop.html?cat=cakes" class="btn btn--light btn--lg">Shop now <span data-i="arrow" class="i-18"></span></a></div>
+    </div>
+    <div class="peek__slide is-active" data-slide>
+      <div class="ov-slide__bg"><div data-ph="Sale banner 1400×620" data-ar="auto" class="ph--dark ph--flat"></div></div>
+      <div class="ov-slide__body"><span class="eyebrow">Pastries</span><h2>The favourites everyone orders.</h2><p>Shop the pastries collection. First order? Take 10% off with code <b>WELCOME10</b>.</p><a href="shop.html?cat=pastries" class="btn btn--light btn--lg">Shop now <span data-i="arrow" class="i-18"></span></a></div>
+    </div>
+    <div class="peek__slide" data-slide>
+      <div class="ov-slide__bg"><div data-ph="Gift guide image 1400×620" data-ar="auto" class="ph--dark ph--flat"></div></div>
+      <div class="ov-slide__body"><span class="eyebrow">Savouries</span><h2>Fresh to your door, right on time.</h2><p>Free delivery on orders over ₹399. Pay by card, wallet or cash on delivery.</p><a href="shop.html?cat=savouries" class="btn btn--light btn--lg">Shop now <span data-i="arrow" class="i-18"></span></a></div>
+    </div>
+    <div class="peek__slide" data-slide>
+      <div class="ov-slide__bg"><div data-ph="New arrivals image 1400×620" data-ar="auto" class="ph--dark ph--flat"></div></div>
+      <div class="ov-slide__body"><span class="eyebrow">Just landed</span><h2>Shop Cakes</h2><p>The latest from Monginis, picked for you.</p><a href="shop.html?cat=cakes" class="btn btn--light btn--lg">Shop now <span data-i="arrow" class="i-18"></span></a></div>
+    </div>
+    <div class="peek__slide" data-slide>
+      <div class="ov-slide__bg"><div data-ph="Delivery image 1400×620" data-ar="auto" class="ph--dark ph--flat"></div></div>
+      <div class="ov-slide__body"><span class="eyebrow">Free delivery</span><h2>Free delivery on orders over ₹399.</h2><p>Same-day in your city when you order before 4 PM.</p><a href="shop.html?cat=snacks-box" class="btn btn--light btn--lg">Shop now <span data-i="arrow" class="i-18"></span></a></div>
+    </div>
+  </div></div>
+  <button type="button" class="slider-arrow slider-arrow--prev" data-prev aria-label="Previous slide"><span data-i="left" class="i-24"></span></button>
+  <button type="button" class="slider-arrow slider-arrow--next" data-next aria-label="Next slide"><span data-i="right" class="i-24"></span></button>
+  <div class="slider-dots slider-dots--ink" data-dots></div>
+</section>
+<section class="hero-v hero-3d" data-hero-v="product" data-slider="fade" aria-roledescription="carousel" aria-label="Featured product">
+  <div class="container hero-3d__grid">
+    <div class="hero-3d__copy">
+      <div class="hero-3d__text is-active" data-slide><span class="eyebrow">Cakes</span><h1>Fresh Cream Black Forest Cake</h1><p class="lead">Chocolate, cream &amp; cherries, the ultimate power trio!</p><div class="row wrap"><a href="shop.html?cat=cakes" class="btn btn--primary btn--lg">Shop now <span data-i="arrow" class="i-18"></span></a><a href="product.html?id=p01" class="btn btn--secondary btn--lg">View product</a></div></div>
+      <div class="hero-3d__text" data-slide><span class="eyebrow">Cakes</span><h1>Special Designer Choco Ball Round</h1><p class="lead">Order Special Designer Choco Round Cake Online</p><div class="row wrap"><a href="shop.html?cat=cakes" class="btn btn--primary btn--lg">Shop now <span data-i="arrow" class="i-18"></span></a><a href="product.html?id=p11" class="btn btn--secondary btn--lg">View product</a></div></div>
+      <div class="hero-3d__text" data-slide><span class="eyebrow">Cakes</span><h1>Special Designer Choco Bite Heart</h1><p class="lead">Special Designer Dutch Choco Heart</p><div class="row wrap"><a href="shop.html?cat=cakes" class="btn btn--primary btn--lg">Shop now <span data-i="arrow" class="i-18"></span></a><a href="product.html?id=p03" class="btn btn--secondary btn--lg">View product</a></div></div>
+      <div class="hero-3d__nav"><div class="slider-dots slider-dots--ink" data-dots></div><div class="row" style="gap:8px"><button type="button" class="slider-arrow slider-arrow--inline" data-prev aria-label="Previous"><span data-i="left" class="i-18"></span></button><button type="button" class="slider-arrow slider-arrow--inline" data-next aria-label="Next"><span data-i="right" class="i-18"></span></button></div></div>
+    </div>
+    <div class="hero-3d__stage" data-tilt>
+      <div class="hero-3d__ring"></div><div class="hero-3d__ring hero-3d__ring--2"></div>
+      <div class="hero-3d__product is-active" data-slide><div data-ph="Product cut-out 900×900" data-ar="1 / 1" data-icon="box"></div></div>
+      <div class="hero-3d__product" data-slide><div data-ph="Seasonal product 900×900" data-ar="1 / 1" data-icon="box"></div></div>
+      <div class="hero-3d__product" data-slide><div data-ph="Gift box 900×900" data-ar="1 / 1" data-icon="box"></div></div>
+      <div class="hero-3d__shadow"></div>
+      <span class="hero-3d__chip hero-3d__chip--a"><span data-i="star" class="i-16"></span>4.6 · 89 reviews</span>
+      <span class="hero-3d__chip hero-3d__chip--b"><small>From</small><b>₹ 950</b></span>
+      <span class="hero-3d__chip hero-3d__chip--c"><span data-i="truck" class="i-16"></span>Same-day delivery</span>
+    </div>
+  </div>
+</section>
+<section class="hero-v hero-split" data-hero-v="split" aria-label="Featured">
+  <div class="container hero-split__grid">
+    <div class="hero-split__main" data-slider="fade" aria-roledescription="carousel">
+      <div class="ov-slide is-active" data-slide>
+        <div class="ov-slide__bg"><div data-ph="Campaign image 1200×720" data-ar="auto" class="ph--dark ph--flat"></div></div>
+        <div class="ov-slide__body"><span class="eyebrow">Since 1956</span><h2>Bring home a box of happiness.</h2><p>Fresh cream cakes and treats, delivered the same day. Free delivery over ₹399.</p><a href="shop.html?cat=cakes" class="btn btn--light btn--lg">Shop now <span data-i="arrow" class="i-18"></span></a></div>
+      </div>
+      <div class="ov-slide" data-slide>
+        <div class="ov-slide__bg"><div data-ph="Sale banner 1200×720" data-ar="auto" class="ph--dark ph--flat"></div></div>
+        <div class="ov-slide__body"><span class="eyebrow">Pastries</span><h2>The favourites everyone orders.</h2><p>Shop the pastries collection. First order? Take 10% off with code <b>WELCOME10</b>.</p><a href="shop.html?cat=pastries" class="btn btn--light btn--lg">Shop now <span data-i="arrow" class="i-18"></span></a></div>
+      </div>
+      <div class="ov-slide" data-slide>
+        <div class="ov-slide__bg"><div data-ph="Gift guide image 1200×720" data-ar="auto" class="ph--dark ph--flat"></div></div>
+        <div class="ov-slide__body"><span class="eyebrow">Savouries</span><h2>Fresh to your door, right on time.</h2><p>Free delivery on orders over ₹399. Pay by card, wallet or cash on delivery.</p><a href="shop.html?cat=savouries" class="btn btn--light btn--lg">Shop now <span data-i="arrow" class="i-18"></span></a></div>
+      </div>
+      <button type="button" class="slider-arrow slider-arrow--prev" data-prev aria-label="Previous slide"><span data-i="left" class="i-24"></span></button>
+  <button type="button" class="slider-arrow slider-arrow--next" data-next aria-label="Next slide"><span data-i="right" class="i-24"></span></button>
+      <div class="slider-dots" data-dots></div>
+    </div>
+    <a class="promo-tile " href="shop.html?cat=customized-cake"><div data-ph="Promo 600×340" data-ar="auto" class="ph--dark ph--flat"></div><div class="promo-tile__body"><span class="eyebrow" style="color:inherit;opacity:.85">Customized cakes</span><h3>Your idea, on a cake.</h3><span class="btn btn--light btn--sm">Shop now <span data-i="arrow" class="i-16"></span></span></div></a>
+    <a class="promo-tile promo-tile--accent" href="shop.html?cat=pastries"><div data-ph="Promo 600×340" data-ar="auto" class="ph--dark ph--flat"></div><div class="promo-tile__body"><span class="eyebrow" style="color:inherit;opacity:.85">Pastries</span><h3>A treat for every day.</h3><span class="btn btn--light btn--sm">Shop now <span data-i="arrow" class="i-16"></span></span></div></a>
+  </div>
+</section>
+<section class="hero-v hero-stacked" data-hero-v="stacked" aria-label="Featured">
+  <div class="hero-stacked__main" data-slider="fade" aria-roledescription="carousel">
+      <div class="ov-slide is-active" data-slide>
+        <div class="ov-slide__bg"><div data-ph="Campaign image 1920×640" data-ar="auto" class="ph--dark ph--flat"></div></div>
+        <div class="ov-slide__body"><span class="eyebrow">Since 1956</span><h1>Bring home a box of happiness.</h1><p>Fresh cream cakes and treats, delivered the same day. Free delivery over ₹399.</p><a href="shop.html?cat=cakes" class="btn btn--light btn--lg">Shop now <span data-i="arrow" class="i-18"></span></a></div>
+      </div>
+      <div class="ov-slide" data-slide>
+        <div class="ov-slide__bg"><div data-ph="Sale banner 1920×640" data-ar="auto" class="ph--dark ph--flat"></div></div>
+        <div class="ov-slide__body"><span class="eyebrow">Pastries</span><h1>The favourites everyone orders.</h1><p>Shop the pastries collection. First order? Take 10% off with code <b>WELCOME10</b>.</p><a href="shop.html?cat=pastries" class="btn btn--light btn--lg">Shop now <span data-i="arrow" class="i-18"></span></a></div>
+      </div>
+      <div class="ov-slide" data-slide>
+        <div class="ov-slide__bg"><div data-ph="Gift guide image 1920×640" data-ar="auto" class="ph--dark ph--flat"></div></div>
+        <div class="ov-slide__body"><span class="eyebrow">Savouries</span><h1>Fresh to your door, right on time.</h1><p>Free delivery on orders over ₹399. Pay by card, wallet or cash on delivery.</p><a href="shop.html?cat=savouries" class="btn btn--light btn--lg">Shop now <span data-i="arrow" class="i-18"></span></a></div>
+      </div>
+    <button type="button" class="slider-arrow slider-arrow--prev" data-prev aria-label="Previous slide"><span data-i="left" class="i-24"></span></button>
+  <button type="button" class="slider-arrow slider-arrow--next" data-next aria-label="Next slide"><span data-i="right" class="i-24"></span></button>
+    <div class="container slider-nav"><div class="slider-dots" data-dots></div></div>
+  </div>
+  <div class="container hero-stacked__row">
+    <a class="promo-tile " href="shop.html?cat=chocolate"><div data-ph="Promo 900×420" data-ar="auto" class="ph--dark ph--flat"></div><div class="promo-tile__body"><span class="eyebrow" style="color:inherit;opacity:.85">Chocolate</span><h3>Discover Chocolate</h3><span class="btn btn--light btn--sm">Shop now <span data-i="arrow" class="i-16"></span></span></div></a>
+    <a class="promo-tile promo-tile--accent" href="shop.html?cat=customized-cake"><div data-ph="Promo 900×420" data-ar="auto" class="ph--dark ph--flat"></div><div class="promo-tile__body"><span class="eyebrow" style="color:inherit;opacity:.85">Customized Cake</span><h3>Shop Customized Cake</h3><span class="btn btn--light btn--sm">Shop now <span data-i="arrow" class="i-16"></span></span></div></a>
+  </div>
+</section>
+<section class="hero-v hero-pop" data-hero-v="pop" data-slider="fade" aria-roledescription="carousel" aria-label="Featured">
+  <div class="wave" aria-hidden="true"></div>
+  <div class="container hero-pop__grid">
+    <!--pop-slides-->
+    <div class="hero-pop__copies">
+      <div class="hero-pop__copy is-active" data-slide>
+        <span class="eyebrow">Since 1956</span>
+        <h1>Bring home a box of happiness.</h1>
+        <p class="lead">Monginis has been baking cakes and treats in India since 1956.</p>
+        <div class="row wrap"><a href="shop.html" class="btn btn--pop btn--lg">Shop now <span data-i="arrow" class="i-18"></span></a></div>
+      </div>
+    </div>
+    <div class="hero-pop__stages">
+      <div class="hero-pop__stage is-active" data-slide aria-hidden="true">
+        <a class="hero-pop__item hero-pop__item--1" href="product.html?id=p01" tabindex="-1"><div data-ph="Product cut-out" data-ar="1 / 1" class="ph--flat"></div></a>
+        <a class="hero-pop__item hero-pop__item--2" href="product.html?id=p04" tabindex="-1"><div data-ph="Product cut-out" data-ar="1 / 1" class="ph--flat"></div></a>
+        <a class="hero-pop__item hero-pop__item--3" href="product.html?id=p05" tabindex="-1"><div data-ph="Product cut-out" data-ar="1 / 1" class="ph--flat"></div></a>
+        <span class="hero-pop__shadow"></span>
+      </div>
+    </div>
+    <!--/pop-slides-->
+      </div>
+  <div class="container hero-stacked__row hero-pop__row">
+    <a class="promo-tile " href="shop.html?cat=chocolate"><div data-ph="Promo 900×420" data-ar="auto" class="ph--dark ph--flat"></div><div class="promo-tile__body"><span class="eyebrow" style="color:inherit;opacity:.85">Chocolate</span><h3>Discover Chocolate</h3><span class="btn btn--light btn--sm">Shop now <span data-i="arrow" class="i-16"></span></span></div></a>
+    <a class="promo-tile promo-tile--accent" href="shop.html?cat=customized-cake"><div data-ph="Promo 900×420" data-ar="auto" class="ph--dark ph--flat"></div><div class="promo-tile__body"><span class="eyebrow" style="color:inherit;opacity:.85">Customized Cake</span><h3>Shop Customized Cake</h3><span class="btn btn--light btn--sm">Shop now <span data-i="arrow" class="i-16"></span></span></div></a>
+  </div>
+</section>
+<section class="highlights" aria-label="Why shop with us">
+  <div class="container highlights__grid">
+    <div class="highlight"><span class="highlight__icon"><span data-i="truck" class="i-24"></span></span><span><b>Fast delivery</b><small>Same-day in your city</small></span></div>
+    <div class="highlight"><span class="highlight__icon"><span data-i="shield" class="i-24"></span></span><span><b>Secure payment</b><small>Card, wallet or cash</small></span></div>
+    <div class="highlight"><span class="highlight__icon"><span data-i="coins" class="i-24"></span></span><span><b>Earn rewards</b><small>Points on every order</small></span></div>
+    <div class="highlight"><span class="highlight__icon"><span data-i="gift" class="i-24"></span></span><span><b>Send a gift</b><small>Wrapped, with your note</small></span></div>
+  </div>
+</section>
+
+<section class="section--tight" id="cats">
+  <div class="container">
+    <div class="section-head"><div><h2>Shop by category</h2></div><div class="row" style="gap:12px"><div class="rail-nav cats-v" data-cats-v="slider"><button data-rail-prev="#cats-rail" aria-label="Previous"><span data-i="left" class="i-18"></span></button><button data-rail-next="#cats-rail" aria-label="Next"><span data-i="right" class="i-18"></span></button></div><a class="link" href="shop.html">View all</a></div></div>
+    <div class="cats cats-v" data-cats data-cats-v="circles"></div>
+    <div class="cats-grid cats-v" data-cats-grid data-cats-v="grid"></div>
+    <div class="cats-rail cats-v" id="cats-rail" data-cats-rail data-cats-v="slider"></div>
+    <div class="cats-tiles cats-v" data-cats-tiles data-cats-v="tiles"></div>
+    <div class="cats-more"><a class="btn btn--pop btn--pop-light" href="categories.html">View all categories <span data-i="arrow" class="i-18"></span></a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div><span class="eyebrow">Our picks</span><h2>Trending products</h2></div>
+      <div class="tabs" data-tabs>
+        <button class="chip is-active" data-tab="s-new">New Arrivals</button>
+        <button class="chip" data-tab="s-best">Best Selling</button>
+        <button class="chip" data-tab="s-rec">Recommended for you</button>
+      </div>
+    </div>
+    <div><div class="grid g-4" data-shelf="s-new" data-limit="8" data-tab-grid></div></div>
+  </div>
+</section>
+
+<section class="home-about" aria-label="About us">
+  <div class="container home-about__inner">
+    <figure class="home-about__media"><img src="images/brand/brand-1.jpg" alt="Monginis fresh cream black forest cake" loading="lazy" decoding="async"></figure>
+    <div class="home-about__copy">
+      <span class="eyebrow">About us</span>
+      <h2>Part of every celebration since 1956.</h2>
+      <p>Monginis started as one small shop in Fort, Mumbai. Today it bakes cakes, pastries and savouries for over a thousand shops across India, with the same love and real ingredients.</p>
+      <dl class="home-about__stats">
+        <div><dt>1956</dt><dd>Baking since</dd></div>
+        <div><dt>1,000+</dt><dd>Shops across India</dd></div>
+        <div><dt>200+</dt><dd>Cakes and treats</dd></div>
+      </dl>
+      <a class="btn btn--secondary" href="about.html">Read our story <span data-i="arrow" class="i-16"></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="home-branches" aria-label="Where we deliver">
+  <div class="container">
+    <div class="section-head home-branches__head">
+      <div><span class="eyebrow">Near you</span><h2>Where we deliver</h2></div>
+    </div>
+    <div class="home-branches__grid">
+      <article class="home-branch">
+        <span class="home-branch__ico"><span data-i="pin" class="i-20"></span></span>
+        <div class="home-branch__body">
+          <b>Mumbai</b>
+          <span class="home-branch__city">Mumbai · Maharashtra</span>
+          <p>Same-day delivery and Monginis shops across Mumbai.</p>
+        </div>
+      </article>
+      <article class="home-branch">
+        <span class="home-branch__ico"><span data-i="pin" class="i-20"></span></span>
+        <div class="home-branch__body">
+          <b>Delhi</b>
+          <span class="home-branch__city">Delhi · Delhi</span>
+          <p>Same-day delivery and Monginis shops across Delhi.</p>
+        </div>
+      </article>
+      <article class="home-branch">
+        <span class="home-branch__ico"><span data-i="pin" class="i-20"></span></span>
+        <div class="home-branch__body">
+          <b>Pune</b>
+          <span class="home-branch__city">Pune · Maharashtra</span>
+          <p>Same-day delivery and Monginis shops across Pune.</p>
+        </div>
+      </article>
+    </div>
+    <div class="home-branches__cta"><a class="btn btn--secondary btn--lg" href="branches.html">See all cities</a></div>
+  </div>
+</section>
+
+<section class="section--tight promo-band-sec">
+  <div class="container promo-band">
+    <a class="promo-tile" href="shop.html?cat=savouries"><div data-ph="-" class="ph--dark"></div><div class="promo-tile__body"><span class="pill" style="background:var(--accent);color:var(--on-accent)">Up to 30% off</span><h3>The favourites everyone orders.</h3><span class="btn btn--accent btn--sm">Shop the offer</span></div></a>
+    <a class="promo-tile promo-tile--light" href="shop.html?cat=chocolate"><div data-ph="-"></div><div class="promo-tile__body"><span class="pill pill--brand">Seasonal</span><h3>New at Monginis</h3><span class="btn btn--primary btn--sm">Discover</span></div></a>
+  </div>
+</section>
+
+<section class="claims" aria-label="What makes us different">
+  <div class="claims__row" data-claims><span>Fresh every day</span><span>Free delivery</span><span>Small batches</span><span>Made by hand</span><span>Gift ready</span><span>Easy returns</span><span>Secure checkout</span><span>Same-day delivery</span></div>
+  <div class="claims__row claims__row--rev" data-claims><span>Small batches</span><span>Gift ready</span><span>Fresh every day</span><span>Secure checkout</span><span>Made by hand</span><span>Free delivery</span><span>Same-day delivery</span><span>Easy returns</span></div>
+</section>
+<section class="story" data-story aria-label="About us">
+  <div class="story__pin">
+    <div class="story__bgword" aria-hidden="true" data-story-word></div>
+    <div class="story__track" data-story-track></div>
+    <div class="story__progress" aria-hidden="true"><span data-story-bar></span></div>
+  </div>
+</section>
+
+<section class="section" data-viewed-sec>
+  <div class="container">
+    <div class="section-head"><div><span class="eyebrow">Pick up where you left off</span><h2>Recently viewed</h2></div>
+      <div class="rail-nav"><button data-rail-prev="#rail-new" aria-label="Previous"><span data-i="left" class="i-18"></span></button><button data-rail-next="#rail-new" aria-label="Next"><span data-i="right" class="i-18"></span></button></div></div>
+    <div class="rail" id="rail-new" data-shelf="viewed" data-limit="8"></div>
+  </div>
+</section>
+
+<section class="section section--surface features-sec">
+  <div class="container features">
+    <div class="feature"><span class="feature__icon"><span data-i="truck"></span></span><div><h4>Delivery or pickup</h4><p>Get it delivered, or collect from your nearest branch.</p></div></div>
+    <div class="feature"><span class="feature__icon"><span data-i="calendar"></span></span><div><h4>Schedule for later</h4><p>Pick the day and time slot that suits you.</p></div></div>
+    <div class="feature"><span class="feature__icon"><span data-i="gift"></span></span><div><h4>Send as a gift</h4><p>Prices hidden, delivered to the recipient.</p></div></div>
+    <div class="feature"><span class="feature__icon"><span data-i="coins"></span></span><div><h4>Earn points</h4><p>Every order earns points you can turn into wallet credit.</p></div></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><div><span class="eyebrow">Reviews</span><h2>What customers say</h2></div></div>
+    <div class="grid g-3" data-reviews>
+      <div class="review"><span class="stars"><span data-i="star"></span><span data-i="star"></span><span data-i="star"></span><span data-i="star"></span><span data-i="star"></span></span><p>“A customer review goes here. Keep it short, specific and real — two or three sentences work best.”</p><div class="review__who"><div data-ph="-" class="ph--round"></div><div><b>Customer name</b><div class="muted" style="font-size:13px">Verified buyer</div></div></div></div>
+      <div class="review"><span class="stars"><span data-i="star"></span><span data-i="star"></span><span data-i="star"></span><span data-i="star"></span><span data-i="star"></span></span><p>“Another testimonial about delivery speed, packaging or product quality. Real names build trust.”</p><div class="review__who"><div data-ph="-" class="ph--round"></div><div><b>Customer name</b><div class="muted" style="font-size:13px">Verified buyer</div></div></div></div>
+      <div class="review"><span class="stars"><span data-i="star"></span><span data-i="star"></span><span data-i="star"></span><span data-i="star"></span><span data-i="star"></span></span><p>“A third review. Swap these with reviews pulled from your platform or Google reviews.”</p><div class="review__who"><div data-ph="-" class="ph--round"></div><div><b>Customer name</b><div class="muted" style="font-size:13px">Verified buyer</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section home-blog">
+  <div class="container">
+    <div class="section-head"><div><span class="eyebrow">From the blog</span><h2>Latest stories</h2></div><a class="link" href="blog.html">All articles</a></div>
+    <div class="grid g-3" style="gap:32px 24px">
+      <a class="post-card" href="blog-post.html?id=winter-gift-guide"><div data-ph="Article image 1200×800" data-ar="3 / 2"></div><div class="post-meta"><span class="pill pill--brand">Guides</span><span>Nov 24, 2026</span><span>·</span><span>6 min read</span></div><h3>The winter gift guide: 12 ideas for everyone on your list</h3><p>From small thank-yous to the big showstoppers, here’s how to pick a gift that feels personal without overthinking it.</p><span class="link post-card__more">Read more <span data-i="arrow" class="i-16"></span></span></a>
+      <a class="post-card" href="blog-post.html?id=behind-the-counter"><div data-ph="Article image 1200×800" data-ar="3 / 2"></div><div class="post-meta"><span class="pill pill--brand">Our story</span><span>Nov 10, 2026</span><span>·</span><span>4 min read</span></div><h3>Behind the counter: a morning with our team</h3><p>We start before sunrise. A look at the people and the small rituals behind every order that leaves our branches.</p><span class="link post-card__more">Read more <span data-i="arrow" class="i-16"></span></span></a>
+      <a class="post-card" href="blog-post.html?id=hosting-checklist"><div data-ph="Article image 1200×800" data-ar="3 / 2"></div><div class="post-meta"><span class="pill pill--brand">Tips</span><span>Oct 28, 2026</span><span>·</span><span>5 min read</span></div><h3>The stress-free hosting checklist</h3><p>Planning a get-together? Use this checklist to order ahead, schedule delivery and still enjoy your own party.</p><span class="link post-card__more">Read more <span data-i="arrow" class="i-16"></span></span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+<div id="site-footer"></div>
+</body>
+</html>

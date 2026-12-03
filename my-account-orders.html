@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My orders — Monginis</title>
+  <meta name="description" content="Monginis has been baking cakes and treats in India since 1956.">
+  <meta name="theme-color" content="#E5087E">
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+  <script src="assets/theme.js"></script>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script defer blocking="render" src="assets/store.js"></script>
+  <script defer blocking="render" src="assets/app.js"></script>
+  <script defer src="assets/store-media.js"></script>
+<style>@view-transition { navigation: auto; }</style>
+</head>
+<body data-page="account" data-account="orders">
+<div id="site-header"></div>
+<main>
+<div data-account-main>
+  <div class="acct__title"><h1>My orders</h1></div>
+
+<div class="seg seg--lg" data-order-tabs><button type="button" class="is-active" data-f="all">All</button><button type="button" data-f="active">Active</button><button type="button" data-f="delivered">Delivered</button><button type="button" data-f="cancelled">Cancelled</button></div>
+<div class="panel panel--list"><div data-orders-list></div></div>
+
+</div>
+</main>
+<div id="site-footer"></div>
+</body>
+</html>
