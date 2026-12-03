@@ -17,8 +17,8 @@ brand, with a plain look that fits any brand.
 
 | Token | Value |
 |---|---|
-| Primary (`--brand`) | `#E5087E` (buttons, links, focus) |
-| Accent (`--accent`) | `#20124B` |
+| Primary (`--brand`) | `#E0185E` (buttons, links, focus; logo #F92C6A) |
+| Accent (`--accent`) | `#1B2A4A` · secondary sky `#29ABE2` |
 | Fonts | Inter, with IBM Plex Sans Arabic for Arabic |
 | Radius | soft (6 / 10 / 16px) |
 

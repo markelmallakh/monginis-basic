@@ -5200,3 +5200,28 @@ html:not(#_):not(#_) body .header .logo-img { height: 34px; width: auto; }
 html[data-ly-nav="mega"] .header .container.nav > a:nth-child(n+11) { display: none; }
 @media (max-width: 1320px) { html[data-ly-nav="mega"] .header .container.nav > a:nth-child(n+9) { display: none; } }
 @media (max-width: 1100px) { html[data-ly-nav="mega"] .header .container.nav > a:nth-child(n+7) { display: none; } }
+
+/* Compact Monginis product card: photo, 2-line name, price, round "+" button in the corner */
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard { position: relative; padding: 8px 8px 12px; border: 0; border-radius: 20px; background: #fff; box-shadow: 0 1px 0 color-mix(in srgb, var(--ink) 6%, transparent), 0 6px 18px -10px color-mix(in srgb, var(--ink) 30%, transparent); }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard:hover { box-shadow: 0 14px 30px -14px color-mix(in srgb, var(--brand) 45%, transparent); transform: translateY(-2px); }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard__img, html:not(#_):not(#_)[data-ly-card="boxed"] .pcard__img .ph { border-radius: 14px; overflow: hidden; }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard__body { display: flex; flex-direction: column; gap: 4px; padding: 10px 4px 0; min-height: 0; }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard__name { order: 1; font-size: 14px; line-height: 1.3; font-weight: 600; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.6em; }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard__price { order: 2; padding-right: 44px; min-height: 36px; display: flex; align-items: center; }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard__amt b { font-size: 17px; }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard__meta { display: none; }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pw { left: auto; right: 12px; bottom: 12px; }
+html:not(#_):not(#_)[data-ly-card="boxed"] :is(.pw__add, .pw--go) { width: 36px; height: 36px; padding: 0; border-radius: 50% !important; background: var(--brand); color: #fff; border: 0; }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pw--go { background: var(--sky); color: var(--ink); }
+html:not(#_):not(#_)[data-ly-card="boxed"] :is(.pw__add, .pw--go) .pw__label, html:not(#_):not(#_)[data-ly-card="boxed"] .pw--go > span:not(.i) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pw__counter { width: auto; height: 36px; border-radius: 999px; background: #fff; }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard__badge { top: 14px; left: 14px; font-size: 11px; padding: 3px 9px; }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard__fav { top: 14px; right: 14px; width: 32px; height: 32px; }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard .pw { position: absolute !important; left: auto !important; right: 12px !important; bottom: 12px !important; top: auto !important; width: auto !important; margin: 0 !important; z-index: 2; }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard :is(.pw__add, .pw--go) { background: var(--brand) !important; color: #fff !important; box-shadow: 0 6px 14px -6px var(--brand) !important; }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard .pw--go { background: var(--sky) !important; color: var(--ink) !important; }
+@media (min-width: 1200px) { html:not(#_):not(#_)[data-ly-card="boxed"] .grid.g-3:has(> .pcard) { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+/* In the cart: the counter gets its own row under the price */
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard:has(.pw__counter:not([hidden])) { padding-bottom: 56px; }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard:has(.pw__counter:not([hidden])) .pw { left: 12px !important; }
+html:not(#_):not(#_)[data-ly-card="boxed"] .pcard:has(.pw__counter:not([hidden])) .pw__counter { width: 100%; justify-content: space-between; box-shadow: 0 0 0 1.5px var(--line); }
