@@ -14,7 +14,7 @@
   var KEY = "ob-theme-monginis-basic";
 
   var PRESETS = {
-    brand:      { label: "Monginis", brand: "#E5087E", accent: "#20124B" },
+    brand:      { label: "Monginis", brand: "#E0185E", accent: "#1B2A4A" },
     ink:        { label: "Ink & Amber", brand: "#1C1917", accent: "#B45309" },
     teal:       { label: "Teal",       brand: "#0F9B8E", accent: "#E76F51" },
     rose:       { label: "Rose",       brand: "#D22760", accent: "#2A9D8F" },
@@ -26,7 +26,7 @@
   };
 
   // Basic — neutral free template: no brand colours, fonts, stickers or customise panel
-  var DEFAULT = {"preset": "brand", "brand": "#E5087E", "accent": "#20124B", "mode": "light", "radius": "soft", "fontEn": "inter", "fontAr": "plex", "fontEyebrow": "body", "nav": "classic", "hero": "product", "card": "classic", "filters": "sidebar", "cats": "grid", "about": "basic", "nutrition": "label", "dots": "pill", "flash": "off", "overlay": "off", "stickers": "off", "claims": "off", "panel": "off", "floaties": "off", "promos": "off", "features": "off", "story": "off", "brandicons": "off"};
+  var DEFAULT = {"preset": "brand", "brand": "#E0185E", "accent": "#1B2A4A", "mode": "light", "radius": "round", "fontEn": "poppins", "fontAr": "tajawal", "fontEyebrow": "body", "nav": "mega", "hero": "product", "card": "boxed", "filters": "chips", "cats": "circles", "about": "basic", "nutrition": "label", "dots": "numbers", "flash": "off", "overlay": "off", "stickers": "off", "claims": "off", "panel": "off", "floaties": "off", "promos": "off", "features": "off", "story": "off", "brandicons": "off"};
   var LAYOUTS = {
     nav:     [["classic", "Classic"], ["mega", "All-products menu"], ["inline", "Inline categories"], ["centered", "Centered logo"]],
     hero:    [["full", "Full width"], ["peek", "Center + peek"], ["product", "3D product"], ["split", "Banner + 2 side"], ["stacked", "Full + 2 below"], ["pop", "Brand pop"]],

@@ -1,10 +1,8 @@
-# Monginis — OrderBase storefront (Basic template)
+# Monginis — OrderBase Basic storefront
 
-Bring home a box of happiness.
+OrderBase Basic template for **Monginis Egypt** (monginisbakery.com): 298 products in 15 categories, prices in EGP, 96 shops. Brand details in `docs/BRAND-BRIEF.md`.
 
-Generated with **OrderBase Generator** from the OrderBase storefront template. Plain
-**HTML + CSS + vanilla JS**: no build step, no framework. Every page is a standalone
-`.html` file you can open locally or drop on any static host (S3, Netlify, Cloudflare Pages, nginx…).
+Run locally: `node serve.js` (port from `PORT`).
 
 ## Quick start
 
@@ -55,7 +53,7 @@ monginis-basic/
 
 ## Catalogue
 
-215 products in 10 categories live in `assets/store.js`.
+298 products in 15 categories live in `assets/store.js`.
 Add or edit products there; ids (`p01`, `p02`…) are used by links such as `product.html?id=p01`.
 A product with `sizes` or `colors` is *variable* (its card opens the product page); anything else adds straight to the cart.
 

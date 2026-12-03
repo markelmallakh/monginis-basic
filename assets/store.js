@@ -10,5376 +10,5876 @@
 window.OB_STORE = {
   "config": {
     "brand": "Monginis",
-    "tagline": "Bring home a box of happiness.",
+    "tagline": "Celebration in every bite.",
     "logo": "assets/logo.svg",
     "logoDark": "assets/logo-light.svg",
-    "currency": "₹",
-    "deliveryFee": 49,
-    "freeShippingAt": 399,
-    "announcement": "Free delivery on orders over ₹399 — use code <b>WELCOME10</b> for 10% off",
-    "phone": "+91 22 4078 6786",
-    "email": "feedback@monginis.net"
+    "currency": "EGP",
+    "deliveryFee": 50,
+    "freeShippingAt": 1000,
+    "announcement": "Free delivery on orders over 1,000 EGP — use code <b>WELCOME10</b> for 10% off",
+    "phone": "19521",
+    "email": "hotline@monginisbakery.com"
   },
   "categories": [
     {
-      "slug": "cakes",
-      "name": "Cakes",
-      "subs": [
-        "Fresh Cream Cake",
-        "Special Designer Cakes",
-        "Chocolate Cakes",
-        "Photo Cakes",
-        "Designer Cake",
-        "Tall-n-Fancy Cakes",
-        "Birthday Cake",
-        "Anniversary Cake",
-        "Tab Cake"
-      ],
-      "menu": true,
+      "slug": "cake",
+      "name": "Cake",
+      "subs": [],
       "icon": "tag",
-      "img": "images/categories/cakes.jpg"
+      "img": "images/categories/cake.png"
     },
     {
-      "slug": "pastries",
-      "name": "Pastries",
-      "subs": [
-        "Chocolate Pastries",
-        "Fresh Cream Pastries"
-      ],
-      "menu": true,
+      "slug": "gateaux",
+      "name": "Gateaux",
+      "subs": [],
       "icon": "box",
-      "img": "images/categories/pastries.jpg"
+      "img": "images/categories/gateaux.png"
     },
     {
-      "slug": "savouries",
-      "name": "Savouries",
-      "subs": [
-        "Veg Savories",
-        "Non Veg Savouries"
-      ],
-      "menu": true,
+      "slug": "ice-cream-cake",
+      "name": "Ice Cream Cake",
+      "subs": [],
       "icon": "star",
-      "img": "images/categories/savouries.jpg"
+      "img": "images/categories/ice-cream-cake.png"
     },
     {
-      "slug": "snacks-box",
-      "name": "Snacks Box",
-      "subs": [
-        "Party Snacks Box",
-        "Mini Boxes"
-      ],
-      "menu": true,
+      "slug": "3d-cakes",
+      "name": "3D Cakes",
+      "subs": [],
       "icon": "gift",
-      "img": "images/categories/snacks-box.jpg"
+      "img": "images/categories/3d-cakes.png"
+    },
+    {
+      "slug": "packaged-products",
+      "name": "Packaged products",
+      "subs": [],
+      "icon": "sparkle",
+      "img": "images/categories/packaged-products.jpg"
+    },
+    {
+      "slug": "oriental-sweets",
+      "name": "Oriental sweets",
+      "subs": [],
+      "icon": "leaf",
+      "img": "images/categories/oriental-sweets.png"
     },
     {
       "slug": "chocolate",
       "name": "Chocolate",
-      "subs": [
-        "Chocolate Bar",
-        "Chocolate Bouquet"
-      ],
-      "menu": true,
-      "icon": "sparkle",
-      "img": "images/categories/chocolate.jpg"
+      "subs": [],
+      "icon": "tag",
+      "img": "images/categories/chocolate.png"
     },
     {
-      "slug": "customized-cake",
-      "name": "Customized Cakes",
-      "subs": [
-        "Special Cakes",
-        "3D Cake",
-        "For Girl",
-        "For Boys",
-        "Numeric Cake",
-        "Alphabet Cakes"
-      ],
-      "menu": true,
-      "icon": "leaf",
-      "img": "images/categories/customized-cake.jpg"
-    },
-    {
-      "slug": "new-launch",
-      "name": "New Launch",
-      "subs": [
-        "Pastry",
-        "Cake"
-      ],
-      "menu": true,
-      "icon": "sparkle",
-      "img": "images/categories/new-launch.jpg"
-    },
-    {
-      "slug": "bakery-crunch",
-      "name": "Bakery Crunch",
-      "subs": [
-        "Breads",
-        "Cookies",
-        "Tea Time Items"
-      ],
-      "menu": true,
+      "slug": "bakery",
+      "name": "Bakery",
+      "subs": [],
       "icon": "box",
-      "img": "images/categories/bakery-crunch.jpg"
+      "img": "images/categories/bakery.png"
     },
     {
-      "slug": "wedding-special-cakes",
-      "name": "Wedding Cakes",
-      "subs": [
-        "Wedding Special"
-      ],
-      "icon": "star",
-      "img": "images/categories/wedding-special-cakes.jpg"
+      "slug": "delivery-offers",
+      "name": "Delivery Offers",
+      "subs": [],
+      "icon": "bolt",
+      "img": "images/categories/delivery-offers.png"
     },
     {
-      "slug": "bento",
-      "name": "Bento",
-      "subs": [
-        "Anniversary Bento Cakes",
-        "Birthday Bento Cakes"
-      ],
-      "menu": true,
+      "slug": "donuts",
+      "name": "Donuts",
+      "subs": [],
       "icon": "gift",
-      "img": "images/categories/bento.jpg"
+      "img": "images/categories/donuts.png"
+    },
+    {
+      "slug": "premium-chocolate-boxes",
+      "name": "Premium Chocolate Boxes",
+      "subs": [],
+      "icon": "gift",
+      "img": "images/categories/premium-chocolate-boxes.jpg"
+    },
+    {
+      "slug": "chocolate-bouquets",
+      "name": "Chocolate Bouquets",
+      "subs": [],
+      "icon": "leaf",
+      "img": "images/categories/chocolate-bouquets.jpg"
+    },
+    {
+      "slug": "celebration-and-party-items",
+      "name": "Celebration & Party Items",
+      "subs": [],
+      "icon": "tag"
+    },
+    {
+      "slug": "candy-and-more",
+      "name": "Candy & More",
+      "subs": [],
+      "icon": "box"
+    },
+    {
+      "slug": "chocolate-bars",
+      "name": "Chocolate Bars",
+      "subs": [],
+      "icon": "star",
+      "img": "images/categories/chocolate-bars.jpg"
     }
   ],
   "products": [
     {
       "id": "p01",
-      "name": "Fresh Cream Black Forest Cake",
-      "cat": "cakes",
-      "price": 950,
+      "name": "American Lotus Cake",
+      "cat": "cake",
+      "price": 475,
       "old": 0,
       "rating": 4.6,
-      "reviews": 89,
-      "badge": "Best seller",
-      "sub": "Fresh Cream Cake",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "desc": "Chocolate, cream & cherries, the ultimate power trio! Our Black Forest Cake is fresh, fluffy & made to impress. Order online for quick, fresh delivery! Product Details: Cake Flavour: Black Forest Version: Eggless Shape: Round Weight: 500 gm Net Quantity: 1 Cake Serves: 4–6 People Ingredients: Chocolate sponge, Refined oil, Breakfast sugar, Fresh cream, Cocoa powder, Dark chocolate flakes, Karonda cherry, Sugar syrup Please Note: The cake stand, cutlery, and accessories used in the image are for representation purposes only. They are not delivered with the cake. This cake is hand-delivered in a good-quality cardboard box.",
-      "img": "images/products/fresh-cream-black-forest-cake.jpg",
+      "reviews": 84,
+      "badge": "",
+      "desc": "American Lotus Cake from Monginis, made fresh and delivered the same day. Size 20 cm.",
+      "img": "images/products/american-lotus-cake.jpg",
       "images": [
-        "images/products/fresh-cream-black-forest-cake.jpg"
+        "images/products/american-lotus-cake.jpg"
       ]
     },
     {
       "id": "p02",
-      "name": "Special Designer Choco Ball Round",
-      "cat": "cakes",
-      "price": 1550,
+      "name": "American Nutella Cake",
+      "cat": "cake",
+      "price": 495,
       "old": 0,
       "rating": 4.9,
-      "reviews": 152,
+      "reviews": 62,
       "badge": "",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Special Designer Choco Ball Round from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 10 Kg.",
-      "img": "images/products/special-designer-choco-ball-round.jpg",
+      "desc": "American Nutella Cake from Monginis, made fresh and delivered the same day. Size 20 cm.",
+      "img": "images/products/american-nutella-cake.jpg",
       "images": [
-        "images/products/special-designer-choco-ball-round.jpg"
+        "images/products/american-nutella-cake.jpg"
       ]
     },
     {
       "id": "p03",
-      "name": "Special Designer Choco Bite Heart",
-      "cat": "cakes",
-      "price": 1550,
+      "name": "Four Season Cake 23*23",
+      "cat": "cake",
+      "price": 475,
       "old": 0,
-      "rating": 4.8,
-      "reviews": 91,
+      "rating": 4.7,
+      "reviews": 70,
       "badge": "",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Special Designer Dutch Choco Heart",
-      "img": "images/products/special-designer-choco-bite-heart.jpg",
+      "desc": "Four Season Cake 23*23 from Monginis, made fresh and delivered the same day. Size 23×23 cm.",
+      "img": "images/products/four-season-cake-23-23.jpg",
       "images": [
-        "images/products/special-designer-choco-bite-heart.jpg"
+        "images/products/four-season-cake-23-23.jpg"
       ]
     },
     {
       "id": "p04",
-      "name": "Alpine Chocolate Cake",
-      "cat": "cakes",
-      "price": 975,
+      "name": "Mini Cake Chocolate, 12x12",
+      "cat": "cake",
+      "price": 175,
       "old": 0,
-      "rating": 4.8,
-      "reviews": 36,
-      "badge": "Best seller",
-      "sub": "Chocolate Cakes",
-      "sizes": [
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Dive into pure chocolate indulgence with our Alpine Chocolate Rectangle Cake 🍫 Crafted with layers of soft chocolate sponge, rich creamy frosting, and smooth chocolate glaze, this cake delivers the perfect balance of richness and sweetness in every bite. Its elegant rectangular design makes it ideal for birthdays, office celebrations, parties, and family gatherings.",
-      "img": "images/products/alpine-chocolate-cake.jpg",
+      "rating": 4.7,
+      "reviews": 90,
+      "badge": "",
+      "desc": "Mini Cake Chocolate, 12x12 from Monginis, made fresh and delivered the same day. Size 12×12 cm.",
+      "img": "images/products/mini-cake-chocolate-12x12.png",
       "images": [
-        "images/products/alpine-chocolate-cake.jpg"
+        "images/products/mini-cake-chocolate-12x12.png"
       ]
     },
     {
       "id": "p05",
-      "name": "Dutch Chocolate Cake",
-      "cat": "cakes",
-      "price": 975,
+      "name": "Lotus Chocolate Cake",
+      "cat": "cake",
+      "price": 395,
       "old": 0,
       "rating": 4.5,
-      "reviews": 13,
-      "badge": "Best seller",
-      "sub": "Chocolate Cakes",
-      "sizes": [
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Enjoy the moist, flavorful goodness of our Dutch Rectangle cake, perfect for any celebration.",
-      "img": "images/products/dutch-chocolate-cake.jpg",
+      "reviews": 58,
+      "badge": "",
+      "desc": "Lotus Chocolate Cake from Monginis, made fresh and delivered the same day. Size 20 cm.",
+      "img": "images/products/lotus-chocolate-cake.jpg",
       "images": [
-        "images/products/dutch-chocolate-cake.jpg"
+        "images/products/lotus-chocolate-cake.jpg"
       ]
     },
     {
       "id": "p06",
-      "name": "Special Designer Choco Stick Round",
-      "cat": "cakes",
-      "price": 1550,
+      "name": "Lost Dream Cake",
+      "cat": "cake",
+      "price": 545,
       "old": 0,
-      "rating": 4.5,
-      "reviews": 163,
+      "rating": 4.6,
+      "reviews": 84,
       "badge": "",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Special Designer Choco Stick Round from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 10 Kg.",
-      "img": "images/products/special-designer-choco-stick-round.jpg",
+      "desc": "Lost Dream Cake from Monginis, made fresh and delivered the same day. Size 20×30 cm.",
+      "img": "images/products/lost-dream-cake.png",
       "images": [
-        "images/products/special-designer-choco-stick-round.jpg"
+        "images/products/lost-dream-cake.png"
       ]
     },
     {
       "id": "p07",
-      "name": "Special Designer Mini Choco Ball Round",
-      "cat": "cakes",
-      "price": 1550,
+      "name": "Festival Cake",
+      "cat": "cake",
+      "price": 475,
       "old": 0,
-      "rating": 4.9,
-      "reviews": 187,
-      "badge": "Best seller",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Special Designer Mini Choco Ball Round Cake Online",
-      "img": "images/products/special-designer-mini-choco-ball-round.jpg",
+      "rating": 4.6,
+      "reviews": 179,
+      "badge": "",
+      "desc": "Festival Cake from Monginis, made fresh and delivered the same day. Size 26 cm.",
+      "img": "images/products/festival-cake.jpg",
       "images": [
-        "images/products/special-designer-mini-choco-ball-round.jpg"
+        "images/products/festival-cake.jpg"
       ]
     },
     {
       "id": "p08",
-      "name": "Special Designer Choco Vanilla Chips Round",
-      "cat": "cakes",
-      "price": 1550,
+      "name": "Dama",
+      "cat": "cake",
+      "price": 545,
       "old": 0,
       "rating": 4.7,
-      "reviews": 175,
+      "reviews": 120,
       "badge": "",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/special-designer-choco-vanilla-chips-round.jpg",
+      "desc": "Dama cake – A rich chocolate sponge cake layered with smooth white cream and filled with sweet strawberries, offering a perfect balance of flavor and elegance. Order Now or Gift someone inside Egypt! 24 cm",
+      "img": "images/products/dama.jpg",
       "images": [
-        "images/products/special-designer-choco-vanilla-chips-round.jpg"
-      ],
-      "desc": "Special Designer Choco Vanilla Chips Round from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 10 Kg."
+        "images/products/dama.jpg"
+      ]
     },
     {
       "id": "p09",
-      "name": "Special Designer Choco Perl Ice Round",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 155,
-      "badge": "",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Special Designer Choco Perl Ice Round from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 10 Kg.",
-      "img": "images/products/special-designer-choco-perl-ice-round.jpg",
-      "images": [
-        "images/products/special-designer-choco-perl-ice-round.jpg"
-      ]
-    },
-    {
-      "id": "p10",
-      "name": "Black Forest Rectangle",
-      "cat": "cakes",
-      "price": 975,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 80,
-      "badge": "",
-      "sub": "Fresh Cream Cake",
-      "sizes": [
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg"
-      ],
-      "desc": "A timeless favorite made extra indulgent 🍒 Layers of soft chocolate sponge, fresh whipped cream, and juicy cherries come together in this rich Premium Black Forest Rectangle Cake. Topped with chocolate flakes for the perfect finishing touch, it’s ideal for birthdays, parties, and celebrations. Freshly baked and available for online cake delivery near you.",
-      "img": "images/products/black-forest-rectangle.jpg",
-      "images": [
-        "images/products/black-forest-rectangle.jpg"
-      ]
-    },
-    {
-      "id": "p11",
-      "name": "Special Designer Rose Heart Cake",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 104,
-      "badge": "",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Special Designer Choco Heart",
-      "img": "images/products/special-designer-rose-heart-cake.jpg",
-      "images": [
-        "images/products/special-designer-rose-heart-cake.jpg"
-      ]
-    },
-    {
-      "id": "p12",
-      "name": "Pineapple Cake 1 Kg",
-      "cat": "cakes",
-      "price": 975,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 170,
-      "badge": "",
-      "sub": "Fresh Cream Cake",
-      "sizes": [
-        "1 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Premium Pineapple rectangle cake, a cake that will give you the feeling of wholesomeness, beautiful in color, scrumptious in taste and delicious in all angles. For those who love pineapple, the Premium Pineapple rectangle is a heavenly 'treat'. Perfectly baked and filled with lots and lots of pineapple in it, all the Pineapple lovers must surely give it a try!",
-      "img": "images/products/pineapple-cake-1-kg.jpg",
-      "images": [
-        "images/products/pineapple-cake-1-kg.jpg"
-      ]
-    },
-    {
-      "id": "p13",
-      "name": "Pineapple Round Cake",
-      "cat": "cakes",
-      "price": 975,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 71,
-      "badge": "",
-      "sub": "Fresh Cream Cake",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "desc": "Product Details: Cake Flavour: Pineapple Version: Eggless Shape: Round Weight: 500 gm Net Quantity: 1 Cake Serves: 4–6 People Ingredients: Vanilla sponge, Refined oil, Breakfast sugar, Fresh cream, Pineapple crush, Pineapple chunks, Sugar syrup, Cherry Please Note: The cake stand, cutlery, and accessories used in the image are for representation purposes only. They are not delivered with the cake. This cake is hand-delivered in a good-quality cardboard box.",
-      "img": "images/products/pineapple-round-cake.jpg",
-      "images": [
-        "images/products/pineapple-round-cake.jpg"
-      ]
-    },
-    {
-      "id": "p14",
-      "name": "Special Alphabet with photo Cake",
-      "cat": "cakes",
-      "price": 1250,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 131,
-      "badge": "",
-      "sub": "Photo Cakes",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "img": "images/products/special-alphabet-with-photo-cake.jpg",
-      "images": [
-        "images/products/special-alphabet-with-photo-cake.jpg"
-      ],
-      "desc": "Special Alphabet with photo Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 5 Kg."
-    },
-    {
-      "id": "p15",
-      "name": "Dutch Chocolate Round",
-      "cat": "cakes",
-      "price": 975,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 183,
-      "badge": "Best seller",
-      "sub": "Chocolate Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg"
-      ],
-      "desc": "Indulge in pure chocolate luxury with our Premium Dutch Chocolate Round Cake. Crafted using rich Dutch cocoa, this cake is a dream for true chocolate lovers.",
-      "img": "images/products/dutch-chocolate-round.jpg",
-      "images": [
-        "images/products/dutch-chocolate-round.jpg"
-      ]
-    },
-    {
-      "id": "p16",
-      "name": "Classic Truffle Cake",
-      "cat": "cakes",
-      "price": 975,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 179,
-      "badge": "Best seller",
-      "sub": "Fresh Cream Cake",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Experience the luxurious taste of our Truffle cake, with its rich, creamy chocolate and decadent truffle flavor. Rich, glossy & ridiculously chocolatey! Our Classic Truffle Cake is the sweet treat your celebration needs. Order online for fresh, quick delivery!",
-      "img": "images/products/classic-truffle-cake.jpg",
-      "images": [
-        "images/products/classic-truffle-cake.jpg"
-      ]
-    },
-    {
-      "id": "p17",
-      "name": "Exotic Dutch Chocolate Heart",
-      "cat": "cakes",
-      "price": 1100,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 127,
-      "badge": "Best seller",
-      "sub": "Chocolate Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg"
-      ],
-      "desc": "Product Details: Cake Flavour: Dutch Chocolate Version: Eggless Shape: Heart Weight: 500 gm Net Quantity: 1 Cake Serves: 4–6 People Ingredients: Chocolate premix, Refined oil, Breakfast sugar, Cocoa powder, Fresh cream, Dark chocolate compound, Chocolate glaze, Choco chips Please Note: The cake stand, cutlery, and accessories used in the image are for representation purposes only. They are not delivered with the cake. This cake is hand-delivered in a good-quality cardboard box.",
-      "img": "images/products/exotic-dutch-chocolate-heart.jpg",
-      "images": [
-        "images/products/exotic-dutch-chocolate-heart.jpg"
-      ]
-    },
-    {
-      "id": "p18",
-      "name": "Chocolate Devils Delight Round cake",
-      "cat": "cakes",
-      "price": 1100,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 15,
-      "badge": "",
-      "sub": "Chocolate Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "desc": "An intensely rich dark chocolate sponge layered with deep chocolate ganache. Bold, indulgent, and unapologetically decadent — a must for serious chocolate lovers.",
-      "img": "images/products/chocolate-devils-delight-round-cake.jpg",
-      "images": [
-        "images/products/chocolate-devils-delight-round-cake.jpg"
-      ]
-    },
-    {
-      "id": "p19",
-      "name": "Exotic Butterscotch Caramel Round",
-      "cat": "cakes",
-      "price": 1100,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 72,
-      "badge": "",
-      "sub": "Fresh Cream Cake",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "desc": "Experience the perfect fusion of buttery and caramel flavors in our Butter Scotch Caramel cake",
-      "img": "images/products/exotic-butterscotch-caramel-round.jpg",
-      "images": [
-        "images/products/exotic-butterscotch-caramel-round.jpg"
-      ]
-    },
-    {
-      "id": "p20",
-      "name": "Special Designer Red velvet Heart",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 16,
-      "badge": "",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Special Designer Red Velvet Heart cake",
-      "img": "images/products/special-designer-red-velvet-heart.jpg",
-      "images": [
-        "images/products/special-designer-red-velvet-heart.jpg"
-      ]
-    },
-    {
-      "id": "p21",
-      "name": "Red Velvet Heart Cake",
-      "cat": "cakes",
-      "price": 1375,
+      "name": "Choco Fruity",
+      "cat": "cake",
+      "price": 545,
       "old": 0,
       "rating": 4.5,
       "reviews": 178,
       "badge": "",
-      "sub": "Fresh Cream Cake",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg"
-      ],
-      "desc": "Fall-in-love level gorgeous. This heart-shaped red velvet beauty comes with a soft, velvety sponge and creamy frosting that melts instantly. Elegant, romantic, and perfect for anniversaries, proposals, or any “made with love” moment. A premium treat that tastes as good as it looks",
-      "img": "images/products/red-velvet-heart-cake.jpg",
+      "desc": "Indulge in a delightful half-and-half cake creation: one side features rich chocolate sponge layered with silky chocolate cream. The other side is vanilla sponge filled with smooth vanilla cream and finished with seasonal fruits 23*23 cm",
+      "img": "images/products/choco-fruity.jpg",
       "images": [
-        "images/products/red-velvet-heart-cake.jpg"
+        "images/products/choco-fruity.jpg"
       ]
     },
     {
-      "id": "p22",
-      "name": "Special Designer Rasmalai Heart",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 85,
-      "badge": "",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Designer Rasmalai Heart Cake",
-      "img": "images/products/special-designer-rasmalai-heart.jpg",
-      "images": [
-        "images/products/special-designer-rasmalai-heart.jpg"
-      ]
-    },
-    {
-      "id": "p23",
-      "name": "Special Designer Rasmalai Round",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 37,
-      "badge": "Best seller",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Designer Rasmalai Rectangle Cake",
-      "img": "images/products/special-designer-rasmalai-round.jpg",
-      "images": [
-        "images/products/special-designer-rasmalai-round.jpg"
-      ]
-    },
-    {
-      "id": "p24",
-      "name": "Special Designer Chocolate Flute Heart",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 181,
-      "badge": "",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Choco Heart with Flute Cake",
-      "img": "images/products/special-designer-chocolate-flute-heart.jpg",
-      "images": [
-        "images/products/special-designer-chocolate-flute-heart.jpg"
-      ]
-    },
-    {
-      "id": "p25",
-      "name": "Designer Silver ball Round",
-      "cat": "cakes",
-      "price": 1150,
+      "id": "p10",
+      "name": "Heart half and half",
+      "cat": "cake",
+      "price": 475,
       "old": 0,
       "rating": 4.6,
       "reviews": 94,
       "badge": "",
-      "sub": "Designer Cake",
-      "sizes": [
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "desc": "Designer Silver ball Round from Monginis, freshly made and delivered the same day. Available from 1 Kg to 5 Kg.",
-      "img": "images/products/designer-silver-ball-round.jpg",
+      "desc": "Heart half and half from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/heart-half-and-half.jpg",
       "images": [
-        "images/products/designer-silver-ball-round.jpg"
+        "images/products/heart-half-and-half.jpg"
       ]
     },
     {
-      "id": "p26",
-      "name": "Chocolate Cake",
-      "cat": "cakes",
-      "price": 1150,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 39,
-      "badge": "",
-      "sub": "Designer Cake",
-      "sizes": [
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "img": "images/products/chocolate-cake.jpg",
-      "images": [
-        "images/products/chocolate-cake.jpg"
-      ],
-      "desc": "Chocolate Cake from Monginis, freshly made and delivered the same day. Available from 1 Kg to 5 Kg."
-    },
-    {
-      "id": "p27",
-      "name": "Stripy Cake",
-      "cat": "cakes",
-      "price": 1550,
+      "id": "p11",
+      "name": "Dueto 30*30",
+      "cat": "cake",
+      "price": 1225,
       "old": 0,
       "rating": 4.8,
-      "reviews": 76,
+      "reviews": 56,
       "badge": "",
-      "sub": "Tall-n-Fancy Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "img": "images/products/stripy-cake.jpg",
+      "desc": "Dueto 30*30 from Monginis, made fresh and delivered the same day. Size 30×30 cm.",
+      "img": "images/products/dueto-30-30.png",
       "images": [
-        "images/products/stripy-cake.jpg"
-      ],
-      "desc": "Stripy Cake from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 5 Kg."
+        "images/products/dueto-30-30.png"
+      ]
     },
     {
-      "id": "p28",
-      "name": "Cushion Cake",
-      "cat": "cakes",
-      "price": 1550,
+      "id": "p12",
+      "name": "Nutella Crispy Cake",
+      "cat": "cake",
+      "price": 825,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 80,
+      "badge": "",
+      "desc": "Chocolate sponge finish with delicious Nutella cream and Nutella glaze finish with crispy chocolate cream 30*30",
+      "img": "images/products/nutella-crispy-cake.jpg",
+      "images": [
+        "images/products/nutella-crispy-cake.jpg"
+      ]
+    },
+    {
+      "id": "p13",
+      "name": "Black Forest Cake",
+      "cat": "cake",
+      "price": 425,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 19,
+      "badge": "",
+      "desc": "Black Forest Cake from Monginis, made fresh and delivered the same day. Size 22 cm.",
+      "img": "images/products/black-forest-cake.png",
+      "images": [
+        "images/products/black-forest-cake.png"
+      ]
+    },
+    {
+      "id": "p14",
+      "name": "Four Season Cake II",
+      "cat": "cake",
+      "price": 445,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 120,
+      "badge": "",
+      "desc": "Four Season Cake II from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/four-season-cake-ii.jpg",
+      "images": [
+        "images/products/four-season-cake-ii.jpg"
+      ]
+    },
+    {
+      "id": "p15",
+      "name": "Half Moon Cake",
+      "cat": "cake",
+      "price": 445,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 163,
+      "badge": "",
+      "desc": "Half Moon Cake from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/half-moon-cake.jpg",
+      "images": [
+        "images/products/half-moon-cake.jpg"
+      ]
+    },
+    {
+      "id": "p16",
+      "name": "Dueto Cake",
+      "cat": "cake",
+      "price": 495,
       "old": 0,
       "rating": 4.6,
       "reviews": 44,
       "badge": "",
-      "sub": "Tall-n-Fancy Cakes",
-      "sizes": [
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "img": "images/products/cushion-cake.jpg",
+      "desc": "Enjoy half fruity and half Chocolate 20*20cm Cake",
+      "img": "images/products/dueto-cake.png",
       "images": [
-        "images/products/cushion-cake.jpg"
-      ],
-      "desc": "Cushion Cake from Monginis, freshly made and delivered the same day. Available from 1 Kg to 5 Kg."
-    },
-    {
-      "id": "p29",
-      "name": "Black Beauty Cake",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 112,
-      "badge": "",
-      "sub": "Tall-n-Fancy Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "img": "images/products/black-beauty-cake.jpg",
-      "images": [
-        "images/products/black-beauty-cake.jpg"
-      ],
-      "desc": "Black Beauty Cake from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 5 Kg."
-    },
-    {
-      "id": "p30",
-      "name": "Super Choco Tall N Fancy",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 162,
-      "badge": "Best seller",
-      "sub": "Tall-n-Fancy Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "desc": "Super Choco Tall N Fancy from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 5 Kg.",
-      "img": "images/products/super-choco-tall-n-fancy.jpg",
-      "images": [
-        "images/products/super-choco-tall-n-fancy.jpg"
+        "images/products/dueto-cake.png"
       ]
     },
     {
-      "id": "p31",
-      "name": "Special Designer Choco Shimmer Round",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 36,
-      "badge": "",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Special Designer Choco Shimmer Round from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 10 Kg.",
-      "img": "images/products/special-designer-choco-shimmer-round.jpg",
-      "images": [
-        "images/products/special-designer-choco-shimmer-round.jpg"
-      ]
-    },
-    {
-      "id": "p32",
-      "name": "Choco Mine Tall N Fancy",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 16,
-      "badge": "",
-      "sub": "Tall-n-Fancy Cakes",
-      "sizes": [
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "desc": "Chocomine Tall N fancy Cake",
-      "img": "images/products/choco-mine-tall-n-fancy.jpg",
-      "images": [
-        "images/products/choco-mine-tall-n-fancy.jpg"
-      ]
-    },
-    {
-      "id": "p33",
-      "name": "Auto Beautify Tall N Fancy",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 37,
-      "badge": "Best seller",
-      "sub": "Tall-n-Fancy Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "desc": "Auto Beautify Tall N Fancy from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 5 Kg.",
-      "img": "images/products/auto-beautify-tall-n-fancy.jpg",
-      "images": [
-        "images/products/auto-beautify-tall-n-fancy.jpg"
-      ]
-    },
-    {
-      "id": "p34",
-      "name": "Wild Fire Black Forest Tall N Fancy",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 67,
-      "badge": "",
-      "sub": "Tall-n-Fancy Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "desc": "Wild Fire Black Forest Tall N Fancy from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 5 Kg.",
-      "img": "images/products/wild-fire-black-forest-tall-n-fancy.jpg",
-      "images": [
-        "images/products/wild-fire-black-forest-tall-n-fancy.jpg"
-      ]
-    },
-    {
-      "id": "p35",
-      "name": "Golden Sparkle Tall n Fancy",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 34,
-      "badge": "",
-      "sub": "Tall-n-Fancy Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "img": "images/products/golden-sparkle-tall-n-fancy.jpg",
-      "images": [
-        "images/products/golden-sparkle-tall-n-fancy.jpg"
-      ],
-      "desc": "Golden Sparkle Tall n Fancy from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 5 Kg."
-    },
-    {
-      "id": "p36",
-      "name": "Royal Beauty Cake",
-      "cat": "cakes",
-      "price": 1100,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 100,
-      "badge": "Best seller",
-      "sub": "Chocolate Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "desc": "Our Round Royal Beauty cake is a majestic treat, fit for royalty, with its rich flavors and stunning presentation.",
-      "img": "images/products/royal-beauty-cake.jpg",
-      "images": [
-        "images/products/royal-beauty-cake.jpg"
-      ]
-    },
-    {
-      "id": "p37",
-      "name": "Choco Ice Tall N Fancy",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 162,
-      "badge": "",
-      "sub": "Tall-n-Fancy Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "img": "images/products/choco-ice-tall-n-fancy.jpg",
-      "images": [
-        "images/products/choco-ice-tall-n-fancy.jpg"
-      ],
-      "desc": "Choco Ice Tall N Fancy from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 5 Kg."
-    },
-    {
-      "id": "p38",
-      "name": "Strawberry Bliss Tall N Fancy",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 41,
-      "badge": "",
-      "sub": "Tall-n-Fancy Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "desc": "Strawberry Bliss Tall N Fancy from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 5 Kg.",
-      "img": "images/products/strawberry-bliss-tall-n-fancy.jpg",
-      "images": [
-        "images/products/strawberry-bliss-tall-n-fancy.jpg"
-      ]
-    },
-    {
-      "id": "p39",
-      "name": "Heart Glaze Tall N Fancy",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 156,
-      "badge": "",
-      "sub": "Tall-n-Fancy Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "desc": "Heart Glaze Tall N Fancy from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 5 Kg.",
-      "img": "images/products/heart-glaze-tall-n-fancy.jpg",
-      "images": [
-        "images/products/heart-glaze-tall-n-fancy.jpg"
-      ]
-    },
-    {
-      "id": "p40",
-      "name": "6 Princess With Castle Photo Cake",
-      "cat": "cakes",
-      "price": 1250,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 184,
-      "badge": "",
-      "sub": "Photo Cakes",
-      "sizes": [
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "6 Princess With Castle Photo Cake from Monginis, freshly made and delivered the same day. Available from 1 Kg to 10 Kg.",
-      "img": "images/products/6-princess-with-castle-photo-cake.jpg",
-      "images": [
-        "images/products/6-princess-with-castle-photo-cake.jpg"
-      ]
-    },
-    {
-      "id": "p41",
-      "name": "Mickey & Friends Photo Cake",
-      "cat": "cakes",
-      "price": 1250,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 44,
-      "badge": "",
-      "sub": "Photo Cakes",
-      "sizes": [
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/mickey-and-friends-photo-cake.jpg",
-      "images": [
-        "images/products/mickey-and-friends-photo-cake.jpg"
-      ],
-      "desc": "Mickey & Friends Photo Cake from Monginis, freshly made and delivered the same day. Available from 1 Kg to 10 Kg."
-    },
-    {
-      "id": "p42",
-      "name": "Naughty Buddies Photo Cake",
-      "cat": "cakes",
-      "price": 1250,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 181,
-      "badge": "",
-      "sub": "Photo Cakes",
-      "sizes": [
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/naughty-buddies-photo-cake.jpg",
-      "images": [
-        "images/products/naughty-buddies-photo-cake.jpg"
-      ],
-      "desc": "Naughty Buddies Photo Cake from Monginis, freshly made and delivered the same day. Available from 1 Kg to 10 Kg."
-    },
-    {
-      "id": "p43",
-      "name": "Motu Patlu Photo Cake",
-      "cat": "cakes",
-      "price": 1250,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 16,
-      "badge": "",
-      "sub": "Photo Cakes",
-      "sizes": [
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/motu-patlu-photo-cake.jpg",
-      "images": [
-        "images/products/motu-patlu-photo-cake.jpg"
-      ],
-      "desc": "Motu Patlu Photo Cake from Monginis, freshly made and delivered the same day. Available from 1 Kg to 10 Kg."
-    },
-    {
-      "id": "p44",
-      "name": "Disney Family Photo Cake",
-      "cat": "cakes",
-      "price": 1250,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 81,
-      "badge": "",
-      "sub": "Photo Cakes",
-      "sizes": [
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/disney-family-photo-cake.jpg",
-      "images": [
-        "images/products/disney-family-photo-cake.jpg"
-      ],
-      "desc": "Disney Family Photo Cake from Monginis, freshly made and delivered the same day. Available from 1 Kg to 10 Kg."
-    },
-    {
-      "id": "p45",
-      "name": "Special Numerical Cake With Photo",
-      "cat": "cakes",
-      "price": 1250,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 130,
-      "badge": "",
-      "sub": "Photo Cakes",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/special-numerical-cake-with-photo.jpg",
-      "images": [
-        "images/products/special-numerical-cake-with-photo.jpg"
-      ],
-      "desc": "Special Numerical Cake With Photo from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p46",
-      "name": "Special Designer Choco Dew Round",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 107,
-      "badge": "",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/special-designer-choco-dew-round.jpg",
-      "images": [
-        "images/products/special-designer-choco-dew-round.jpg"
-      ],
-      "desc": "Special Designer Choco Dew Round from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 10 Kg."
-    },
-    {
-      "id": "p47",
-      "name": "Special Designer Super Choco Round",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 92,
-      "badge": "",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/special-designer-super-choco-round.jpg",
-      "images": [
-        "images/products/special-designer-super-choco-round.jpg"
-      ],
-      "desc": "Special Designer Super Choco Round from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 10 Kg."
-    },
-    {
-      "id": "p48",
-      "name": "Special Designer Chocolate Pearl Heart",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 87,
-      "badge": "",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/special-designer-chocolate-pearl-heart.jpg",
-      "images": [
-        "images/products/special-designer-chocolate-pearl-heart.jpg"
-      ],
-      "desc": "Special Designer Chocolate Pearl Heart from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 10 Kg."
-    },
-    {
-      "id": "p49",
-      "name": "Special Designer Chocolate Red Heart",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 88,
-      "badge": "",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Say it with chocolate, seal it with love! A dreamy red heart cake made to melt hearts and sweeten celebration.",
-      "img": "images/products/special-designer-chocolate-red-heart.jpg",
-      "images": [
-        "images/products/special-designer-chocolate-red-heart.jpg"
-      ]
-    },
-    {
-      "id": "p50",
-      "name": "Golden Beauty Tall N Fancy",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 176,
-      "badge": "",
-      "sub": "Tall-n-Fancy Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "img": "images/products/golden-beauty-tall-n-fancy.jpg",
-      "images": [
-        "images/products/golden-beauty-tall-n-fancy.jpg"
-      ],
-      "desc": "Golden Beauty Tall N Fancy from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 5 Kg."
-    },
-    {
-      "id": "p51",
-      "name": "Choco Exotica Tall N Fancy",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 140,
-      "badge": "",
-      "sub": "Tall-n-Fancy Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "img": "images/products/choco-exotica-tall-n-fancy.jpg",
-      "images": [
-        "images/products/choco-exotica-tall-n-fancy.jpg"
-      ],
-      "desc": "Choco Exotica Tall N Fancy from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 5 Kg."
-    },
-    {
-      "id": "p52",
-      "name": "Special Designer Choco Kit Cat Heart",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 143,
-      "badge": "",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Special Designer Choco Kit Cat Heart from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 10 Kg.",
-      "img": "images/products/special-designer-choco-kit-cat-heart.jpg",
-      "images": [
-        "images/products/special-designer-choco-kit-cat-heart.jpg"
-      ]
-    },
-    {
-      "id": "p53",
-      "name": "Special Designer Multi Choco Bite Round",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 164,
-      "badge": "",
-      "sub": "Designer Cake",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Special Designer Multi Choco Bite Round from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 10 Kg.",
-      "img": "images/products/special-designer-multi-choco-bite-round.jpg",
-      "images": [
-        "images/products/special-designer-multi-choco-bite-round.jpg"
-      ]
-    },
-    {
-      "id": "p54",
-      "name": "Special Designer Dual Choco Round",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 67,
-      "badge": "",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Special Designer Dual Choco Round from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 10 Kg.",
-      "img": "images/products/special-designer-dual-choco-round.jpg",
-      "images": [
-        "images/products/special-designer-dual-choco-round.jpg"
-      ]
-    },
-    {
-      "id": "p55",
-      "name": "Special Designer Golden Choco Heart",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 32,
-      "badge": "",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/special-designer-golden-choco-heart.jpg",
-      "images": [
-        "images/products/special-designer-golden-choco-heart.jpg"
-      ],
-      "desc": "Special Designer Golden Choco Heart from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 10 Kg."
-    },
-    {
-      "id": "p56",
-      "name": "Special Designer Chocolate Heart",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 71,
-      "badge": "",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Special Designer Chocolate Heart from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 10 Kg.",
-      "img": "images/products/special-designer-chocolate-heart.jpg",
-      "images": [
-        "images/products/special-designer-chocolate-heart.jpg"
-      ]
-    },
-    {
-      "id": "p57",
-      "name": "Special Designer Choco Delight Round",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 82,
-      "badge": "",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Special Designer Choco Delight Round from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 10 Kg.",
-      "img": "images/products/special-designer-choco-delight-round.jpg",
-      "images": [
-        "images/products/special-designer-choco-delight-round.jpg"
-      ]
-    },
-    {
-      "id": "p58",
-      "name": "Special Designer Choco Almond Heart",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 18,
-      "badge": "",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Special Designer Choco Almond Heart from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 10 Kg.",
-      "img": "images/products/special-designer-choco-almond-heart.jpg",
-      "images": [
-        "images/products/special-designer-choco-almond-heart.jpg"
-      ]
-    },
-    {
-      "id": "p59",
-      "name": "Special Designer Choco Crown Round",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 112,
-      "badge": "",
-      "sub": "Special Designer Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Special Designer Choco Crown Round from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 10 Kg.",
-      "img": "images/products/special-designer-choco-crown-round.jpg",
-      "images": [
-        "images/products/special-designer-choco-crown-round.jpg"
-      ]
-    },
-    {
-      "id": "p60",
-      "name": "Birthday Designer Dual Layer Cake",
-      "cat": "cakes",
-      "price": 1375,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 124,
-      "badge": "",
-      "sub": "Birthday Cake",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/birthday-designer-dual-layer-cake.jpg",
-      "images": [
-        "images/products/birthday-designer-dual-layer-cake.jpg"
-      ],
-      "desc": "Birthday Designer Dual Layer Cake from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 10 Kg."
-    },
-    {
-      "id": "p61",
-      "name": "Real Photo Heart Cake",
-      "cat": "cakes",
-      "price": 1250,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 131,
-      "badge": "",
-      "sub": "Photo Cakes",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "desc": "Dark Chocolate Sponge, heart shaped layered with Dutch chocolate and garnished with chocochips and heart shape photo themed for the Valentine Day.",
-      "img": "images/products/real-photo-heart-cake.jpeg",
-      "images": [
-        "images/products/real-photo-heart-cake.jpeg"
-      ]
-    },
-    {
-      "id": "p62",
-      "name": "Love You Surprise Anniversary Cake",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 41,
-      "badge": "",
-      "sub": "Anniversary Cake",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "desc": "Surprise your loved one with our I Love You Cake – rich chocolate sponge, luscious truffle mousse, and a whip cream coat, decorated with red heart chocolates. A sweet, unexpected delight!",
-      "img": "images/products/love-you-surprise-anniversary-cake.jpg",
-      "images": [
-        "images/products/love-you-surprise-anniversary-cake.jpg"
-      ]
-    },
-    {
-      "id": "p63",
-      "name": "Rhythms Of Love",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 177,
-      "badge": "",
-      "sub": "Anniversary Cake",
-      "desc": "Celebrate eternal love with Forever Yours - rich chocolate bliss, dreamy mousse, and a charming chocolate hearts.",
-      "img": "images/products/rhythms-of-love.jpg",
-      "images": [
-        "images/products/rhythms-of-love.jpg"
-      ]
-    },
-    {
-      "id": "p64",
-      "name": "Love Surprise Cake",
-      "cat": "cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 128,
-      "badge": "",
-      "sub": "Anniversary Cake",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "desc": "This Valentine Cake features soft chocolate sponge layered with cherry-infused cream, coated in smooth red frosting and finished with a chocolate heart and delicate decorative accents for a truly delightful surprise.",
-      "img": "images/products/love-surprise-cake.jpg",
-      "images": [
-        "images/products/love-surprise-cake.jpg"
-      ]
-    },
-    {
-      "id": "p65",
-      "name": "Royal Ganache Tub Cake",
-      "cat": "cakes",
-      "price": 180,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 142,
-      "badge": "",
-      "sub": "Tab Cake",
-      "desc": "Moist chocolate sponge layered with velvety royal chocolate ganache for a rich and indulgent dessert experience",
-      "img": "images/products/royal-ganache-tub-cake.jpg",
-      "images": [
-        "images/products/royal-ganache-tub-cake.jpg"
-      ]
-    },
-    {
-      "id": "p66",
-      "name": "Hazelnut Fresh Cream Cake",
-      "cat": "cakes",
-      "price": 950,
+      "id": "p17",
+      "name": "Half fruit, half Rocher cake",
+      "cat": "cake",
+      "price": 475,
       "old": 0,
       "rating": 4.8,
       "reviews": 106,
       "badge": "",
-      "sub": "Fresh Cream Cake",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "desc": "Creamy, caramel-glazed and topped with roasted hazelnuts, this Hazelnut Fresh Cream Cake is pure indulgence. Perfect for birthdays, anniversaries or just because! Allergen info (important to include) Contains: Hazelnuts (tree nuts), Wheat/Gluten, Milk and Milk Products. May also contain Soy.",
-      "img": "images/products/hazelnut-fresh-cream-cake.jpg",
+      "desc": "Half fruit, half Rocher cake from Monginis, made fresh and delivered the same day. Size 20 cm.",
+      "img": "images/products/half-fruit-half-rocher-cake.jpeg",
       "images": [
-        "images/products/hazelnut-fresh-cream-cake.jpg"
+        "images/products/half-fruit-half-rocher-cake.jpeg"
       ]
     },
     {
-      "id": "p67",
-      "name": "Rainbow Cake",
-      "cat": "cakes",
-      "price": 1100,
+      "id": "p18",
+      "name": "Tropical Fruit Cake",
+      "cat": "cake",
+      "price": 395,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 85,
+      "badge": "",
+      "desc": "Tropical Fruit Cake from Monginis, made fresh and delivered the same day. Size 20 cm.",
+      "img": "images/products/tropical-fruit-cake.jpg",
+      "images": [
+        "images/products/tropical-fruit-cake.jpg"
+      ]
+    },
+    {
+      "id": "p19",
+      "name": "Four Seasons 30*30 Cake",
+      "cat": "cake",
+      "price": 925,
       "old": 0,
       "rating": 4.8,
-      "reviews": 71,
+      "reviews": 141,
       "badge": "",
-      "sub": "Fresh Cream Cake",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "desc": "Pastel swirls, rainbow strokes and a sprinkle-studded finish: this Rainbow Cake is made for birthdays, kids’ parties and ‘just because’ celebrations! A smooth white fresh cream finish wraps the whole cake, and a swirly rosette border in pink, baby blue and soft yellow runs around the top edge. In the middle, five fan-shaped strokes of peach, yellow, green, blue and pink blend into a dreamy rainbow burst. The sides are dotted with colorful sprinkles, so every angle looks like a celebration.",
-      "img": "images/products/rainbow-cake.jpg",
+      "desc": "Four Seasons 30*30 Cake from Monginis, made fresh and delivered the same day. Size 30×30 cm.",
+      "img": "images/products/four-seasons-30-30-cake.jpg",
       "images": [
-        "images/products/rainbow-cake.jpg"
+        "images/products/four-seasons-30-30-cake.jpg"
       ]
     },
     {
-      "id": "p68",
-      "name": "Chocolate Tin Cake",
-      "cat": "cakes",
-      "price": 325,
+      "id": "p20",
+      "name": "Crispy cake 20*30",
+      "cat": "cake",
+      "price": 595,
       "old": 0,
       "rating": 4.6,
       "reviews": 34,
       "badge": "",
-      "sub": "Tab Cake",
-      "desc": "Make every moment sweeter with Monginis Chocolate Tin Cake. Rich chocolate sponge meets creamy Angel Ganache, topped with elegant chocolate garnishes for a delightful treat.",
-      "img": "images/products/chocolate-tin-cake.jpg",
+      "desc": "Crispy cake 20*30 from Monginis, made fresh and delivered the same day. Size 20×30 cm.",
+      "img": "images/products/crispy-cake-20-30.jpg",
       "images": [
-        "images/products/chocolate-tin-cake.jpg"
+        "images/products/crispy-cake-20-30.jpg"
       ]
     },
     {
-      "id": "p69",
-      "name": "Red Velvet Tin Cake",
-      "cat": "cakes",
-      "price": 250,
+      "id": "p21",
+      "name": "Dueto Cake 20*30",
+      "cat": "cake",
+      "price": 595,
       "old": 0,
-      "rating": 4.7,
-      "reviews": 135,
+      "rating": 4.9,
+      "reviews": 27,
       "badge": "",
-      "sub": "Tab Cake",
-      "desc": "Make sweet moments memorable with Monginis Red Velvet Tin Cake. Enjoy soft red velvet sponge and rich cheese cream, topped with a glossy red jelly coating and an elegant heart design.",
-      "img": "images/products/red-velvet-tin-cake.jpg",
+      "desc": "Dueto Cake 20*30 from Monginis, made fresh and delivered the same day. Size 20×30 cm.",
+      "img": "images/products/dueto-cake-20-30.jpg",
       "images": [
-        "images/products/red-velvet-tin-cake.jpg"
+        "images/products/dueto-cake-20-30.jpg"
       ]
     },
     {
-      "id": "p70",
-      "name": "Truffle Pastry",
-      "cat": "pastries",
+      "id": "p22",
+      "name": "Heart of happiness",
+      "cat": "cake",
+      "price": 425,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 81,
+      "badge": "",
+      "desc": "Discover the Layers of chocolate sponge with chocolate cream and a chocolate glaze with peanuts on the top, our heart perfect for3-4 people 16cm",
+      "img": "images/products/heart-of-happiness.jpg",
+      "images": [
+        "images/products/heart-of-happiness.jpg"
+      ]
+    },
+    {
+      "id": "p23",
+      "name": "New Class Cake",
+      "cat": "cake",
+      "price": 395,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 31,
+      "badge": "",
+      "desc": "New Class Cake from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/new-class-cake.jpg",
+      "images": [
+        "images/products/new-class-cake.jpg"
+      ]
+    },
+    {
+      "id": "p24",
+      "name": "Rondo Orio",
+      "cat": "gateaux",
+      "price": 87,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 102,
+      "badge": "",
+      "desc": "Rondo Orio from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/rondo-orio.jpg",
+      "images": [
+        "images/products/rondo-orio.jpg"
+      ]
+    },
+    {
+      "id": "p25",
+      "name": "Molten Cake",
+      "cat": "gateaux",
+      "price": 95,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 62,
+      "badge": "",
+      "desc": "Molten Cake from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/molten-cake.png",
+      "images": [
+        "images/products/molten-cake.png"
+      ]
+    },
+    {
+      "id": "p26",
+      "name": "Royal Rocher Eclair",
+      "cat": "gateaux",
+      "price": 55,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 121,
+      "badge": "",
+      "desc": "A luxurious treat combining classic choux pastry with a rich milk chocolate and roasted hazelnut Rocher glaze. Filled with velvety cream and elegantly topped with crunchy walnuts and delicate chocolate shards. Pure decadence in every bite!",
+      "img": "images/products/royal-rocher-eclair.jpg",
+      "images": [
+        "images/products/royal-rocher-eclair.jpg"
+      ]
+    },
+    {
+      "id": "p27",
+      "name": "Tart Ain Gaml",
+      "cat": "gateaux",
       "price": 65,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 109,
+      "badge": "",
+      "desc": "Tart Ain Gaml from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/tart-ain-gaml.jpg",
+      "images": [
+        "images/products/tart-ain-gaml.jpg"
+      ]
+    },
+    {
+      "id": "p28",
+      "name": "Gateaux Sulted Caramel",
+      "cat": "gateaux",
+      "price": 30,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 132,
+      "badge": "",
+      "desc": "Gateaux Taramiso",
+      "img": "images/products/gateaux-sulted-caramel.jpg",
+      "images": [
+        "images/products/gateaux-sulted-caramel.jpg"
+      ]
+    },
+    {
+      "id": "p29",
+      "name": "Nutella Éclair",
+      "cat": "gateaux",
+      "price": 35,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 166,
+      "badge": "",
+      "desc": "Nutella Éclair from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/nutella-eclair.jpg",
+      "images": [
+        "images/products/nutella-eclair.jpg"
+      ]
+    },
+    {
+      "id": "p30",
+      "name": "Tart Fruits",
+      "cat": "gateaux",
+      "price": 60,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 51,
+      "badge": "",
+      "desc": "Tart Fruits from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/tart-fruits.jpg",
+      "images": [
+        "images/products/tart-fruits.jpg"
+      ]
+    },
+    {
+      "id": "p31",
+      "name": "Gateaux Postashio",
+      "cat": "gateaux",
+      "price": 39,
       "old": 0,
       "rating": 4.8,
       "reviews": 26,
       "badge": "",
-      "sub": "Chocolate Pastries",
-      "img": "images/products/truffle-pastry.jpg",
+      "desc": "Gateaux Postashio from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/gateaux-postashio.jpg",
       "images": [
-        "images/products/truffle-pastry.jpg"
-      ],
-      "desc": "Truffle Pastry from Monginis, freshly made and delivered the same day."
+        "images/products/gateaux-postashio.jpg"
+      ]
     },
     {
-      "id": "p71",
-      "name": "Pineapple Pastry",
-      "cat": "pastries",
-      "price": 70,
-      "old": 80,
+      "id": "p32",
+      "name": "Choco Chips",
+      "cat": "gateaux",
+      "price": 47,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 186,
+      "badge": "",
+      "desc": "A rich slice of chocolate sponge layered with smooth chocolate cream and finished with a glossy chocolate ganache. Pure chocolate indulgence in every bite. Order Now ?",
+      "img": "images/products/choco-chips.jpg",
+      "images": [
+        "images/products/choco-chips.jpg"
+      ]
+    },
+    {
+      "id": "p33",
+      "name": "Meccano Gateaux",
+      "cat": "gateaux",
+      "price": 47,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 180,
+      "badge": "",
+      "desc": "Imagine layers of soft chocolate sponge cake filled with rich, velvety chocolate cream that takes you to another world — all topped with a glossy chocolate coating and fresh raspberry berries.",
+      "img": "images/products/meccano-gateaux.jpg",
+      "images": [
+        "images/products/meccano-gateaux.jpg"
+      ]
+    },
+    {
+      "id": "p34",
+      "name": "Gateaux Orio",
+      "cat": "gateaux",
+      "price": 39,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 125,
+      "badge": "",
+      "desc": "Gateaux Orio from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/gateaux-orio.jpg",
+      "images": [
+        "images/products/gateaux-orio.jpg"
+      ]
+    },
+    {
+      "id": "p35",
+      "name": "Gateaux Snickers",
+      "cat": "gateaux",
+      "price": 47,
+      "old": 0,
       "rating": 4.5,
-      "reviews": 158,
-      "badge": "Sale",
-      "sub": "Fresh Cream Pastries",
-      "img": "images/products/pineapple-pastry.jpg",
+      "reviews": 138,
+      "badge": "",
+      "desc": "Gateaux Snickers from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/gateaux-snickers.jpg",
       "images": [
-        "images/products/pineapple-pastry.jpg"
-      ],
-      "desc": "Pineapple Pastry from Monginis, freshly made and delivered the same day."
+        "images/products/gateaux-snickers.jpg"
+      ]
     },
     {
-      "id": "p72",
-      "name": "Zebra Torte Pastry",
-      "cat": "pastries",
+      "id": "p36",
+      "name": "Cloud Cake",
+      "cat": "gateaux",
       "price": 95,
       "old": 0,
       "rating": 4.6,
       "reviews": 94,
       "badge": "",
-      "sub": "Fresh Cream Pastries",
-      "img": "images/products/zebra-torte-pastry.jpg",
+      "desc": "Cloud Cake from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/cloud-cake.jpg",
       "images": [
-        "images/products/zebra-torte-pastry.jpg"
-      ],
-      "desc": "Zebra Torte Pastry from Monginis, freshly made and delivered the same day."
-    },
-    {
-      "id": "p73",
-      "name": "Black Forest Pastry",
-      "cat": "pastries",
-      "price": 85,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 86,
-      "badge": "",
-      "sub": "Fresh Cream Pastries",
-      "img": "images/products/black-forest-pastry.jpg",
-      "images": [
-        "images/products/black-forest-pastry.jpg"
-      ],
-      "desc": "Black Forest Pastry from Monginis, freshly made and delivered the same day."
-    },
-    {
-      "id": "p74",
-      "name": "Butter Scotch Pastry",
-      "cat": "pastries",
-      "price": 65,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 96,
-      "badge": "",
-      "sub": "Fresh Cream Pastries",
-      "img": "images/products/butter-scotch-pastry.jpg",
-      "images": [
-        "images/products/butter-scotch-pastry.jpg"
-      ],
-      "desc": "Butter Scotch Pastry from Monginis, freshly made and delivered the same day."
-    },
-    {
-      "id": "p75",
-      "name": "Dutch Truffle Pastry",
-      "cat": "pastries",
-      "price": 90,
-      "old": 95,
-      "rating": 4.7,
-      "reviews": 80,
-      "badge": "Sale",
-      "sub": "Chocolate Pastries",
-      "img": "images/products/dutch-truffle-pastry.jpg",
-      "images": [
-        "images/products/dutch-truffle-pastry.jpg"
-      ],
-      "desc": "Dutch Truffle Pastry from Monginis, freshly made and delivered the same day."
-    },
-    {
-      "id": "p76",
-      "name": "Almond Dutch Pastry",
-      "cat": "pastries",
-      "price": 90,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 21,
-      "badge": "",
-      "sub": "Chocolate Pastries",
-      "img": "images/products/almond-dutch-pastry.jpg",
-      "images": [
-        "images/products/almond-dutch-pastry.jpg"
-      ],
-      "desc": "Almond Dutch Pastry from Monginis, freshly made and delivered the same day."
-    },
-    {
-      "id": "p77",
-      "name": "Choco Bomb Pastry",
-      "cat": "pastries",
-      "price": 60,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 28,
-      "badge": "",
-      "sub": "Chocolate Pastries",
-      "img": "images/products/choco-bomb-pastry.jpg",
-      "images": [
-        "images/products/choco-bomb-pastry.jpg"
-      ],
-      "desc": "Choco Bomb Pastry from Monginis, freshly made and delivered the same day."
-    },
-    {
-      "id": "p78",
-      "name": "Devil's Delight Pastry",
-      "cat": "pastries",
-      "price": 70,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 15,
-      "badge": "",
-      "sub": "Chocolate Pastries",
-      "desc": "Devil's Delight Pastry from Monginis, freshly made and delivered the same day.",
-      "img": "images/products/devil-s-delight-pastry.jpg",
-      "images": [
-        "images/products/devil-s-delight-pastry.jpg"
+        "images/products/cloud-cake.jpg"
       ]
     },
     {
-      "id": "p79",
-      "name": "Brownie Square Pastry",
-      "cat": "pastries",
-      "price": 80,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 129,
-      "badge": "",
-      "sub": "Chocolate Pastries",
-      "img": "images/products/brownie-square-pastry.jpg",
-      "images": [
-        "images/products/brownie-square-pastry.jpg"
-      ],
-      "desc": "Brownie Square Pastry from Monginis, freshly made and delivered the same day."
-    },
-    {
-      "id": "p80",
-      "name": "Red Velvet Cheese Pastry",
-      "cat": "pastries",
-      "price": 105,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 88,
-      "badge": "",
-      "sub": "Fresh Cream Pastries",
-      "img": "images/products/red-velvet-cheese-pastry.jpg",
-      "images": [
-        "images/products/red-velvet-cheese-pastry.jpg"
-      ],
-      "desc": "Red Velvet Cheese Pastry from Monginis, freshly made and delivered the same day."
-    },
-    {
-      "id": "p81",
-      "name": "Rainbow Premium Pastry",
-      "cat": "pastries",
-      "price": 100,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 21,
-      "badge": "",
-      "sub": "Fresh Cream Pastries",
-      "desc": "Rainbow Premium Pastry from Monginis, freshly made and delivered the same day.",
-      "img": "images/products/rainbow-premium-pastry.jpg",
-      "images": [
-        "images/products/rainbow-premium-pastry.jpg"
-      ]
-    },
-    {
-      "id": "p82",
-      "name": "Rajbhog Pastry",
-      "cat": "pastries",
-      "price": 110,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 23,
-      "badge": "",
-      "sub": "Fresh Cream Pastries",
-      "desc": "Delicate vanilla sponge infused with rich Rajbhog cream, complemented by Rajbhog pieces and a graceful garnish of rose petals and pistachios.",
-      "img": "images/products/rajbhog-pastry.jpg",
-      "images": [
-        "images/products/rajbhog-pastry.jpg"
-      ]
-    },
-    {
-      "id": "p83",
-      "name": "Date & Walnut Pastry",
-      "cat": "pastries",
-      "price": 85,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 111,
-      "badge": "",
-      "sub": "Fresh Cream Pastries",
-      "desc": "Rich chocolate sponge paired with smooth date cream, elegantly finished with succulent dates and roasted walnut pieces.",
-      "img": "images/products/date-and-walnut-pastry.jpg",
-      "images": [
-        "images/products/date-and-walnut-pastry.jpg"
-      ]
-    },
-    {
-      "id": "p84",
-      "name": "Veg Burger",
-      "cat": "savouries",
-      "price": 60,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 46,
-      "badge": "",
-      "sub": "Veg Savories",
-      "desc": "Enjoy our Veg Burger made fresh to order with crispy patty, melted cheese, and loaded toppings. Order online now for quick delivery or pickup!",
-      "img": "images/products/veg-burger.jpeg",
-      "images": [
-        "images/products/veg-burger.jpeg"
-      ]
-    },
-    {
-      "id": "p85",
-      "name": "Chicken Burger",
-      "cat": "savouries",
-      "price": 65,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 41,
-      "badge": "",
-      "sub": "Non Veg Savouries",
-      "img": "images/products/chicken-burger.jpg",
-      "images": [
-        "images/products/chicken-burger.jpg"
-      ],
-      "desc": "Chicken Burger from Monginis, freshly made and delivered the same day."
-    },
-    {
-      "id": "p86",
-      "name": "Veg Patties",
-      "cat": "savouries",
-      "price": 48,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 83,
-      "badge": "",
-      "sub": "Veg Savories",
-      "img": "images/products/veg-patties.jpg",
-      "images": [
-        "images/products/veg-patties.jpg"
-      ],
-      "desc": "Veg Patties from Monginis, freshly made and delivered the same day."
-    },
-    {
-      "id": "p87",
-      "name": "Classic Veg Patties",
-      "cat": "savouries",
-      "price": 30,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 103,
-      "badge": "",
-      "sub": "Veg Savories",
-      "img": "images/products/classic-veg-patties.jpg",
-      "images": [
-        "images/products/classic-veg-patties.jpg"
-      ],
-      "desc": "Classic Veg Patties from Monginis, freshly made and delivered the same day."
-    },
-    {
-      "id": "p88",
-      "name": "Classic Chicken Patties",
-      "cat": "savouries",
-      "price": 27,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 186,
-      "badge": "",
-      "sub": "Non Veg Savouries",
-      "img": "images/products/classic-chicken-patties.jpg",
-      "images": [
-        "images/products/classic-chicken-patties.jpg"
-      ],
-      "desc": "Classic Chicken Patties from Monginis, freshly made and delivered the same day."
-    },
-    {
-      "id": "p89",
-      "name": "Paneer Patties",
-      "cat": "savouries",
-      "price": 48,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 70,
-      "badge": "",
-      "sub": "Veg Savories",
-      "img": "images/products/paneer-patties.jpg",
-      "images": [
-        "images/products/paneer-patties.jpg"
-      ],
-      "desc": "Paneer Patties from Monginis, freshly made and delivered the same day."
-    },
-    {
-      "id": "p90",
-      "name": "Chicken Tikka Roll",
-      "cat": "savouries",
-      "price": 60,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 175,
-      "badge": "",
-      "sub": "Non Veg Savouries",
-      "img": "images/products/chicken-tikka-roll.jpg",
-      "images": [
-        "images/products/chicken-tikka-roll.jpg"
-      ],
-      "desc": "Chicken Tikka Roll from Monginis, freshly made and delivered the same day."
-    },
-    {
-      "id": "p91",
-      "name": "Veg Pan Pizza",
-      "cat": "savouries",
-      "price": 60,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 164,
-      "badge": "",
-      "sub": "Veg Savories",
-      "img": "images/products/veg-pan-pizza.jpg",
-      "images": [
-        "images/products/veg-pan-pizza.jpg"
-      ],
-      "desc": "Veg Pan Pizza from Monginis, freshly made and delivered the same day."
-    },
-    {
-      "id": "p92",
-      "name": "Chicken Pan Pizza",
-      "cat": "savouries",
-      "price": 70,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 45,
-      "badge": "",
-      "sub": "Non Veg Savouries",
-      "img": "images/products/chicken-pan-pizza.jpg",
-      "images": [
-        "images/products/chicken-pan-pizza.jpg"
-      ],
-      "desc": "Chicken Pan Pizza from Monginis, freshly made and delivered the same day."
-    },
-    {
-      "id": "p93",
-      "name": "Chicken Cutlet",
-      "cat": "savouries",
-      "price": 40,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 145,
-      "badge": "",
-      "sub": "Non Veg Savouries",
-      "img": "images/products/chicken-cutlet.jpg",
-      "images": [
-        "images/products/chicken-cutlet.jpg"
-      ],
-      "desc": "Chicken Cutlet from Monginis, freshly made and delivered the same day."
-    },
-    {
-      "id": "p94",
-      "name": "Spicy Chicken Patties",
-      "cat": "savouries",
-      "price": 40,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 136,
-      "badge": "",
-      "sub": "Non Veg Savouries",
-      "img": "images/products/spicy-chicken-patties.jpg",
-      "images": [
-        "images/products/spicy-chicken-patties.jpg"
-      ],
-      "desc": "Spicy Chicken Patties from Monginis, freshly made and delivered the same day."
-    },
-    {
-      "id": "p95",
-      "name": "Chatpata Veg Puff",
-      "cat": "savouries",
-      "price": 45,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 172,
-      "badge": "",
-      "sub": "Veg Savories",
-      "desc": "This Chatpata Veg Puff features a golden, flaky crust filled with a tangy potato mix cooked with capsicum, peas, tomatoes, and aromatic spices. A touch of mustard seeds and fresh coriander adds a refined, zesty finish.",
-      "img": "images/products/chatpata-veg-puff.jpg",
-      "images": [
-        "images/products/chatpata-veg-puff.jpg"
-      ]
-    },
-    {
-      "id": "p96",
-      "name": "Chicken Afgani Puff",
-      "cat": "savouries",
-      "price": 55,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 81,
-      "badge": "",
-      "sub": "Non Veg Savouries",
-      "desc": "Golden, flaky puff pastry filled with a rich and creamy Afgani-style chicken filling, delicately seasoned for an indulgent savoury experience.",
-      "img": "images/products/chicken-afgani-puff.jpg",
-      "images": [
-        "images/products/chicken-afgani-puff.jpg"
-      ]
-    },
-    {
-      "id": "p97",
-      "name": "Paneer Chilli Puff",
-      "cat": "savouries",
-      "price": 55,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 180,
-      "badge": "",
-      "sub": "Veg Savories",
-      "desc": "Crispy, flaky pastry wrapped around a savoury paneer chilli filling, delivering a delightful fusion of spicy, tangy, and comforting flavours.",
-      "img": "images/products/paneer-chilli-puff.jpg",
-      "images": [
-        "images/products/paneer-chilli-puff.jpg"
-      ]
-    },
-    {
-      "id": "p98",
-      "name": "Veg Snacks Box",
-      "cat": "snacks-box",
-      "price": 299,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 181,
-      "badge": "",
-      "sub": "Party Snacks Box",
-      "desc": "Veg Snacks Box from Monginis, freshly made and delivered the same day.",
-      "img": "images/products/veg-snacks-box.jpg",
-      "images": [
-        "images/products/veg-snacks-box.jpg"
-      ]
-    },
-    {
-      "id": "p99",
-      "name": "Veg Snacks Box 2",
-      "cat": "snacks-box",
-      "price": 299,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 111,
-      "badge": "",
-      "sub": "Party Snacks Box",
-      "desc": "2 Black forest Pastries & Veg Burger & 1 Packet of potato Wafer chips & Potato Shells.",
-      "img": "images/products/veg-snacks-box-2.jpg",
-      "images": [
-        "images/products/veg-snacks-box-2.jpg"
-      ]
-    },
-    {
-      "id": "p100",
-      "name": "Veg Snacks Box 3",
-      "cat": "snacks-box",
-      "price": 299,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 112,
-      "badge": "",
-      "sub": "Party Snacks Box",
-      "desc": "2 Devil Delights Pastries & Veg Pizza & 1 Packet of potato Wafer chips & Cheese Balls.",
-      "img": "images/products/veg-snacks-box-3.jpg",
-      "images": [
-        "images/products/veg-snacks-box-3.jpg"
-      ]
-    },
-    {
-      "id": "p101",
-      "name": "Veg Snacks Box 4",
-      "cat": "snacks-box",
-      "price": 299,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 113,
-      "badge": "",
-      "sub": "Party Snacks Box",
-      "desc": "2 Dutch Truffle Pastries & Veg Pan Pizza & 1 Packet of potato Wafer chips & Cheese Balls.",
-      "img": "images/products/veg-snacks-box-4.jpg",
-      "images": [
-        "images/products/veg-snacks-box-4.jpg"
-      ]
-    },
-    {
-      "id": "p102",
-      "name": "The Quick Treat",
-      "cat": "snacks-box",
-      "price": 59,
-      "old": 69,
-      "rating": 4.5,
-      "reviews": 103,
-      "badge": "Sale",
-      "sub": "Mini Boxes",
-      "desc": "The perfect bite-sized snack adventure! This pack includes a crispy Potato Shell (crunchy, ready-to-eat chaat delight), a soft Tiffin Cake (moist, single-serving cake for a quick sweet treat), and a flaky Veg Classic Patties (golden puff pastry filled with spiced vegetables).",
-      "img": "images/products/the-quick-treat.jpg",
-      "images": [
-        "images/products/the-quick-treat.jpg"
-      ]
-    },
-    {
-      "id": "p103",
-      "name": "The Happy Combo",
-      "cat": "snacks-box",
-      "price": 79,
-      "old": 99,
-      "rating": 4.5,
-      "reviews": 108,
-      "badge": "Sale",
-      "sub": "Mini Boxes",
-      "desc": "A richer, more fulfilling snack time experience! Enjoy the irresistible crunch of a Potato Shell, the creamy layers of a Paneer Patties (flaky puff filled with soft spiced cottage cheese), a delightful Tiffin Cake, plus Any Tetra Pack.",
-      "img": "images/products/the-happy-combo.jpg",
-      "images": [
-        "images/products/the-happy-combo.jpg"
-      ]
-    },
-    {
-      "id": "p104",
-      "name": "The Mega Munchies Pack",
-      "cat": "snacks-box",
-      "price": 119,
-      "old": 149,
-      "rating": 4.8,
-      "reviews": 61,
-      "badge": "Sale",
-      "sub": "Mini Boxes",
-      "desc": "The ultimate Children's Day treat! This superior pack combines the crispy Potato Shell, the flavorful Paneer Patties, the decadent Devils Delite Pastry (a rich, dark chocolate sponge layered with smooth Dutch ganache), and Any Tetra Pack",
-      "img": "images/products/the-mega-munchies-pack.jpg",
-      "images": [
-        "images/products/the-mega-munchies-pack.jpg"
-      ]
-    },
-    {
-      "id": "p105",
-      "name": "Fruit N Nut Chocolate Bar ( 25 GMS )",
-      "cat": "chocolate",
-      "price": 40,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 74,
-      "badge": "",
-      "sub": "Chocolate Bar",
-      "desc": "Fruit N Nut Chocolate Bar",
-      "img": "images/products/fruit-n-nut-chocolate-bar-25-gms.jpg",
-      "images": [
-        "images/products/fruit-n-nut-chocolate-bar-25-gms.jpg"
-      ]
-    },
-    {
-      "id": "p106",
-      "name": "Red Roses Bouquet",
-      "cat": "chocolate",
-      "price": 75,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 145,
-      "badge": "",
-      "sub": "Chocolate Bouquet",
-      "img": "images/products/red-roses-bouquet.jpg",
-      "images": [
-        "images/products/red-roses-bouquet.jpg"
-      ],
-      "desc": "Red Roses Bouquet from Monginis, freshly made and delivered the same day."
-    },
-    {
-      "id": "p107",
-      "name": "Berry Blast Chocolate Bar ( 25 GMS )",
-      "cat": "chocolate",
-      "price": 40,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 41,
-      "badge": "",
-      "sub": "Chocolate Bar",
-      "img": "images/products/berry-blast-chocolate-bar-25-gms.jpg",
-      "images": [
-        "images/products/berry-blast-chocolate-bar-25-gms.jpg"
-      ],
-      "desc": "Berry Blast Chocolate Bar ( 25 GMS ) from Monginis, freshly made and delivered the same day."
-    },
-    {
-      "id": "p108",
-      "name": "Customized 3D Dog Theme Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 64,
-      "badge": "",
-      "sub": "Special Cakes",
-      "sizes": [
-        "2 Kg",
-        "2.5 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-dog-theme-cake.png",
-      "images": [
-        "images/products/customized-3d-dog-theme-cake.png"
-      ],
-      "desc": "Customized 3D Dog Theme Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p109",
-      "name": "Customized 3D Two Tier Doraemon Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 134,
-      "badge": "",
-      "sub": "Special Cakes",
-      "sizes": [
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-two-tier-doraemon-cake.png",
-      "images": [
-        "images/products/customized-3d-two-tier-doraemon-cake.png"
-      ],
-      "desc": "Customized 3D Two Tier Doraemon Cake from Monginis, freshly made and delivered the same day. Available from 3 Kg to 10 Kg."
-    },
-    {
-      "id": "p110",
-      "name": "Customized 3D Hulk & Spiderman Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 166,
-      "badge": "",
-      "sub": "Special Cakes",
-      "sizes": [
-        "2 Kg",
-        "2.5 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-hulk-and-spiderman-cake.png",
-      "images": [
-        "images/products/customized-3d-hulk-and-spiderman-cake.png"
-      ],
-      "desc": "Customized 3D Hulk & Spiderman Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p111",
-      "name": "2 Tier Special Fruit Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 150,
-      "badge": "",
-      "sub": "Special Cakes",
-      "sizes": [
-        "2.5 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/2-tier-special-fruit-cake.png",
-      "images": [
-        "images/products/2-tier-special-fruit-cake.png"
-      ],
-      "desc": "2 Tier Special Fruit Cake from Monginis, freshly made and delivered the same day. Available from 2.5 Kg to 10 Kg."
-    },
-    {
-      "id": "p112",
-      "name": "Customized 3D Mogli Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 91,
-      "badge": "",
-      "sub": "Special Cakes",
-      "sizes": [
-        "2 Kg",
-        "2.5 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-mogli-cake.png",
-      "images": [
-        "images/products/customized-3d-mogli-cake.png"
-      ],
-      "desc": "Customized 3D Mogli Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p113",
-      "name": "Customized 3D Cute Teady Bear Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 137,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "2 Kg",
-        "2.5 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-cute-teady-bear-cake.png",
-      "images": [
-        "images/products/customized-3d-cute-teady-bear-cake.png"
-      ],
-      "desc": "Customized 3D Cute Teady Bear Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p114",
-      "name": "Customized 3D Piano Theme Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 181,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "2 Kg",
-        "2.5 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-piano-theme-cake.png",
-      "images": [
-        "images/products/customized-3d-piano-theme-cake.png"
-      ],
-      "desc": "Customized 3D Piano Theme Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p115",
-      "name": "Customized 3D Cute Bunny 3D Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 139,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "2 Kg",
-        "2.5 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-cute-bunny-3d-cake.png",
-      "images": [
-        "images/products/customized-3d-cute-bunny-3d-cake.png"
-      ],
-      "desc": "Customized 3D Cute Bunny 3D Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p116",
-      "name": "Customized 3D BTS Army Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 63,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "2 Kg",
-        "2.5 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-bts-army-cake.png",
-      "images": [
-        "images/products/customized-3d-bts-army-cake.png"
-      ],
-      "desc": "Customized 3D BTS Army Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p117",
-      "name": "2 Tier Special Rose Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 61,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "2 Kg",
-        "2.5 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/2-tier-special-rose-cake.png",
-      "images": [
-        "images/products/2-tier-special-rose-cake.png"
-      ],
-      "desc": "2 Tier Special Rose Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p118",
-      "name": "Customized 3D Girl with Balloon Theme Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 125,
-      "badge": "",
-      "sub": "For Girl",
-      "sizes": [
-        "2 Kg",
-        "2.5 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-girl-with-balloon-theme-cake.jpg",
-      "images": [
-        "images/products/customized-3d-girl-with-balloon-theme-cake.jpg"
-      ],
-      "desc": "Customized 3D Girl with Balloon Theme Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p119",
-      "name": "Customize Special Cake For Boys",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 21,
-      "badge": "",
-      "sub": "For Boys",
-      "sizes": [
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customize-special-cake-for-boys.jpg",
-      "images": [
-        "images/products/customize-special-cake-for-boys.jpg"
-      ],
-      "desc": "Customize Special Cake For Boys from Monginis, freshly made and delivered the same day. Available from 1.5 Kg to 10 Kg."
-    },
-    {
-      "id": "p120",
-      "name": "Customize 3D Football Hero Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 136,
-      "badge": "",
-      "sub": "For Boys",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customize-3d-football-hero-cake.jpg",
-      "images": [
-        "images/products/customize-3d-football-hero-cake.jpg"
-      ],
-      "desc": "Customize 3D Football Hero Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p121",
-      "name": "Customized F1 Formula 3D Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 114,
-      "badge": "",
-      "sub": "For Boys",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-f1-formula-3d-cake.jpg",
-      "images": [
-        "images/products/customized-f1-formula-3d-cake.jpg"
-      ],
-      "desc": "Customized F1 Formula 3D Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p122",
-      "name": "Customize Football Special Round",
-      "cat": "customized-cake",
-      "price": 1550,
+      "id": "p37",
+      "name": "Red Velvet",
+      "cat": "gateaux",
+      "price": 72,
       "old": 0,
       "rating": 4.7,
       "reviews": 30,
       "badge": "",
-      "sub": "For Boys",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customize-football-special-round.jpg",
+      "desc": "Red Velvet from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/red-velvet.png",
       "images": [
-        "images/products/customize-football-special-round.jpg"
-      ],
-      "desc": "Customize Football Special Round from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p123",
-      "name": "Treat for HER",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 139,
-      "badge": "",
-      "sub": "For Girl",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Treat for HER from Monginis, freshly made and delivered the same day. Available from 0.5 Kg to 10 Kg."
-    },
-    {
-      "id": "p124",
-      "name": "Special Numerical Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 82,
-      "badge": "",
-      "sub": "Numeric Cake",
-      "sizes": [
-        "1 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg"
-      ],
-      "img": "images/products/special-numerical-cake.jpg",
-      "images": [
-        "images/products/special-numerical-cake.jpg"
-      ],
-      "desc": "Special Numerical Cake from Monginis, freshly made and delivered the same day. Available from 1 Kg to 9 Kg."
-    },
-    {
-      "id": "p125",
-      "name": "Special S Alphabet Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 80,
-      "badge": "",
-      "sub": "Alphabet Cakes",
-      "sizes": [
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Special S Alphabet Cake from Monginis, freshly made and delivered the same day. Available from 1 Kg to 10 Kg.",
-      "img": "images/products/special-s-alphabet-cake.jpg",
-      "images": [
-        "images/products/special-s-alphabet-cake.jpg"
+        "images/products/red-velvet.png"
       ]
     },
     {
-      "id": "p126",
-      "name": "Customized 1st Birthday Cake for Girl",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 30,
-      "badge": "",
-      "sub": "For Girl",
-      "sizes": [
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "desc": "Customized 3D First Birthday Cake for Girl",
-      "img": "images/products/customized-1st-birthday-cake-for-girl.jpg",
-      "images": [
-        "images/products/customized-1st-birthday-cake-for-girl.jpg"
-      ]
-    },
-    {
-      "id": "p127",
-      "name": "Customized 3D Doraemon Cartoon cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 104,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-doraemon-cartoon-cake.jpg",
-      "images": [
-        "images/products/customized-3d-doraemon-cartoon-cake.jpg"
-      ],
-      "desc": "Customized 3D Doraemon Cartoon cake from Monginis, freshly made and delivered the same day. Available from 1.5 Kg to 10 Kg."
-    },
-    {
-      "id": "p128",
-      "name": "Customized Makeup Cake 2 Tier For Girl",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 172,
-      "badge": "",
-      "sub": "For Girl",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Customized 3D Makeup Cake",
-      "img": "images/products/customized-makeup-cake-2-tier-for-girl.jpg",
-      "images": [
-        "images/products/customized-makeup-cake-2-tier-for-girl.jpg"
-      ]
-    },
-    {
-      "id": "p129",
-      "name": "Customized 3D Number 1 Train cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 139,
-      "badge": "",
-      "sub": "Numeric Cake",
-      "sizes": [
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-number-1-train-cake.jpg",
-      "images": [
-        "images/products/customized-3d-number-1-train-cake.jpg"
-      ],
-      "desc": "Customized 3D Number 1 Train cake from Monginis, freshly made and delivered the same day. Available from 3 Kg to 10 Kg."
-    },
-    {
-      "id": "p130",
-      "name": "Customized 3D Musical Instrument Themed Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 35,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-musical-instrument-themed-cake.jpg",
-      "images": [
-        "images/products/customized-3d-musical-instrument-themed-cake.jpg"
-      ],
-      "desc": "Customized 3D Musical Instrument Themed Cake from Monginis, freshly made and delivered the same day. Available from 3 Kg to 10 Kg."
-    },
-    {
-      "id": "p131",
-      "name": "Customized 3D Car Racing Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 43,
-      "badge": "",
-      "sub": "Alphabet Cakes",
-      "sizes": [
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-car-racing-cake.jpg",
-      "images": [
-        "images/products/customized-3d-car-racing-cake.jpg"
-      ],
-      "desc": "Customized 3D Car Racing Cake from Monginis, freshly made and delivered the same day. Available from 3 Kg to 10 Kg."
-    },
-    {
-      "id": "p132",
-      "name": "Custimized 3D A Alphabet Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 55,
-      "badge": "",
-      "sub": "Alphabet Cakes",
-      "sizes": [
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/custimized-3d-a-alphabet-cake.jpg",
-      "images": [
-        "images/products/custimized-3d-a-alphabet-cake.jpg"
-      ],
-      "desc": "Custimized 3D A Alphabet Cake from Monginis, freshly made and delivered the same day. Available from 3 Kg to 10 Kg."
-    },
-    {
-      "id": "p133",
-      "name": "Customized Pooh Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 122,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "img": "images/products/customized-pooh-cake.jpg",
-      "images": [
-        "images/products/customized-pooh-cake.jpg"
-      ],
-      "desc": "Customized Pooh Cake from Monginis, freshly made and delivered the same day. Available from 1.5 Kg to 5 Kg."
-    },
-    {
-      "id": "p134",
-      "name": "Customized Princess Crown",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 32,
-      "badge": "",
-      "sub": "For Girl",
-      "sizes": [
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-princess-crown.jpg",
-      "images": [
-        "images/products/customized-princess-crown.jpg"
-      ],
-      "desc": "Customized Princess Crown from Monginis, freshly made and delivered the same day. Available from 1.5 Kg to 10 Kg."
-    },
-    {
-      "id": "p135",
-      "name": "Customized Teady cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 119,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "img": "images/products/customized-teady-cake.jpg",
-      "images": [
-        "images/products/customized-teady-cake.jpg"
-      ],
-      "desc": "Customized Teady cake from Monginis, freshly made and delivered the same day. Available from 1.5 Kg to 5 Kg."
-    },
-    {
-      "id": "p136",
-      "name": "Customized Designer",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 45,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-designer.jpg",
-      "images": [
-        "images/products/customized-designer.jpg"
-      ],
-      "desc": "Customized Designer from Monginis, freshly made and delivered the same day. Available from 1.5 Kg to 10 Kg."
-    },
-    {
-      "id": "p137",
-      "name": "Customized mermaid",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 75,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-mermaid.jpg",
-      "images": [
-        "images/products/customized-mermaid.jpg"
-      ],
-      "desc": "Customized mermaid from Monginis, freshly made and delivered the same day. Available from 1.5 Kg to 10 Kg."
-    },
-    {
-      "id": "p138",
-      "name": "Customised 3D 3 Tier Candy Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 104,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customised-3d-3-tier-candy-cake.webp",
-      "images": [
-        "images/products/customised-3d-3-tier-candy-cake.webp"
-      ],
-      "desc": "Customised 3D 3 Tier Candy Cake from Monginis, freshly made and delivered the same day. Available from 3 Kg to 10 Kg."
-    },
-    {
-      "id": "p139",
-      "name": "Customised 3D Animal Kingdom Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 57,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customised-3d-animal-kingdom-cake.jpg",
-      "images": [
-        "images/products/customised-3d-animal-kingdom-cake.jpg"
-      ],
-      "desc": "Customised 3D Animal Kingdom Cake from Monginis, freshly made and delivered the same day. Available from 3 Kg to 10 Kg."
-    },
-    {
-      "id": "p140",
-      "name": "Customised 3D Royal Princess Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 44,
-      "badge": "",
-      "sub": "For Girl",
-      "sizes": [
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customised-3d-royal-princess-cake.jpg",
-      "images": [
-        "images/products/customised-3d-royal-princess-cake.jpg"
-      ],
-      "desc": "Customised 3D Royal Princess Cake from Monginis, freshly made and delivered the same day. Available from 3 Kg to 10 Kg."
-    },
-    {
-      "id": "p141",
-      "name": "Customised 3D Minion 2 Tier Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 154,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customised-3d-minion-2-tier-cake.jpg",
-      "images": [
-        "images/products/customised-3d-minion-2-tier-cake.jpg"
-      ],
-      "desc": "Customised 3D Minion 2 Tier Cake from Monginis, freshly made and delivered the same day. Available from 3 Kg to 10 Kg."
-    },
-    {
-      "id": "p142",
-      "name": "Customised 3D Snowman Theme Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 154,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customised-3d-snowman-theme-cake.jpg",
-      "images": [
-        "images/products/customised-3d-snowman-theme-cake.jpg"
-      ],
-      "desc": "Customised 3D Snowman Theme Cake from Monginis, freshly made and delivered the same day. Available from 3 Kg to 10 Kg."
-    },
-    {
-      "id": "p143",
-      "name": "Customised 3D Handbag Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 109,
-      "badge": "",
-      "sub": "For Girl",
-      "sizes": [
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customised-3d-handbag-cake.jpg",
-      "images": [
-        "images/products/customised-3d-handbag-cake.jpg"
-      ],
-      "desc": "Customised 3D Handbag Cake from Monginis, freshly made and delivered the same day. Available from 3 Kg to 10 Kg."
-    },
-    {
-      "id": "p144",
-      "name": "Customised 3D Mohanna Cartoon Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 142,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customised-3d-mohanna-cartoon-cake.jpg",
-      "images": [
-        "images/products/customised-3d-mohanna-cartoon-cake.jpg"
-      ],
-      "desc": "Customised 3D Mohanna Cartoon Cake from Monginis, freshly made and delivered the same day. Available from 3 Kg to 10 Kg."
-    },
-    {
-      "id": "p145",
-      "name": "Customised 3D Doraemon Theme Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 92,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customised-3d-doraemon-theme-cake.jpg",
-      "images": [
-        "images/products/customised-3d-doraemon-theme-cake.jpg"
-      ],
-      "desc": "Customised 3D Doraemon Theme Cake from Monginis, freshly made and delivered the same day. Available from 3 Kg to 10 Kg."
-    },
-    {
-      "id": "p146",
-      "name": "Customized 3D Number 1 Shaped Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 66,
-      "badge": "",
-      "sub": "Numeric Cake",
-      "sizes": [
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-number-1-shaped-cake.webp",
-      "images": [
-        "images/products/customized-3d-number-1-shaped-cake.webp"
-      ],
-      "desc": "Customized 3D Number 1 Shaped Cake from Monginis, freshly made and delivered the same day. Available from 3 Kg to 10 Kg."
-    },
-    {
-      "id": "p147",
-      "name": "Customized 3D Princess Castle Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 170,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-princess-castle-cake.webp",
-      "images": [
-        "images/products/customized-3d-princess-castle-cake.webp"
-      ],
-      "desc": "Customized 3D Princess Castle Cake from Monginis, freshly made and delivered the same day. Available from 4 Kg to 10 Kg."
-    },
-    {
-      "id": "p148",
-      "name": "Customized 3D Mickey Mouse Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 96,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-mickey-mouse-cake.webp",
-      "images": [
-        "images/products/customized-3d-mickey-mouse-cake.webp"
-      ],
-      "desc": "Customized 3D Mickey Mouse Cake from Monginis, freshly made and delivered the same day. Available from 3 Kg to 10 Kg."
-    },
-    {
-      "id": "p149",
-      "name": "Customised 3D Panda Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 170,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customised-3d-panda-cake.webp",
-      "images": [
-        "images/products/customised-3d-panda-cake.webp"
-      ],
-      "desc": "Customised 3D Panda Cake from Monginis, freshly made and delivered the same day. Available from 3 Kg to 10 Kg."
-    },
-    {
-      "id": "p150",
-      "name": "Customised 3D Thomas Train Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 36,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customised-3d-thomas-train-cake.webp",
-      "images": [
-        "images/products/customised-3d-thomas-train-cake.webp"
-      ],
-      "desc": "Customised 3D Thomas Train Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p151",
-      "name": "2 Tier Anniversary Special Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 122,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/2-tier-anniversary-special-cake.webp",
-      "images": [
-        "images/products/2-tier-anniversary-special-cake.webp"
-      ],
-      "desc": "2 Tier Anniversary Special Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p152",
-      "name": "Customised 3D Proposal Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 132,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Customised 3D Proposal Heart Cake",
-      "img": "images/products/customised-3d-proposal-cake.jpg",
-      "images": [
-        "images/products/customised-3d-proposal-cake.jpg"
-      ]
-    },
-    {
-      "id": "p153",
-      "name": "Customised 3D T Shirt Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 154,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customised-3d-t-shirt-cake.jpg",
-      "images": [
-        "images/products/customised-3d-t-shirt-cake.jpg"
-      ],
-      "desc": "Customised 3D T Shirt Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p154",
-      "name": "Customised 3D Pool Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 100,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customised-3d-pool-cake.jpg",
-      "images": [
-        "images/products/customised-3d-pool-cake.jpg"
-      ],
-      "desc": "Customised 3D Pool Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p155",
-      "name": "Customized 3D Monkey Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 56,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-monkey-cake.jpg",
-      "images": [
-        "images/products/customized-3d-monkey-cake.jpg"
-      ],
-      "desc": "Customized 3D Monkey Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p156",
-      "name": "Customized 3D Teddy Bear Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 19,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-teddy-bear-cake.jpg",
-      "images": [
-        "images/products/customized-3d-teddy-bear-cake.jpg"
-      ],
-      "desc": "Customized 3D Teddy Bear Cake from Monginis, freshly made and delivered the same day. Available from 1.5 Kg to 10 Kg."
-    },
-    {
-      "id": "p157",
-      "name": "Customized 3D Minion Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 185,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-minion-cake.jpg",
-      "images": [
-        "images/products/customized-3d-minion-cake.jpg"
-      ],
-      "desc": "Customized 3D Minion Cake from Monginis, freshly made and delivered the same day. Available from 1.5 Kg to 10 Kg."
-    },
-    {
-      "id": "p158",
-      "name": "Customized 3D Aeroplane Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 82,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-aeroplane-cake.jpg",
-      "images": [
-        "images/products/customized-3d-aeroplane-cake.jpg"
-      ],
-      "desc": "Customized 3D Aeroplane Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p159",
-      "name": "Customized 3D Piano and Guitar Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 57,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Customized 3D Piano and Guitar Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg.",
-      "img": "images/products/customized-3d-piano-and-guitar-cake.jpg",
-      "images": [
-        "images/products/customized-3d-piano-and-guitar-cake.jpg"
-      ]
-    },
-    {
-      "id": "p160",
-      "name": "Customized 3D Snowman Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 70,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-snowman-cake.jpg",
-      "images": [
-        "images/products/customized-3d-snowman-cake.jpg"
-      ],
-      "desc": "Customized 3D Snowman Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p161",
-      "name": "Customized 3D Doctor Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 106,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-doctor-cake.jpg",
-      "images": [
-        "images/products/customized-3d-doctor-cake.jpg"
-      ],
-      "desc": "Customized 3D Doctor Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p162",
-      "name": "Customized Stadium Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 93,
-      "badge": "",
-      "sub": "For Boys",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "Customised 3D Stadium Cake",
-      "img": "images/products/customized-stadium-cake.jpg",
-      "images": [
-        "images/products/customized-stadium-cake.jpg"
-      ]
-    },
-    {
-      "id": "p163",
-      "name": "Customised 3D Makeup Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 111,
-      "badge": "",
-      "sub": "For Girl",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customised-3d-makeup-cake.jpg",
-      "images": [
-        "images/products/customised-3d-makeup-cake.jpg"
-      ],
-      "desc": "Customised 3D Makeup Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p164",
-      "name": "Customised 3D Football Stadium Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 44,
-      "badge": "",
-      "sub": "For Boys",
-      "sizes": [
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customised-3d-football-stadium-cake.jpg",
-      "images": [
-        "images/products/customised-3d-football-stadium-cake.jpg"
-      ],
-      "desc": "Customised 3D Football Stadium Cake from Monginis, freshly made and delivered the same day. Available from 3 Kg to 10 Kg."
-    },
-    {
-      "id": "p165",
-      "name": "Customized 3D Jungle Party Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 44,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-jungle-party-cake.jpg",
-      "images": [
-        "images/products/customized-3d-jungle-party-cake.jpg"
-      ],
-      "desc": "Customized 3D Jungle Party Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p166",
-      "name": "Customised 3D Mickey Mouse First Birth",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 152,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customised-3d-mickey-mouse-first-birth.jpg",
-      "images": [
-        "images/products/customised-3d-mickey-mouse-first-birth.jpg"
-      ],
-      "desc": "Customised 3D Mickey Mouse First Birth from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p167",
-      "name": "Customised 3D Zoo Zoo Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 154,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customised-3d-zoo-zoo-cake.jpg",
-      "images": [
-        "images/products/customised-3d-zoo-zoo-cake.jpg"
-      ],
-      "desc": "Customised 3D Zoo Zoo Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p168",
-      "name": "Customised 3D Elephant Birthday Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 108,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customised-3d-elephant-birthday-cake.jpg",
-      "images": [
-        "images/products/customised-3d-elephant-birthday-cake.jpg"
-      ],
-      "desc": "Customised 3D Elephant Birthday Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p169",
-      "name": "Customized 3D First Birthday Micky Mouse Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 18,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-first-birthday-micky-mouse-cake.jpg",
-      "images": [
-        "images/products/customized-3d-first-birthday-micky-mouse-cake.jpg"
-      ],
-      "desc": "Customized 3D First Birthday Micky Mouse Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p170",
-      "name": "Customised 3D Gift Box",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 49,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customised-3d-gift-box.jpg",
-      "images": [
-        "images/products/customised-3d-gift-box.jpg"
-      ],
-      "desc": "Customised 3D Gift Box from Monginis, freshly made and delivered the same day. Available from 1.5 Kg to 10 Kg."
-    },
-    {
-      "id": "p171",
-      "name": "Mickey Club House",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 185,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/mickey-club-house.jpg",
-      "images": [
-        "images/products/mickey-club-house.jpg"
-      ],
-      "desc": "Mickey Club House from Monginis, freshly made and delivered the same day. Available from 1.5 Kg to 10 Kg."
-    },
-    {
-      "id": "p172",
-      "name": "Hot Wheel Tier",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 45,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/hot-wheel-tier.jpg",
-      "images": [
-        "images/products/hot-wheel-tier.jpg"
-      ],
-      "desc": "Hot Wheel Tier from Monginis, freshly made and delivered the same day. Available from 1.5 Kg to 10 Kg."
-    },
-    {
-      "id": "p173",
-      "name": "Minnie Mouse",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 22,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/minnie-mouse.jpg",
-      "images": [
-        "images/products/minnie-mouse.jpg"
-      ],
-      "desc": "Minnie Mouse from Monginis, freshly made and delivered the same day. Available from 1.5 Kg to 10 Kg."
-    },
-    {
-      "id": "p174",
-      "name": "Baby Shower Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 39,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/baby-shower-cake.jpg",
-      "images": [
-        "images/products/baby-shower-cake.jpg"
-      ],
-      "desc": "Baby Shower Cake from Monginis, freshly made and delivered the same day. Available from 1.5 Kg to 10 Kg."
-    },
-    {
-      "id": "p175",
-      "name": "Customized 3D Makeup Theme Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 149,
-      "badge": "",
-      "sub": "For Girl",
-      "sizes": [
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-makeup-theme-cake.jpg",
-      "images": [
-        "images/products/customized-3d-makeup-theme-cake.jpg"
-      ],
-      "desc": "Customized 3D Makeup Theme Cake from Monginis, freshly made and delivered the same day. Available from 3 Kg to 10 Kg."
-    },
-    {
-      "id": "p176",
-      "name": "Customized 3D Angry Birds Themed Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 83,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-angry-birds-themed-cake.jpg",
-      "images": [
-        "images/products/customized-3d-angry-birds-themed-cake.jpg"
-      ],
-      "desc": "Customized 3D Angry Birds Themed Cake from Monginis, freshly made and delivered the same day. Available from 1.5 Kg to 10 Kg."
-    },
-    {
-      "id": "p177",
-      "name": "Customized 3D Pink Teddy Bear Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 137,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-pink-teddy-bear-cake.jpg",
-      "images": [
-        "images/products/customized-3d-pink-teddy-bear-cake.jpg"
-      ],
-      "desc": "Customized 3D Pink Teddy Bear Cake from Monginis, freshly made and delivered the same day. Available from 3 Kg to 10 Kg."
-    },
-    {
-      "id": "p178",
-      "name": "Customised 3D Hello Kitty Cartoon Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 113,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customised-3d-hello-kitty-cartoon-cake.jpg",
-      "images": [
-        "images/products/customised-3d-hello-kitty-cartoon-cake.jpg"
-      ],
-      "desc": "Customised 3D Hello Kitty Cartoon Cake from Monginis, freshly made and delivered the same day. Available from 3 Kg to 10 Kg."
-    },
-    {
-      "id": "p179",
-      "name": "Customised 3D Candy Theme Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 66,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customised-3d-candy-theme-cake.jpg",
-      "images": [
-        "images/products/customised-3d-candy-theme-cake.jpg"
-      ],
-      "desc": "Customised 3D Candy Theme Cake from Monginis, freshly made and delivered the same day. Available from 3 Kg to 10 Kg."
-    },
-    {
-      "id": "p180",
-      "name": "Heart Shape 2 Tier Special Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 77,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/heart-shape-2-tier-special-cake.jpg",
-      "images": [
-        "images/products/heart-shape-2-tier-special-cake.jpg"
-      ],
-      "desc": "Heart Shape 2 Tier Special Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p181",
-      "name": "Customized 3D Angry Birds Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 102,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-angry-birds-cake.jpg",
-      "images": [
-        "images/products/customized-3d-angry-birds-cake.jpg"
-      ],
-      "desc": "Customized 3D Angry Birds Cake from Monginis, freshly made and delivered the same day. Available from 1.5 Kg to 10 Kg."
-    },
-    {
-      "id": "p182",
-      "name": "Customized 3D Cute Bunny",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 158,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-cute-bunny.png",
-      "images": [
-        "images/products/customized-3d-cute-bunny.png"
-      ],
-      "desc": "Customized 3D Cute Bunny from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p183",
-      "name": "3D Gymnastics Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 76,
-      "badge": "",
-      "sub": "3D Cake",
-      "sizes": [
-        "2 Kg",
-        "2.5 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/3d-gymnastics-cake.jpg",
-      "images": [
-        "images/products/3d-gymnastics-cake.jpg"
-      ],
-      "desc": "3D Gymnastics Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p184",
-      "name": "Customized 3D Unicorn Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 57,
-      "badge": "",
-      "sub": "Special Cakes",
-      "sizes": [
-        "2 Kg",
-        "2.5 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-unicorn-cake.png",
-      "images": [
-        "images/products/customized-3d-unicorn-cake.png"
-      ],
-      "desc": "Customized 3D Unicorn Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p185",
-      "name": "Customized 3D Spiderman Cake",
-      "cat": "customized-cake",
-      "price": 1550,
+      "id": "p38",
+      "name": "Swiss Miss",
+      "cat": "gateaux",
+      "price": 55,
       "old": 0,
       "rating": 4.8,
       "reviews": 16,
       "badge": "",
-      "sub": "Special Cakes",
-      "sizes": [
-        "2 Kg",
-        "2.5 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-spiderman-cake.png",
+      "desc": "This decadent gâteaux features layers of moist chocolate sponge filled with creamy chocolate mousse, infused with the comforting flavor of Swiss Miss. Topped with a smooth chocolate ganache. Order Now ?",
+      "img": "images/products/swiss-miss.jpg",
       "images": [
-        "images/products/customized-3d-spiderman-cake.png"
-      ],
-      "desc": "Customized 3D Spiderman Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p186",
-      "name": "Customized 3D Old Man Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 74,
-      "badge": "",
-      "sub": "Special Cakes",
-      "sizes": [
-        "2 Kg",
-        "2.5 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-old-man-cake.png",
-      "images": [
-        "images/products/customized-3d-old-man-cake.png"
-      ],
-      "desc": "Customized 3D Old Man Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p187",
-      "name": "Customized 3D Jungle Kingdom Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 99,
-      "badge": "",
-      "sub": "Special Cakes",
-      "sizes": [
-        "2.5 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-jungle-kingdom-cake.png",
-      "images": [
-        "images/products/customized-3d-jungle-kingdom-cake.png"
-      ],
-      "desc": "Customized 3D Jungle Kingdom Cake from Monginis, freshly made and delivered the same day. Available from 2.5 Kg to 10 Kg."
-    },
-    {
-      "id": "p188",
-      "name": "Customized 3D Shirt Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 181,
-      "badge": "",
-      "sub": "For Boys",
-      "sizes": [
-        "2 Kg",
-        "2.5 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-shirt-cake.png",
-      "images": [
-        "images/products/customized-3d-shirt-cake.png"
-      ],
-      "desc": "Customized 3D Shirt Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p189",
-      "name": "Customized 3D Superhero Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 12,
-      "badge": "",
-      "sub": "Special Cakes",
-      "sizes": [
-        "2 Kg",
-        "2.5 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-superhero-cake.png",
-      "images": [
-        "images/products/customized-3d-superhero-cake.png"
-      ],
-      "desc": "Customized 3D Superhero Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p190",
-      "name": "Customized 3D Animal Theme Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 76,
-      "badge": "",
-      "sub": "Special Cakes",
-      "sizes": [
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "img": "images/products/customized-3d-animal-theme-cake.png",
-      "images": [
-        "images/products/customized-3d-animal-theme-cake.png"
-      ],
-      "desc": "Customized 3D Animal Theme Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 5 Kg."
-    },
-    {
-      "id": "p191",
-      "name": "Customized 3D Dinasour Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 38,
-      "badge": "",
-      "sub": "Special Cakes",
-      "sizes": [
-        "2 Kg",
-        "2.5 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-dinasour-cake.png",
-      "images": [
-        "images/products/customized-3d-dinasour-cake.png"
-      ],
-      "desc": "Customized 3D Dinasour Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p192",
-      "name": "Customized 3D Train & Boy Cake",
-      "cat": "customized-cake",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 107,
-      "badge": "",
-      "sub": "For Boys",
-      "sizes": [
-        "2 Kg",
-        "2.5 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/customized-3d-train-and-boy-cake.png",
-      "images": [
-        "images/products/customized-3d-train-and-boy-cake.png"
-      ],
-      "desc": "Customized 3D Train & Boy Cake from Monginis, freshly made and delivered the same day. Available from 2 Kg to 10 Kg."
-    },
-    {
-      "id": "p193",
-      "name": "Milky Angel Pastry",
-      "cat": "new-launch",
-      "price": 70,
-      "old": 0,
-      "rating": 4.8,
-      "reviews": 161,
-      "badge": "New",
-      "sub": "Pastry",
-      "desc": "Soft chocolate sponge, creamy milk chocolate ganache, and a Cadbury chocolate shot on top. A little slice of comfort that melts your worries away.",
-      "img": "images/products/milky-angel-pastry.jpg",
-      "images": [
-        "images/products/milky-angel-pastry.jpg"
+        "images/products/swiss-miss.jpg"
       ]
     },
     {
-      "id": "p194",
-      "name": "Butterfly Bliss Cake (2-tier)",
-      "cat": "new-launch",
-      "price": 950,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 187,
-      "badge": "New",
-      "sub": "Cake",
-      "desc": "A premium 2-tier vanilla sponge filled with smooth strawberry cream, finished in soft purple-white tones and elegant butterfly décor. A luxurious yet approachable celebration cake perfect for anyone browsing for the best cake online.",
-      "img": "images/products/butterfly-bliss-cake-2-tier.jpg",
-      "images": [
-        "images/products/butterfly-bliss-cake-2-tier.jpg"
-      ]
-    },
-    {
-      "id": "p195",
-      "name": "Royal Luxe Cake (2-tier) 750 Gms",
-      "cat": "new-launch",
-      "price": 950,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 173,
-      "badge": "New",
-      "sub": "Cake",
-      "desc": "A rich 2-tier chocolate sponge layered with mousse cream, finished with dark-light chocolate swirls and a glossy drip. Golden accents make it a luxurious yet inviting premium chocolate cake for any celebration.",
-      "img": "images/products/royal-luxe-cake-2-tier-750-gms.jpg",
-      "images": [
-        "images/products/royal-luxe-cake-2-tier-750-gms.jpg"
-      ]
-    },
-    {
-      "id": "p196",
-      "name": "Pineapple Paradise Cake",
-      "cat": "new-launch",
-      "price": 950,
+      "id": "p39",
+      "name": "Fadge Gateaux",
+      "cat": "gateaux",
+      "price": 55,
       "old": 0,
       "rating": 4.7,
-      "reviews": 30,
-      "badge": "New",
-      "sub": "Cake",
-      "desc": "Soft vanilla sponge layered with luscious fresh cream and pineapple chunks. Coated with smooth topping cream, finished with transparent yellow gel, elegant chocolate garnish, and premium molded fondant chocolate strips for a rich, celebratory indulgence.",
-      "img": "images/products/pineapple-paradise-cake.jpg",
+      "reviews": 155,
+      "badge": "",
+      "desc": "Fadge Gateaux from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/fadge-gateaux.jpg",
       "images": [
-        "images/products/pineapple-paradise-cake.jpg"
+        "images/products/fadge-gateaux.jpg"
       ]
     },
     {
-      "id": "p197",
-      "name": "Lush Jamun Pastry",
-      "cat": "new-launch",
-      "price": 110,
+      "id": "p40",
+      "name": "Gateaux Strawberry",
+      "cat": "gateaux",
+      "price": 30,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 133,
+      "badge": "",
+      "desc": "Gateaux Strawberry from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/gateaux-strawberry.jpg",
+      "images": [
+        "images/products/gateaux-strawberry.jpg"
+      ]
+    },
+    {
+      "id": "p41",
+      "name": "Red Velvet Gateaux",
+      "cat": "gateaux",
+      "price": 55,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 153,
+      "badge": "",
+      "desc": "Red Velvet Gateaux from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/red-velvet-gateaux.jpg",
+      "images": [
+        "images/products/red-velvet-gateaux.jpg"
+      ]
+    },
+    {
+      "id": "p42",
+      "name": "Strawberry Gateaux",
+      "cat": "gateaux",
+      "price": 39,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 35,
+      "badge": "",
+      "desc": "Strawberry Gateaux from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/strawberry-gateaux.jpg",
+      "images": [
+        "images/products/strawberry-gateaux.jpg"
+      ]
+    },
+    {
+      "id": "p43",
+      "name": "Jersey",
+      "cat": "gateaux",
+      "price": 39,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 13,
+      "badge": "",
+      "desc": "luxurious dessert that combines layers of moist sponge cake with velvety cream, inspired by the elegance of Jersey flavors",
+      "img": "images/products/jersey.jpg",
+      "images": [
+        "images/products/jersey.jpg"
+      ]
+    },
+    {
+      "id": "p44",
+      "name": "Choco Lover",
+      "cat": "gateaux",
+      "price": 25,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 23,
+      "badge": "",
+      "desc": "Choco Lover from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/choco-lover.jpg",
+      "images": [
+        "images/products/choco-lover.jpg"
+      ]
+    },
+    {
+      "id": "p45",
+      "name": "Cheese Cake Blueberry",
+      "cat": "gateaux",
+      "price": 87,
       "old": 0,
       "rating": 4.8,
-      "reviews": 31,
-      "badge": "New",
-      "sub": "Pastry",
-      "desc": "Moist chocolate sponge with indulgent Gulab Jamun cream, enriched with soft Gulab Jamun pieces and delicately garnished with pistachio flakes.",
-      "img": "images/products/lush-jamun-pastry.jpg",
+      "reviews": 36,
+      "badge": "",
+      "desc": "Cheese Cake Blueberry from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/cheese-cake-blueberry.jpg",
       "images": [
-        "images/products/lush-jamun-pastry.jpg"
+        "images/products/cheese-cake-blueberry.jpg"
       ]
     },
     {
-      "id": "p198",
-      "name": "Velvet Bloom Cake 750 GMS",
-      "cat": "new-launch",
-      "price": 950,
+      "id": "p46",
+      "name": "Rocher Dom",
+      "cat": "gateaux",
+      "price": 47,
       "old": 0,
       "rating": 4.5,
-      "reviews": 113,
-      "badge": "New",
-      "sub": "Cake",
-      "desc": "A luxurious vanilla sponge with velvety cream filling, beautifully decorated with premium chocolate curls, floral garnishes, and sugar pearls.",
-      "img": "images/products/velvet-bloom-cake-750-gms.jpg",
+      "reviews": 58,
+      "badge": "",
+      "desc": "Indulge in layers of rich chocolate sponge cake filled with luscious chocolate cream, perfectly paired with pistachio kunafa and the irresistible crunch of roasted peanuts Order Now!",
+      "img": "images/products/rocher-dom.jpg",
       "images": [
-        "images/products/velvet-bloom-cake-750-gms.jpg"
+        "images/products/rocher-dom.jpg"
       ]
     },
     {
-      "id": "p199",
-      "name": "Platinum Bow Cake 750 Gms",
-      "cat": "new-launch",
-      "price": 950,
+      "id": "p47",
+      "name": "Fruit Gateaux",
+      "cat": "gateaux",
+      "price": 47,
       "old": 0,
       "rating": 4.9,
-      "reviews": 162,
-      "badge": "New",
-      "sub": "Cake",
-      "desc": "Indulge in the rich flavours of chocolate sponge, smooth vanilla cream and chocolate mousse, topped with Dutch chocolate ganache and elegant chocolate decorations for a premium finish.",
-      "img": "images/products/platinum-bow-cake-750-gms.jpg",
+      "reviews": 82,
+      "badge": "",
+      "desc": "Fruit Gateaux from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/fruit-gateaux.jpg",
       "images": [
-        "images/products/platinum-bow-cake-750-gms.jpg"
+        "images/products/fruit-gateaux.jpg"
       ]
     },
     {
-      "id": "p200",
-      "name": "Angel Delight Cake",
-      "cat": "new-launch",
-      "price": 1375,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 173,
-      "badge": "New",
-      "sub": "Cake",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "desc": "Indulge in the rich taste of Monginis Angel Delight Cake, featuring layers of dark chocolate sponge, silky-smooth milk chocolate cream and rich chocolate ganache. A perfect treat for chocolate lovers.",
-      "img": "images/products/angel-delight-cake.jpg",
-      "images": [
-        "images/products/angel-delight-cake.jpg"
-      ]
-    },
-    {
-      "id": "p201",
-      "name": "Choco Moon Cake",
-      "cat": "new-launch",
-      "price": 1375,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 130,
-      "badge": "New",
-      "sub": "Cake",
-      "sizes": [
-        "0.5 Kg",
-        "1 Kg",
-        "1.5 Kg",
-        "2 Kg",
-        "3 Kg",
-        "4 Kg",
-        "5 Kg"
-      ],
-      "desc": "Make your special moments sweeter with Monginis Choco Moon Cake. Featuring chocolate sponge, a rich Dutch chocolate ganache coating and elegant chocolate decorations, this cake is perfect for every celebration.",
-      "img": "images/products/choco-moon-cake.jpg",
-      "images": [
-        "images/products/choco-moon-cake.jpg"
-      ]
-    },
-    {
-      "id": "p202",
-      "name": "Crunchy Mousse Tub Cake",
-      "cat": "new-launch",
-      "price": 180,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 182,
-      "badge": "New",
-      "sub": "Pastry",
-      "desc": "A treat made for chocolate lovers! Enjoy the goodness of moist chocolate sponge, rich chocolate mousse with a crunchy bite and crispy chocolate wafers, all packed into one indulgent tub.",
-      "img": "images/products/crunchy-mousse-tub-cake.jpg",
-      "images": [
-        "images/products/crunchy-mousse-tub-cake.jpg"
-      ]
-    },
-    {
-      "id": "p203",
-      "name": "Pizza Bread 4 PCS",
-      "cat": "bakery-crunch",
-      "price": 45,
+      "id": "p48",
+      "name": "Choco Roll Gnash",
+      "cat": "gateaux",
+      "price": 72,
       "old": 0,
       "rating": 4.8,
-      "reviews": 121,
+      "reviews": 111,
       "badge": "",
-      "sub": "Breads",
-      "desc": "Pizza Bread 4 PCS from Monginis, freshly made and delivered the same day.",
-      "img": "images/products/pizza-bread-4-pcs.jpg",
+      "desc": "Choco Roll Gnash from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/choco-roll-gnash.jpg",
       "images": [
-        "images/products/pizza-bread-4-pcs.jpg"
+        "images/products/choco-roll-gnash.jpg"
       ]
     },
     {
-      "id": "p204",
-      "name": "Shrewsbury Cookies ( 200 GMS )",
-      "cat": "bakery-crunch",
-      "price": 80,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 62,
-      "badge": "",
-      "sub": "Cookies",
-      "desc": "A famous, delicate, eggless Indian shortbread cookie, typically light and crumbly.",
-      "img": "images/products/shrewsbury-cookies-200-gms.jpg",
-      "images": [
-        "images/products/shrewsbury-cookies-200-gms.jpg"
-      ]
-    },
-    {
-      "id": "p205",
-      "name": "Osmania Cookies ( 200 GMS )",
-      "cat": "bakery-crunch",
-      "price": 80,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 180,
-      "badge": "",
-      "sub": "Cookies",
-      "desc": "Classic Osmania-style cookies with a mild sweetness and rich buttery taste",
-      "img": "images/products/osmania-cookies-200-gms.jpg",
-      "images": [
-        "images/products/osmania-cookies-200-gms.jpg"
-      ]
-    },
-    {
-      "id": "p206",
-      "name": "Fruity Cookies ( 200 GMS )",
-      "cat": "bakery-crunch",
-      "price": 80,
-      "old": 0,
-      "rating": 4.6,
-      "reviews": 139,
-      "badge": "",
-      "sub": "Cookies",
-      "desc": "Crunchy cookies loaded with fruity bits for a sweet, colourful bite",
-      "img": "images/products/fruity-cookies-200-gms.jpg",
-      "images": [
-        "images/products/fruity-cookies-200-gms.jpg"
-      ]
-    },
-    {
-      "id": "p207",
-      "name": "Honey Crunch Cookies ( 200 GMS )",
-      "cat": "bakery-crunch",
-      "price": 80,
-      "old": 0,
-      "rating": 4.7,
-      "reviews": 110,
-      "badge": "",
-      "sub": "Cookies",
-      "desc": "Crispy cookies with a touch of honey sweetness and a delightful crunch",
-      "img": "images/products/honey-crunch-cookies-200-gms.jpg",
-      "images": [
-        "images/products/honey-crunch-cookies-200-gms.jpg"
-      ]
-    },
-    {
-      "id": "p208",
-      "name": "Choco Chips Cookies ( 175 GMS )",
-      "cat": "bakery-crunch",
-      "price": 80,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 48,
-      "badge": "",
-      "sub": "Cookies",
-      "desc": "175 GMS of choco chips cookies is filled with choco chips in it, which can be enjoyed with every bite of the cookie.",
-      "img": "images/products/choco-chips-cookies-175-gms.jpg",
-      "images": [
-        "images/products/choco-chips-cookies-175-gms.jpg"
-      ]
-    },
-    {
-      "id": "p209",
-      "name": "Almond Cocos Cookies ( 200 GMS )",
-      "cat": "bakery-crunch",
-      "price": 80,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 148,
-      "badge": "",
-      "sub": "Cookies",
-      "desc": "Crunchy cookies loaded with almond bits for a rich, nutty Flavour",
-      "img": "images/products/almond-cocos-cookies-200-gms.jpg",
-      "images": [
-        "images/products/almond-cocos-cookies-200-gms.jpg"
-      ]
-    },
-    {
-      "id": "p210",
-      "name": "Cheese Straw 175g",
-      "cat": "bakery-crunch",
-      "price": 60,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 57,
-      "badge": "",
-      "sub": "Tea Time Items",
-      "desc": "Cheese Straw 175g from Monginis, freshly made and delivered the same day.",
-      "img": "images/products/cheese-straw-175g.jpg",
-      "images": [
-        "images/products/cheese-straw-175g.jpg"
-      ]
-    },
-    {
-      "id": "p211",
-      "name": "Methi Khari 150g",
-      "cat": "bakery-crunch",
-      "price": 60,
-      "old": 0,
-      "rating": 4.5,
-      "reviews": 148,
-      "badge": "",
-      "sub": "Tea Time Items",
-      "desc": "Crispy Khari flavored with methi for a savory, aromatic crunch. Methi Khari (Puff) - Ready to eat Savory",
-      "img": "images/products/methi-khari-150g.jpg",
-      "images": [
-        "images/products/methi-khari-150g.jpg"
-      ]
-    },
-    {
-      "id": "p212",
-      "name": "Special Wedding Cake 3 Tire",
-      "cat": "wedding-special-cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 177,
-      "badge": "",
-      "sub": "Wedding Special",
-      "sizes": [
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "desc": "3 Tire Special Wedding Cake",
-      "img": "images/products/special-wedding-cake-3-tire.jpg",
-      "images": [
-        "images/products/special-wedding-cake-3-tire.jpg"
-      ]
-    },
-    {
-      "id": "p213",
-      "name": "Special Silver Cushion Wedding Cake",
-      "cat": "wedding-special-cakes",
-      "price": 1550,
-      "old": 0,
-      "rating": 4.9,
-      "reviews": 182,
-      "badge": "",
-      "sub": "Wedding Special",
-      "sizes": [
-        "4 Kg",
-        "5 Kg",
-        "6 Kg",
-        "7 Kg",
-        "8 Kg",
-        "9 Kg",
-        "10 Kg"
-      ],
-      "img": "images/products/special-silver-cushion-wedding-cake.jpg",
-      "images": [
-        "images/products/special-silver-cushion-wedding-cake.jpg"
-      ],
-      "desc": "Special Silver Cushion Wedding Cake from Monginis, freshly made and delivered the same day. Available from 4 Kg to 10 Kg."
-    },
-    {
-      "id": "p214",
-      "name": "XOXO Bento Cake",
-      "cat": "bento",
-      "price": 499,
+      "id": "p49",
+      "name": "Chocolate Éclair",
+      "cat": "gateaux",
+      "price": 35,
       "old": 0,
       "rating": 4.5,
       "reviews": 183,
       "badge": "",
-      "sub": "Anniversary Bento Cakes",
-      "desc": "Spread the love with our Bento Cake XOXO – creamy cheese filling wrapped in vibrant red velvet. A sweet, cheesy delight in every bite!",
-      "img": "images/products/xoxo-bento-cake.jpg",
+      "desc": "Chocolate Éclair from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/chocolate-eclair.jpg",
       "images": [
-        "images/products/xoxo-bento-cake.jpg"
+        "images/products/chocolate-eclair.jpg"
+      ]
+    },
+    {
+      "id": "p50",
+      "name": "White Wave",
+      "cat": "gateaux",
+      "price": 30,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 179,
+      "badge": "",
+      "desc": "White Wave from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/white-wave.png",
+      "images": [
+        "images/products/white-wave.png"
+      ]
+    },
+    {
+      "id": "p51",
+      "name": "White Mix",
+      "cat": "gateaux",
+      "price": 47,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 72,
+      "badge": "",
+      "desc": "vanilla sponge layered with smooth white cream and covered in glossy white chocolate glaze, finished with a generous coating of crunchy almond pieces.",
+      "img": "images/products/white-mix.jpg",
+      "images": [
+        "images/products/white-mix.jpg"
+      ]
+    },
+    {
+      "id": "p52",
+      "name": "Jersey Dom",
+      "cat": "gateaux",
+      "price": 47,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 141,
+      "badge": "",
+      "desc": "Imagine a soft, vanilla sponge soaked in rich milk syrup, embracing the luxurious smoothness of white chocolate and the silkiness of whipped buttercream.",
+      "img": "images/products/jersey-dom.jpg",
+      "images": [
+        "images/products/jersey-dom.jpg"
+      ]
+    },
+    {
+      "id": "p53",
+      "name": "Truffle Gateaux",
+      "cat": "gateaux",
+      "price": 87,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 26,
+      "badge": "",
+      "desc": "Truffle Gateaux from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/truffle-gateaux.jpg",
+      "images": [
+        "images/products/truffle-gateaux.jpg"
+      ]
+    },
+    {
+      "id": "p54",
+      "name": "Vanilla Mongi Roll",
+      "cat": "gateaux",
+      "price": 47,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 169,
+      "badge": "",
+      "desc": "vanilia sponge layered with buttery cream, juicy peaches and pineapples, candied cherries, and a sprinkle of crunchy pistachios. A fresh, fruity escape in every slice!",
+      "img": "images/products/vanilla-mongi-roll.jpg",
+      "images": [
+        "images/products/vanilla-mongi-roll.jpg"
+      ]
+    },
+    {
+      "id": "p55",
+      "name": "Lotus Cheesecake",
+      "cat": "gateaux",
+      "price": 72,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 121,
+      "badge": "",
+      "desc": "Experience the delectable taste of creamy cheesecake topped with a luscious layer of lotus. The cheesecake is rich and tangy, with a smooth and velvety texture and a layer of buttery, crunchy biscuit.",
+      "img": "images/products/lotus-cheesecake.png",
+      "images": [
+        "images/products/lotus-cheesecake.png"
+      ]
+    },
+    {
+      "id": "p56",
+      "name": "Cortina Gâteaux",
+      "cat": "gateaux",
+      "price": 55,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 161,
+      "badge": "",
+      "desc": "Cortina Gâteaux from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/cortina-gateaux.jpeg",
+      "images": [
+        "images/products/cortina-gateaux.jpeg"
+      ]
+    },
+    {
+      "id": "p57",
+      "name": "Jam Mille-feuille",
+      "cat": "gateaux",
+      "price": 55,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 125,
+      "badge": "",
+      "desc": "A delicate Mille-feuille made of crisp, buttery puff pastry layers filled with smooth vanilla cream and a sweet touch of fruit jam, creating the perfect balance between crunch and sweetness in every bite",
+      "img": "images/products/jam-mille-feuille.png",
+      "images": [
+        "images/products/jam-mille-feuille.png"
+      ]
+    },
+    {
+      "id": "p58",
+      "name": "Caramel Éclair",
+      "cat": "gateaux",
+      "price": 35,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 86,
+      "badge": "",
+      "desc": "Enjoy the elegant blend of combination of the Crunchy lotus, smooth custard and caramel, the flavor of Lotus and caramel creates an irresistible indulgence for any sweet tooth.",
+      "img": "images/products/caramel-eclair.jpg",
+      "images": [
+        "images/products/caramel-eclair.jpg"
+      ]
+    },
+    {
+      "id": "p59",
+      "name": "Caramello Dream",
+      "cat": "gateaux",
+      "price": 47,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 44,
+      "badge": "",
+      "desc": "Fluffy white sponge layered with luscious caramel whipped cream and a rich peanut croquant filling, finished with a smooth white mirror glaze, sweet milk jam",
+      "img": "images/products/caramello-dream.jpg",
+      "images": [
+        "images/products/caramello-dream.jpg"
+      ]
+    },
+    {
+      "id": "p60",
+      "name": "Barlina Choco",
+      "cat": "gateaux",
+      "price": 25,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 22,
+      "badge": "",
+      "desc": "Barlina Choco from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/barlina-choco.jpg",
+      "images": [
+        "images/products/barlina-choco.jpg"
+      ]
+    },
+    {
+      "id": "p61",
+      "name": "Choco Magic",
+      "cat": "gateaux",
+      "price": 25,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 90,
+      "badge": "",
+      "desc": "Choco Magic from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/choco-magic.jpg",
+      "images": [
+        "images/products/choco-magic.jpg"
+      ]
+    },
+    {
+      "id": "p62",
+      "name": "Mocha Eclair",
+      "cat": "gateaux",
+      "price": 55,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 83,
+      "badge": "",
+      "desc": "A sophisticated French pastry glazed with smooth white chocolate and elegantly topped with chocolate coffee bean accents. Filled with a luscious coffee-and-chocolate infused cream for an ultimate treat that coffee lovers will adore!",
+      "img": "images/products/mocha-eclair.jpg",
+      "images": [
+        "images/products/mocha-eclair.jpg"
+      ]
+    },
+    {
+      "id": "p63",
+      "name": "Raspberry Cheesecake",
+      "cat": "gateaux",
+      "price": 87,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 34,
+      "badge": "",
+      "desc": "Experience the delectable taste of creamy cheesecake topped with a luscious layer of raspberries, The cheesecake is rich and tangy, with a smooth and velvety texture with layer of crunchy biscuit.",
+      "img": "images/products/raspberry-cheesecake.png",
+      "images": [
+        "images/products/raspberry-cheesecake.png"
+      ]
+    },
+    {
+      "id": "p64",
+      "name": "Ganjeh",
+      "cat": "gateaux",
+      "price": 30,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 84,
+      "badge": "",
+      "desc": "Ganjeh from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/ganjeh.jpg",
+      "images": [
+        "images/products/ganjeh.jpg"
+      ]
+    },
+    {
+      "id": "p65",
+      "name": "Chocolate Mongi Roll",
+      "cat": "gateaux",
+      "price": 47,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 162,
+      "badge": "",
+      "desc": "Rich chocolate sponge filled with creamy chocolate layers, chocolate jelly, and topped with giant crispy Maltesers. A bold crunch in every chocolaty bite!",
+      "img": "images/products/chocolate-mongi-roll.jpg",
+      "images": [
+        "images/products/chocolate-mongi-roll.jpg"
+      ]
+    },
+    {
+      "id": "p66",
+      "name": "Chocolate Mille-Feuille",
+      "cat": "gateaux",
+      "price": 55,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 139,
+      "badge": "",
+      "desc": "Layers of light, flaky puff pastry filled with rich chocolate cream, topped with a glossy chocolate glaze — a decadent treat that melts in your mouth with every bite",
+      "img": "images/products/chocolate-mille-feuille.png",
+      "images": [
+        "images/products/chocolate-mille-feuille.png"
+      ]
+    },
+    {
+      "id": "p67",
+      "name": "Nutella Cheesecake",
+      "cat": "gateaux",
+      "price": 72,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 179,
+      "badge": "",
+      "desc": "Experience the delectable taste of creamy cheesecake topped with a luscious layer of Nutella , The cheesecake is rich and tangy, with a smooth and velvety texture with layer of butter crunchy biscuit.",
+      "img": "images/products/nutella-cheesecake.jpg",
+      "images": [
+        "images/products/nutella-cheesecake.jpg"
+      ]
+    },
+    {
+      "id": "p68",
+      "name": "Rondo Nutella",
+      "cat": "gateaux",
+      "price": 87,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 92,
+      "badge": "",
+      "desc": "Rondo Nutella from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/rondo-nutella.jpg",
+      "images": [
+        "images/products/rondo-nutella.jpg"
+      ]
+    },
+    {
+      "id": "p69",
+      "name": "Gateaux Taramiso",
+      "cat": "gateaux",
+      "price": 39,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 90,
+      "badge": "",
+      "desc": "Gateaux Taramiso from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/gateaux-taramiso.jpg",
+      "images": [
+        "images/products/gateaux-taramiso.jpg"
+      ]
+    },
+    {
+      "id": "p70",
+      "name": "Gateaux Soiree Box",
+      "cat": "gateaux",
+      "price": 495,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 126,
+      "badge": "",
+      "desc": "Indulge in the perfect treat with our Gateau Box!, Packed with a selection of luxurious, handcrafted cakes that are as delightful to the eyes as they are to the taste buds. Order today and let the sweetness arrive at your doorstep!",
+      "img": "images/products/gateaux-soiree-box.jpg",
+      "images": [
+        "images/products/gateaux-soiree-box.jpg"
+      ]
+    },
+    {
+      "id": "p71",
+      "name": "Black Forest Gateaux",
+      "cat": "gateaux",
+      "price": 47,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 54,
+      "badge": "",
+      "desc": "Black Forest Gateaux from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/black-forest-gateaux.jpg",
+      "images": [
+        "images/products/black-forest-gateaux.jpg"
+      ]
+    },
+    {
+      "id": "p72",
+      "name": "Marcilia Gateaux",
+      "cat": "gateaux",
+      "price": 25,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 84,
+      "badge": "",
+      "desc": "Marcilia Gateaux from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/marcilia-gateaux.jpg",
+      "images": [
+        "images/products/marcilia-gateaux.jpg"
+      ]
+    },
+    {
+      "id": "p73",
+      "name": "Oreo Eclair",
+      "cat": "gateaux",
+      "price": 55,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 92,
+      "badge": "",
+      "desc": "A divine twist on the classic French pastry! Crisp, golden choux pastry filled with luscious vanilla cream and crunchy Oreo bits, generously drizzled with rich chocolate and topped with crushed cookies. A melt-in-your-mouth crunch in every bite!",
+      "img": "images/products/oreo-eclair.jpg",
+      "images": [
+        "images/products/oreo-eclair.jpg"
+      ]
+    },
+    {
+      "id": "p74",
+      "name": "Gateaux Lotus",
+      "cat": "gateaux",
+      "price": 39,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 139,
+      "badge": "",
+      "desc": "Gateaux Lotus from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/gateaux-lotus.jpg",
+      "images": [
+        "images/products/gateaux-lotus.jpg"
+      ]
+    },
+    {
+      "id": "p75",
+      "name": "The Royal Pistachio Eclair",
+      "cat": "gateaux",
+      "price": 65,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 25,
+      "badge": "",
+      "desc": "A luxurious French pastry glazed with rich pistachio-flavored chocolate and delicate white drizzle. Filled with velvety pistachio cream and elegantly topped with crushed pistachios. A truly decadent treat for pistachio lovers!",
+      "img": "images/products/the-royal-pistachio-eclair.jpg",
+      "images": [
+        "images/products/the-royal-pistachio-eclair.jpg"
+      ]
+    },
+    {
+      "id": "p76",
+      "name": "Molten Cake Lava",
+      "cat": "gateaux",
+      "price": 95,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 144,
+      "badge": "",
+      "desc": "Molten Cake Lava from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/molten-cake-lava.jpg",
+      "images": [
+        "images/products/molten-cake-lava.jpg"
+      ]
+    },
+    {
+      "id": "p77",
+      "name": "Molten Cake Orio",
+      "cat": "gateaux",
+      "price": 95,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 15,
+      "badge": "",
+      "desc": "Molten Cake Orio from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/molten-cake-orio.jpg",
+      "images": [
+        "images/products/molten-cake-orio.jpg"
+      ]
+    },
+    {
+      "id": "p78",
+      "name": "White Roll Gnash Loz",
+      "cat": "gateaux",
+      "price": 72,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 139,
+      "badge": "",
+      "desc": "White Roll Gnash Loz from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/white-roll-gnash-loz.jpg",
+      "images": [
+        "images/products/white-roll-gnash-loz.jpg"
+      ]
+    },
+    {
+      "id": "p79",
+      "name": "Ice Lamor Cake",
+      "cat": "ice-cream-cake",
+      "price": 400,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 29,
+      "badge": "",
+      "desc": "It is a mixture of fruits (vanilla + strawberry + mango)",
+      "img": "images/products/ice-lamor-cake.jpeg",
+      "images": [
+        "images/products/ice-lamor-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p80",
+      "name": "Icewoods Fruit",
+      "cat": "ice-cream-cake",
+      "price": 450,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 64,
+      "badge": "",
+      "desc": "It consists of: a fruit mix (vanilla + strawberry + mango) topped with sponge cake.",
+      "img": "images/products/icewoods-fruit.jpeg",
+      "images": [
+        "images/products/icewoods-fruit.jpeg"
+      ]
+    },
+    {
+      "id": "p81",
+      "name": "Sho Ice Cream Cake II",
+      "cat": "ice-cream-cake",
+      "price": 320,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 164,
+      "badge": "",
+      "desc": "Enjoy the mix of Choco Ice Cream Cake Size 20cm &amp; 16cm Hight",
+      "img": "images/products/sho-ice-cream-cake-ii.jpeg",
+      "images": [
+        "images/products/sho-ice-cream-cake-ii.jpeg"
+      ]
+    },
+    {
+      "id": "p82",
+      "name": "Ice Laborette Cake",
+      "cat": "ice-cream-cake",
+      "price": 450,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 180,
+      "badge": "",
+      "desc": "It is: half chocolate and half mix fruits (vanilla strawberry mango)",
+      "img": "images/products/ice-laborette-cake.jpeg",
+      "images": [
+        "images/products/ice-laborette-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p83",
+      "name": "Cho - Caramel Ice Cream Cake",
+      "cat": "ice-cream-cake",
+      "price": 450,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 128,
+      "badge": "",
+      "desc": "Lotus, Oreo, and Vanilla",
+      "img": "images/products/cho-caramel-ice-cream-cake.jpeg",
+      "images": [
+        "images/products/cho-caramel-ice-cream-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p84",
+      "name": "Vanilla Strawberry",
+      "cat": "ice-cream-cake",
+      "price": 320,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 165,
+      "badge": "",
+      "desc": "Enjoy the mix of Vanilla and Strawberry in Ice Cream Cake Size 20cm &amp; 16cm Hight",
+      "img": "images/products/vanilla-strawberry.jpeg",
+      "images": [
+        "images/products/vanilla-strawberry.jpeg"
+      ]
+    },
+    {
+      "id": "p85",
+      "name": "Blueberry yogurt",
+      "cat": "ice-cream-cake",
+      "price": 450,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 67,
+      "badge": "",
+      "desc": "Half fruit and half blueberry",
+      "img": "images/products/blueberry-yogurt.jpeg",
+      "images": [
+        "images/products/blueberry-yogurt.jpeg"
+      ]
+    },
+    {
+      "id": "p86",
+      "name": "Ice Woods Mix",
+      "cat": "ice-cream-cake",
+      "price": 450,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 60,
+      "badge": "",
+      "desc": "Ice Woods Mix half chocolate half fruity",
+      "img": "images/products/ice-woods-mix.jpeg",
+      "images": [
+        "images/products/ice-woods-mix.jpeg"
+      ]
+    },
+    {
+      "id": "p87",
+      "name": "Lotus Ice Cream Cake",
+      "cat": "ice-cream-cake",
+      "price": 320,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 47,
+      "badge": "",
+      "desc": "Enjoy the mix of Lotus in Ice cream cake Size 20cm &amp; 16cm Hight",
+      "img": "images/products/lotus-ice-cream-cake.jpeg",
+      "images": [
+        "images/products/lotus-ice-cream-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p88",
+      "name": "4 Season Ice Cream Cake",
+      "cat": "ice-cream-cake",
+      "price": 450,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 147,
+      "badge": "",
+      "desc": "Mango, vanilla, chocolate, and strawberry",
+      "img": "images/products/4-season-ice-cream-cake.jpeg",
+      "images": [
+        "images/products/4-season-ice-cream-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p89",
+      "name": "Vanilla Mango Ice Cream Cake",
+      "cat": "ice-cream-cake",
+      "price": 320,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 57,
+      "badge": "",
+      "desc": "Enjoy the mix of Vanilla and Mango in Ice Cream Cake Size 20cm &amp; 16cm Hight",
+      "img": "images/products/vanilla-mango-ice-cream-cake.jpeg",
+      "images": [
+        "images/products/vanilla-mango-ice-cream-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p90",
+      "name": "Mastic Pistachio Ice Cream cake",
+      "cat": "ice-cream-cake",
+      "price": 450,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 15,
+      "badge": "",
+      "desc": "Enjoy the mix of Mastic Pistachio Ice Cream Cake Size 20cm &amp; 16cm Hight",
+      "img": "images/products/mastic-pistachio-ice-cream-cake.jpeg",
+      "images": [
+        "images/products/mastic-pistachio-ice-cream-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p91",
+      "name": "Ice labort cake",
+      "cat": "ice-cream-cake",
+      "price": 450,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 122,
+      "badge": "",
+      "desc": "It consists of: half chocolate and half mixed fruit (vanilla, strawberry, mango).",
+      "img": "images/products/ice-labort-cake.jpg",
+      "images": [
+        "images/products/ice-labort-cake.jpg"
+      ]
+    },
+    {
+      "id": "p92",
+      "name": "Icewoods Chocolate Cake",
+      "cat": "ice-cream-cake",
+      "price": 450,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 156,
+      "badge": "",
+      "desc": "Mixed cake: Chocolate, cream, and covered with sponge cake",
+      "img": "images/products/icewoods-chocolate-cake.jpeg",
+      "images": [
+        "images/products/icewoods-chocolate-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p93",
+      "name": "Ice lamor Chocolate",
+      "cat": "ice-cream-cake",
+      "price": 400,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 29,
+      "badge": "",
+      "desc": "Vanilla and chocolate",
+      "img": "images/products/ice-lamor-chocolate.jpeg",
+      "images": [
+        "images/products/ice-lamor-chocolate.jpeg"
+      ]
+    },
+    {
+      "id": "p94",
+      "name": "Lemon ice cream",
+      "cat": "ice-cream-cake",
+      "price": 450,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 137,
+      "badge": "",
+      "desc": "Lemon, strawberry, mango and vanilla",
+      "img": "images/products/lemon-ice-cream.jpeg",
+      "images": [
+        "images/products/lemon-ice-cream.jpeg"
+      ]
+    },
+    {
+      "id": "p95",
+      "name": "4 Seasons ice cream",
+      "cat": "ice-cream-cake",
+      "price": 450,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 148,
+      "badge": "",
+      "desc": "4 seasons mastic, mango, vanilla and berry yogurt, 4 portions",
+      "img": "images/products/4-seasons-ice-cream.png",
+      "images": [
+        "images/products/4-seasons-ice-cream.png"
+      ]
+    },
+    {
+      "id": "p96",
+      "name": "Ripple Blueberry Ice Cream",
+      "cat": "ice-cream-cake",
+      "price": 320,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 178,
+      "badge": "",
+      "desc": "Enjoy the mix of blueberry Ripple in Ice Cream Cake Size 20cm &amp; 16cm Hight",
+      "img": "images/products/ripple-blueberry-ice-cream.jpeg",
+      "images": [
+        "images/products/ripple-blueberry-ice-cream.jpeg"
+      ]
+    },
+    {
+      "id": "p97",
+      "name": "Ice Festival",
+      "cat": "ice-cream-cake",
+      "price": 450,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 84,
+      "badge": "",
+      "desc": "Vanilla + Strawberry + Mango",
+      "img": "images/products/ice-festival.jpeg",
+      "images": [
+        "images/products/ice-festival.jpeg"
+      ]
+    },
+    {
+      "id": "p98",
+      "name": "Little Prince Two-Tier Birthday Cake",
+      "cat": "3d-cakes",
+      "price": 2100,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 88,
+      "badge": "",
+      "sizes": [
+        "16/25 Chocolate",
+        "16/25 Vanilla"
+      ],
+      "desc": "Celebrate your child's first birthday in a royal and unforgettable way with the \"Little Prince\" two-tier cake from Monginis. This luxurious cake features an elegant design in pristine white and bright yellow, adorned with shimmering gold pearl-like details. Atop the cake sits a lovable handcrafted brown teddy bear, accompanied by a gold candle shaped like the number \"1\" with a shiny golden crown to reflect the importance of this special occasion. Complete with a \"Happy Birthday\" message written in a beautiful golden script, this cake will be the star of the party and add a touch of magic to every photo. Order it now and make your baby's first birthday memories truly special Order=48H",
+      "img": "images/products/little-prince-two-tier-birthday-cake.jpeg",
+      "images": [
+        "images/products/little-prince-two-tier-birthday-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p99",
+      "name": "Engineer & Contractor Birthday Cake",
+      "cat": "3d-cakes",
+      "price": 995,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 114,
+      "badge": "",
+      "sizes": [
+        "16cm Chocolate",
+        "16cm Vanilla",
+        "20cm Chocolate",
+        "20cm Vanilla"
+      ],
+      "desc": "A customized construction site theme cake, featuring a 3D engineer figure holding blueprints, a safety helmet, measuring tape, and brick details made of fondant, complete with the message \"Happy Birthday My Contractor\". Order=48H",
+      "img": "images/products/engineer-and-contractor-birthday-cake.jpeg",
+      "images": [
+        "images/products/engineer-and-contractor-birthday-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p100",
+      "name": "Jungle Safari Cake",
+      "cat": "3d-cakes",
+      "price": 775,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 36,
+      "badge": "",
+      "sizes": [
+        "Chocolate 16 cm",
+        "Chocolate 20 cm",
+        "Vanilla 16 cm",
+        "Vanilla 20 cm"
+      ],
+      "desc": "Embark on a wild and joyful adventure with the \"Jungle Safari\" first birthday cake from Monginis. This delightful single-tier white cake is beautifully decorated with edible greenery and features an adorable jeep filled with a cheerful crew of safari animals, including a giraffe, tiger, monkey, and tiger cub, alongside a playful elephant peeking from the side. Topped with a festive banner spelling out the name \"Soufian,\" a number \"1\" candle, and the classic Monginis branding, this cake brings the magic of the jungle straight to your celebration. Perfect for making a little one's first milestone unforgettable! Order=48H",
+      "img": "images/products/jungle-safari-cake.jpeg",
+      "images": [
+        "images/products/jungle-safari-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p101",
+      "name": "Pink Butterfly & Rainbow Cake",
+      "cat": "3d-cakes",
+      "price": 2100,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 70,
+      "badge": "",
+      "sizes": [
+        "16/25 Chocolate",
+        "16/25 Vanilla"
+      ],
+      "desc": ": A delicate two-tier soft pink birthday cake adorned with a cascading waterfall of tiny pink blossoms and an elegant bow topper. It features a graceful arched rainbow decorated with lovely purple butterflies, alongside the name \"LEEN\" and a golden number \"1\" for a first birthday celebration Order=48H",
+      "img": "images/products/pink-butterfly-and-rainbow-cake.jpeg",
+      "images": [
+        "images/products/pink-butterfly-and-rainbow-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p102",
+      "name": "Military Uniform Cake",
+      "cat": "3d-cakes",
+      "price": 775,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 46,
+      "badge": "",
+      "sizes": [
+        "16cm Chocolate",
+        "16cm Vanilla",
+        "20cm Chocolate",
+        "20cm Vanilla"
+      ],
+      "desc": "An elegant customized cake designed as a white military suit with fondant details, gold shoulder rank badges, black tie, and personalized name tag—perfect for officer graduations or birthdays Order=48H",
+      "img": "images/products/military-uniform-cake.jpeg",
+      "images": [
+        "images/products/military-uniform-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p103",
+      "name": "The Classic Rectangular Just Engaged Cake",
+      "cat": "3d-cakes",
+      "price": 4495,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 29,
+      "badge": "",
+      "sizes": [
+        "20*100 Vanilla",
+        "80*40 Vanilla"
+      ],
+      "desc": "An elegant rectangular cake finished with smooth ivory frosting and detailed with classic piping work, featuring a chic \"just engaged\" script at the center for a memorable engagement celebration Order =48H",
+      "img": "images/products/the-classic-rectangular-just-engaged-cake.jpeg",
+      "images": [
+        "images/products/the-classic-rectangular-just-engaged-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p104",
+      "name": "The Pink & Black Bows Cake",
+      "cat": "3d-cakes",
+      "price": 2100,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 74,
+      "badge": "",
+      "sizes": [
+        "16/25 Chocolate",
+        "16/25 Vanilla"
+      ],
+      "desc": "A charming two-tier birthday cake coated in soft pink frosting, beautifully decorated with elegant black ribbon bows and delicate black spots for a chic and modern aesthetic . Order =48H",
+      "img": "images/products/the-pink-and-black-bows-cake.jpeg",
+      "images": [
+        "images/products/the-pink-and-black-bows-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p105",
+      "name": "Ninja Turtles Cake",
+      "cat": "3d-cakes",
+      "price": 775,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 68,
+      "badge": "",
+      "sizes": [
+        "Chocolate 16 cm",
+        "Chocolate 20 cm",
+        "Vanilla 16 cm",
+        "Vanilla 20 cm"
+      ],
+      "desc": "A themed kids' cake designed as a manhole with ninja turtles and pizza decorations. Order=48H",
+      "img": "images/products/ninja-turtles-cake.jpeg",
+      "images": [
+        "images/products/ninja-turtles-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p106",
+      "name": "Romantic Qareebna El Farah Red Rose Cake",
+      "cat": "3d-cakes",
+      "price": 775,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 186,
+      "badge": "",
+      "sizes": [
+        "Chocolate 16 cm",
+        "Vanilla 16 cm",
+        "Chocolate 20 cm",
+        "Vanilla 20 cm"
+      ],
+      "desc": "Romantic Qareebna El Farah Red Rose Cake from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/romantic-qareebna-el-farah-red-rose-cake.jpeg",
+      "images": [
+        "images/products/romantic-qareebna-el-farah-red-rose-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p107",
+      "name": "Jungle Kids Cake",
+      "cat": "3d-cakes",
+      "price": 2100,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 115,
+      "badge": "",
+      "sizes": [
+        "16/25 Chocolate",
+        "16/25 Vanilla"
+      ],
+      "desc": "A two-tier kids' cake decorated with jungle animal figures (lion, giraffe, and tiger), tropical leaves, and a number one topper Order=48h",
+      "img": "images/products/jungle-kids-cake.jpg",
+      "images": [
+        "images/products/jungle-kids-cake.jpg"
+      ]
+    },
+    {
+      "id": "p108",
+      "name": "Sweet Unicorn",
+      "cat": "3d-cakes",
+      "price": 2100,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 111,
+      "badge": "",
+      "sizes": [
+        "25/16 CM Chocolate",
+        "25/16 CM Vanilla"
+      ],
+      "desc": "Make your child's birthday extra special with our enchanting Unicorn 3D Cake! This whimsical creation is sure to delight any little dreamer. Our skilled bakers and decorators have crafted a masterpiece that is both beautiful and delicious. This cake sized with 26 cm / 16 cm and filled with vanilla cream Order= 48 H",
+      "img": "images/products/sweet-unicorn.jpg",
+      "images": [
+        "images/products/sweet-unicorn.jpg"
+      ]
+    },
+    {
+      "id": "p109",
+      "name": "Paw Patrol",
+      "cat": "3d-cakes",
+      "price": 775,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 187,
+      "badge": "",
+      "sizes": [
+        "16 CM Chocolate",
+        "16 CM Vanilla",
+        "20 CM Chocolate",
+        "20 CM Vanilla"
+      ],
+      "desc": "Make your little hero’s celebration unforgettable with Monginis’ Paw Patrol 3D custom cake! 🐾 Designed with your child’s favorite Paw Patrol characters, this cake combines playful design. Order= 48 H",
+      "img": "images/products/paw-patrol.jpg",
+      "images": [
+        "images/products/paw-patrol.jpg"
+      ]
+    },
+    {
+      "id": "p110",
+      "name": "Barbie QR Cake",
+      "cat": "3d-cakes",
+      "price": 775,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 183,
+      "badge": "",
+      "sizes": [
+        "16 CM Chocolate",
+        "16 CM Vanilla",
+        "20 CM Chocolate",
+        "20 CM Vanilla"
+      ],
+      "desc": "Barbie QR Cake Make this birthday anniversary or other special with best cake ever Order= 48 H",
+      "img": "images/products/barbie-qr-cake.jpg",
+      "images": [
+        "images/products/barbie-qr-cake.jpg"
+      ]
+    },
+    {
+      "id": "p111",
+      "name": "The Magical Mermaid & Ocean Cake",
+      "cat": "3d-cakes",
+      "price": 2100,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 23,
+      "badge": "",
+      "sizes": [
+        "16/25 Chocolate",
+        "16/25 Vanilla"
+      ],
+      "desc": "A magical two-tier birthday cake inspired by the underwater world, beautifully decorated with pastel-colored fish scales, a mermaid tail topper, a pearl-bearing seashell, starfish, and delicate sprinkles, featuring the custom greeting \"HAPPY CAMI\" at the base . Order =48H",
+      "img": "images/products/the-magical-mermaid-and-ocean-cake.jpeg",
+      "images": [
+        "images/products/the-magical-mermaid-and-ocean-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p112",
+      "name": "Blue Rainbow & Train Birthday Cake",
+      "cat": "3d-cakes",
+      "price": 2100,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 144,
+      "badge": "",
+      "sizes": [
+        "16/25 Chocolate",
+        "16/25 Vanilla"
+      ],
+      "desc": "A cheerful, two-tier baby blue birthday cake decorated with a charming rainbow, smiling clouds, yellow stars, and the number \"1\" for a first birthday. The base is surrounded by a cute blue toy train carrying the name \"Rayan\" along with a \"Happy Birthday\" greeting. Order =48H",
+      "img": "images/products/blue-rainbow-and-train-birthday-cake.jpeg",
+      "images": [
+        "images/products/blue-rainbow-and-train-birthday-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p113",
+      "name": "The Classic White Floral & Pearl Cake",
+      "cat": "3d-cakes",
+      "price": 775,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 65,
+      "badge": "",
+      "sizes": [
+        "Chocolate 16 cm",
+        "Vanilla 16 cm",
+        "Chocolate 20 cm",
+        "Vanilla 20 cm"
+      ],
+      "desc": "An elegant cake finished with smooth white frosting, delicately adorned with pearl accents and a cascade of soft white blossoms, customized with the names \"TUQA &amp; ANAS\" and the date \"19/8/2026\" in gold lettering at the base Order = 48H",
+      "img": "images/products/the-classic-white-floral-and-pearl-cake.jpeg",
+      "images": [
+        "images/products/the-classic-white-floral-and-pearl-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p114",
+      "name": "Classic White Floral & Monogram Wedding Cake",
+      "cat": "3d-cakes",
+      "price": 3875,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 158,
+      "badge": "",
+      "sizes": [
+        "16/25/30 Chocolate",
+        "16/25/30 Vanilla"
+      ],
+      "desc": "An elegant three-tier wedding or engagement cake finished in smooth white frosting, beautifully decorated with embossed floral patterns and customized monogram initials for a romantic and sophisticated touch - Order =48H",
+      "img": "images/products/classic-white-floral-and-monogram-wedding-cake.jpeg",
+      "images": [
+        "images/products/classic-white-floral-and-monogram-wedding-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p115",
+      "name": "The Sparkling Crystal & Birthday Cake",
+      "cat": "3d-cakes",
+      "price": 2100,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 186,
+      "badge": "",
+      "sizes": [
+        "16/25 Chocolate",
+        "16/25 Vanilla"
+      ],
+      "desc": "An elegant two-tier birthday cake coated in white frosting, decorated with colorful sprinkles and shiny silver crystal accents, featuring a golden \"Happy Birthday\" topper and tall, stylish candles for a celebratory touch. Order =48H",
+      "img": "images/products/the-sparkling-crystal-and-birthday-cake.jpeg",
+      "images": [
+        "images/products/the-sparkling-crystal-and-birthday-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p116",
+      "name": "Sonic Kids Cake",
+      "cat": "3d-cakes",
+      "price": 775,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 64,
+      "badge": "",
+      "sizes": [
+        "Chocolate 16 cm",
+        "Chocolate 20 cm",
+        "Vanilla 16 cm",
+        "Vanilla 20 cm"
+      ],
+      "desc": "A white kids' cake featuring Sonic character designs, decorated with stars and golden rings Order=48H",
+      "img": "images/products/sonic-kids-cake.jpeg",
+      "images": [
+        "images/products/sonic-kids-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p117",
+      "name": "Hajj & Umrah Celebration Cake",
+      "cat": "3d-cakes",
+      "price": 775,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 59,
+      "badge": "",
+      "sizes": [
+        "16cm Chocolate",
+        "16cm Vanilla",
+        "20cm Chocolate",
+        "20cm Vanilla"
+      ],
+      "desc": "An elegant and meaningful cake designed to celebrate a blessed Hajj or Umrah journey, featuring a miniature Kaaba model, a prayer beads string, and a small prayer rug made of fine fondant Order=48H",
+      "img": "images/products/hajj-and-umrah-celebration-cake.jpeg",
+      "images": [
+        "images/products/hajj-and-umrah-celebration-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p118",
+      "name": "Pink Princess Dream",
+      "cat": "3d-cakes",
+      "price": 2100,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 71,
+      "badge": "",
+      "sizes": [
+        "16/25 Chocolate",
+        "16/25 Vanilla"
+      ],
+      "desc": "Pink Princess Dream from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/pink-princess-dream.jpeg",
+      "images": [
+        "images/products/pink-princess-dream.jpeg"
+      ]
+    },
+    {
+      "id": "p119",
+      "name": "The Engineer’s Blueprint Cake",
+      "cat": "3d-cakes",
+      "price": 775,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 158,
+      "badge": "",
+      "sizes": [
+        "Chocolate 16 cm",
+        "Vanilla 16 cm",
+        "Chocolate 20 cm",
+        "Vanilla 20 cm"
+      ],
+      "desc": "A creatively designed cake tailored for engineers, featuring a yellow hard hat bearing the name \"Hossam\", architectural blueprints, measuring tools, and brick details for a unique construction-themed celebration - Order =48H",
+      "img": "images/products/the-engineer-s-blueprint-cake.jpeg",
+      "images": [
+        "images/products/the-engineer-s-blueprint-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p120",
+      "name": "Butterfly QR Cake",
+      "cat": "3d-cakes",
+      "price": 825,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 109,
+      "badge": "New",
+      "sizes": [
+        "Chocolate 16 cm",
+        "Vanilla 16 cm"
+      ],
+      "desc": "Butterfly QR Cake from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/butterfly-qr-cake.jpeg",
+      "images": [
+        "images/products/butterfly-qr-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p121",
+      "name": "Fashionista's Brand & Photo Cake",
+      "cat": "3d-cakes",
+      "price": 775,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 175,
+      "badge": "",
+      "sizes": [
+        "Chocolate 16 cm",
+        "Vanilla 16 cm",
+        "Chocolate 20 cm",
+        "Vanilla 20 cm"
+      ],
+      "desc": "An elegant and creative birthday cake, designed to look like a black and white striped gift box with a delicate pink fondant bow. It is topped with edible, detailed mini shopping bags from famous global brands like \"Victoria's Secret,\" \"Gucci,\" and \"Michael Kors.\" A uniquely personal touch is added with edible photo prints on sticks, making it a perfectly personalized birthday celebration gift for anyone who loves shopping and fashion. Order =48H",
+      "img": "images/products/fashionista-s-brand-and-photo-cake.jpeg",
+      "images": [
+        "images/products/fashionista-s-brand-and-photo-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p122",
+      "name": "The Romantic Heart-Shaped HBD Wifey Birthday Cake",
+      "cat": "3d-cakes",
+      "price": 995,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 72,
+      "badge": "",
+      "sizes": [
+        "20cm Chocolate",
+        "20cm Vanilla"
+      ],
+      "desc": "A heart-shaped birthday cake finished with white frosting and topped with rich red velvet crumbs and a golden \"Happy Birthday\" topper. Accompanied by \"HBD Wifey\" lettering, romantic notes, and fresh red roses for a heartfelt celebration.",
+      "img": "images/products/the-romantic-heart-shaped-hbd-wifey-birthday-cak.jpeg",
+      "images": [
+        "images/products/the-romantic-heart-shaped-hbd-wifey-birthday-cak.jpeg"
+      ]
+    },
+    {
+      "id": "p123",
+      "name": "Labubu",
+      "cat": "3d-cakes",
+      "price": 775,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 46,
+      "badge": "",
+      "sizes": [
+        "16 CM Chocolate",
+        "16 CM Vanilla",
+        "20 CM Chocolate",
+        "20 CM Vanilla"
+      ],
+      "desc": "The trending La Bubu cake is now available in the color you love and the flavor you choose – size 16 with a rich vanilla taste! Order= 48 H",
+      "img": "images/products/labubu.jpg",
+      "images": [
+        "images/products/labubu.jpg"
+      ]
+    },
+    {
+      "id": "p124",
+      "name": "Batman Cake",
+      "cat": "3d-cakes",
+      "price": 775,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 8,
+      "badge": "",
+      "sizes": [
+        "Chocolate 16 cm",
+        "Chocolate 20 cm",
+        "Vanilla 16 cm",
+        "Vanilla 20 cm"
+      ],
+      "desc": "Batman Cake from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/batman-cake.jpeg",
+      "images": [
+        "images/products/batman-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p125",
+      "name": "Rainbow & Cute Animals Cake",
+      "cat": "3d-cakes",
+      "price": 2100,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 13,
+      "badge": "",
+      "sizes": [
+        "16/25 Chocolate",
+        "16/25 Vanilla"
+      ],
+      "desc": "A layered pink kids' cake decorated with a rainbow arch, a white bunny, a grey elephant, and colorful macarons. Order=48H",
+      "img": "images/products/rainbow-and-cute-animals-cake.jpeg",
+      "images": [
+        "images/products/rainbow-and-cute-animals-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p126",
+      "name": "Sleepy Bear & Clouds",
+      "cat": "3d-cakes",
+      "price": 2100,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 25,
+      "badge": "",
+      "sizes": [
+        "16/25 Chocolate",
+        "16/25 Vanilla"
+      ],
+      "desc": "An elegant two-tier cake in blue and white, featuring adorable teddy bears on clouds with a white ladder, stars, and a number \"1\" topper—customized with the name \"Mohamed\" for a memorable first birthday. Order=48H",
+      "img": "images/products/sleepy-bear-and-clouds.jpeg",
+      "images": [
+        "images/products/sleepy-bear-and-clouds.jpeg"
+      ]
+    },
+    {
+      "id": "p127",
+      "name": "Super Dad Cake",
+      "cat": "3d-cakes",
+      "price": 775,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 135,
+      "badge": "",
+      "sizes": [
+        "16 CM Chocolate",
+        "16 CM vanilla",
+        "20 CM Chocolate",
+        "20 CM vanilla"
+      ],
+      "desc": "Celebrate Father’s Day with our bold and heroic Super Dad Cake from Monginis! This show-stopping treat features an iconic Superman, wrapped in a deliciously soft sponge and creamy layers inside. It’s a heartfelt tribute to the everyday superhero in your life. Order= 48 H Size= 16",
+      "img": "images/products/super-dad-cake.jpg",
+      "images": [
+        "images/products/super-dad-cake.jpg"
+      ]
+    },
+    {
+      "id": "p128",
+      "name": "Under the Sea Adventure Cake",
+      "cat": "3d-cakes",
+      "price": 2100,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 143,
+      "badge": "",
+      "sizes": [
+        "16/25 Chocolate",
+        "16/25 Vanilla"
+      ],
+      "desc": "A delightful two-tier cake featuring a charming ocean theme with gradient blue tones, adorned with cute edible sea creatures like a turtle, starfish, colorful fish, and a friendly shark for an unforgettable underwater celebration Order=48H",
+      "img": "images/products/under-the-sea-adventure-cake.jpeg",
+      "images": [
+        "images/products/under-the-sea-adventure-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p129",
+      "name": "Doctor Mazen Cake",
+      "cat": "3d-cakes",
+      "price": 995,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 119,
+      "badge": "",
+      "sizes": [
+        "16cm Chocolate",
+        "16cm Vanilla",
+        "20cm Chocolate",
+        "20cm Vanilla"
+      ],
+      "desc": "A creative light blue cake customized for doctors, featuring fondant details of medicine blister packs, capsules, a face mask, and bandages, personalized with \"Dr. Mazen Order =48H",
+      "img": "images/products/doctor-mazen-cake.jpeg",
+      "images": [
+        "images/products/doctor-mazen-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p130",
+      "name": "The King Luxury Money Cake",
+      "cat": "3d-cakes",
+      "price": 775,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 136,
+      "badge": "",
+      "sizes": [
+        "Chocolate 16 cm",
+        "Vanilla 16 cm",
+        "Chocolate 20 cm",
+        "Vanilla 20 cm"
+      ],
+      "desc": "An elegant cake featuring a smooth white finish, customized with \"KING\" and \"Happy Birthday Lorans\" lettering, topped with golden number \"66\" candles and decorative cash accents for a stylish, celebratory look Order =48H",
+      "img": "images/products/the-king-luxury-money-cake.jpeg",
+      "images": [
+        "images/products/the-king-luxury-money-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p131",
+      "name": "Fun Little Cars Cake",
+      "cat": "3d-cakes",
+      "price": 775,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 143,
+      "badge": "",
+      "sizes": [
+        "Chocolate 16 cm",
+        "Chocolate 20 cm",
+        "Vanilla 16 cm",
+        "Vanilla 20 cm"
+      ],
+      "desc": "A vibrant sky-blue cake decorated with colorful cars and fluffy white clouds, topped with a number \"2\" and personalized with the name \"YAHIA\" for a fun-filled celebration. Order =48H",
+      "img": "images/products/fun-little-cars-cake.jpeg",
+      "images": [
+        "images/products/fun-little-cars-cake.jpeg"
+      ]
+    },
+    {
+      "id": "p132",
+      "name": "Special Order",
+      "cat": "3d-cakes",
+      "price": 0,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 48,
+      "badge": "",
+      "desc": "Now you can order your Special Cake, made to your choice, crafted with the finest ingredients and full of love for a truly unforgettable treat",
+      "img": "images/products/special-order.jpg",
+      "images": [
+        "images/products/special-order.jpg"
+      ]
+    },
+    {
+      "id": "p133",
+      "name": "E-motion Cake",
+      "cat": "3d-cakes",
+      "price": 1100,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 99,
+      "badge": "New",
+      "desc": "Monginis E-motion Cakes are innovative cakes combining sound, motion, and light to deliver a truly multi-sensory experience. Imagine the joy and surprise when your loved ones hear a special message or their favourite song play as the cake lights up and dances. You can upload, a heartfelt recording, a cherished rhyme, or a personal voice note. All at the press of a button, the cake comes alive with emotion. These cakes are perfect for sharing your feelings from afar. Gift online with Monginis E-motion Cakes and make your celebrations truly special, where every bite bursts with emotion and happiness.\" Order= 48 H",
+      "img": "images/products/e-motion-cake.png",
+      "images": [
+        "images/products/e-motion-cake.png"
+      ]
+    },
+    {
+      "id": "p134",
+      "name": "Unicorn",
+      "cat": "3d-cakes",
+      "price": 2100,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 75,
+      "badge": "",
+      "desc": "Make your child's birthday extra special with our enchanting Unicorn QR Cake! This whimsical creation is sure to delight any little dreamer. Our skilled bakers and decorators have crafted a masterpiece that is both beautiful and delicious. This cake is sized with 25 cm / 16 cm and filled with vanilla cream Order= 48 H",
+      "img": "images/products/unicorn.jpg",
+      "images": [
+        "images/products/unicorn.jpg"
+      ]
+    },
+    {
+      "id": "p135",
+      "name": "HD Cake 20*30 Dueitt",
+      "cat": "3d-cakes",
+      "price": 695,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 101,
+      "badge": "",
+      "desc": "Now you can add your photo with your loved ones on the cake, making it even more personal and memorable for any celebration Order= 24 H",
+      "img": "images/products/hd-cake-20-30-dueitt.jpg",
+      "images": [
+        "images/products/hd-cake-20-30-dueitt.jpg"
+      ]
+    },
+    {
+      "id": "p136",
+      "name": "Swiss Roll stuffed with strawberry jam",
+      "cat": "packaged-products",
+      "price": 10,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 161,
+      "badge": "",
+      "desc": "White Swiss roll with a delicious strawberry sauce filling",
+      "img": "images/products/swiss-roll-stuffed-with-strawberry-jam.png",
+      "images": [
+        "images/products/swiss-roll-stuffed-with-strawberry-jam.png"
+      ]
+    },
+    {
+      "id": "p137",
+      "name": "Party Genis Chocolate Zebda",
+      "cat": "packaged-products",
+      "price": 35,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 73,
+      "badge": "",
+      "desc": "Family Chocolate and Butter Cake: Delicious with a rich flavor of dark chocolate and fresh butter, with a smooth and soft texture suitable for all family members.",
+      "img": "images/products/party-genis-chocolate-zebda.jpg",
+      "images": [
+        "images/products/party-genis-chocolate-zebda.jpg"
+      ]
+    },
+    {
+      "id": "p138",
+      "name": "Party Swiss Roll Vanilla Chocolate b Kremet el Vanilla",
+      "cat": "packaged-products",
+      "price": 35,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 80,
+      "badge": "",
+      "desc": "Delicious chocolate Swiss roll cake filled with smooth vanilla cream, a rich and enjoyable taste in every bite.",
+      "img": "images/products/party-swiss-roll-vanilla-chocolate-b-kremet-el-v.jpg",
+      "images": [
+        "images/products/party-swiss-roll-vanilla-chocolate-b-kremet-el-v.jpg"
+      ]
+    },
+    {
+      "id": "p139",
+      "name": "Mini Cake Zebda",
+      "cat": "packaged-products",
+      "price": 10,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 64,
+      "badge": "",
+      "desc": "Fresh and delicious mini butter cakes made with the finest ingredients and high-quality butter. They have a delicate, smooth taste and a soft texture to suit all tastes.",
+      "img": "images/products/mini-cake-zebda.jpg",
+      "images": [
+        "images/products/mini-cake-zebda.jpg"
+      ]
+    },
+    {
+      "id": "p140",
+      "name": "Party Swiss Roll Morabba",
+      "cat": "packaged-products",
+      "price": 35,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 143,
+      "badge": "",
+      "desc": "A soft and light Swiss roll cake filled with a rich and luxurious chocolate filling that melts in the mouth with every delicious and enjoyable bite.",
+      "img": "images/products/party-swiss-roll-morabba.png",
+      "images": [
+        "images/products/party-swiss-roll-morabba.png"
+      ]
+    },
+    {
+      "id": "p141",
+      "name": "Medi Swiss Roll Chocolate",
+      "cat": "packaged-products",
+      "price": 12,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 76,
+      "badge": "",
+      "desc": "Swiss roll cake filled with chocolate cream",
+      "img": "images/products/medi-swiss-roll-chocolate.jpg",
+      "images": [
+        "images/products/medi-swiss-roll-chocolate.jpg"
+      ]
+    },
+    {
+      "id": "p142",
+      "name": "Party Swiss Roll Chocolate",
+      "cat": "packaged-products",
+      "price": 35,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 121,
+      "badge": "",
+      "desc": "Chocolate Swiss roll with chocolate sauce",
+      "img": "images/products/party-swiss-roll-chocolate.jpg",
+      "images": [
+        "images/products/party-swiss-roll-chocolate.jpg"
+      ]
+    },
+    {
+      "id": "p143",
+      "name": "Party Genis Zebda",
+      "cat": "packaged-products",
+      "price": 35,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 95,
+      "badge": "",
+      "desc": "Party cake with butter",
+      "img": "images/products/party-genis-zebda.jpg",
+      "images": [
+        "images/products/party-genis-zebda.jpg"
+      ]
+    },
+    {
+      "id": "p144",
+      "name": "Family Cake with Chocolate",
+      "cat": "packaged-products",
+      "price": 35,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 27,
+      "badge": "",
+      "desc": "A delicious and light chocolate cake with a rich dark chocolate flavor, perfect for celebrations and family occasions.",
+      "img": "images/products/family-cake-with-chocolate.png",
+      "images": [
+        "images/products/family-cake-with-chocolate.png"
+      ]
+    },
+    {
+      "id": "p145",
+      "name": "Party Cake Genis Zabib",
+      "cat": "packaged-products",
+      "price": 35,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 57,
+      "badge": "",
+      "desc": "Vanilla cake with raisin pieces",
+      "img": "images/products/party-cake-genis-zabib.jpg",
+      "images": [
+        "images/products/party-cake-genis-zabib.jpg"
+      ]
+    },
+    {
+      "id": "p146",
+      "name": "Zalabiya",
+      "cat": "oriental-sweets",
+      "price": 56,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 124,
+      "badge": "",
+      "sizes": [
+        "250 grams",
+        "500 grams",
+        "Kilo"
+      ],
+      "desc": "These crispy, deep-fried dough fritters are typica...",
+      "img": "images/products/zalabiya.png",
+      "images": [
+        "images/products/zalabiya.png"
+      ]
+    },
+    {
+      "id": "p147",
+      "name": "Kunafa with Cream",
+      "cat": "oriental-sweets",
+      "price": 86,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 73,
+      "badge": "",
+      "sizes": [
+        "250 grams",
+        "500 grams",
+        "Kilo"
+      ],
+      "desc": "Assorted golden kunafa filled with a rich creamy",
+      "img": "images/products/kunafa-with-cream.png",
+      "images": [
+        "images/products/kunafa-with-cream.png"
+      ]
+    },
+    {
+      "id": "p148",
+      "name": "Kunafa Asabe",
+      "cat": "oriental-sweets",
+      "price": 85,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 155,
+      "badge": "",
+      "sizes": [
+        "250 grams",
+        "500 grams",
+        "Kilo"
+      ],
+      "desc": "Enjoy the satisfying crunch of kunafa with every Pace",
+      "img": "images/products/kunafa-asabe.png",
+      "images": [
+        "images/products/kunafa-asabe.png"
+      ]
+    },
+    {
+      "id": "p149",
+      "name": "Kunafa Burma Hazelnut",
+      "cat": "oriental-sweets",
+      "price": 183,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 139,
+      "badge": "",
+      "sizes": [
+        "250 grams",
+        "500 grams",
+        "Kilo"
+      ],
+      "desc": "Kunafa with nuts is a rich and indulgent dessert .",
+      "img": "images/products/kunafa-burma-hazelnut.png",
+      "images": [
+        "images/products/kunafa-burma-hazelnut.png"
+      ]
+    },
+    {
+      "id": "p150",
+      "name": "Baklavas chocolate",
+      "cat": "oriental-sweets",
+      "price": 122,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 46,
+      "badge": "",
+      "sizes": [
+        "250 grams",
+        "500 grams",
+        "Kilo"
+      ],
+      "desc": "Baklavas chocolate from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/baklavas-chocolate.png",
+      "images": [
+        "images/products/baklavas-chocolate.png"
+      ]
+    },
+    {
+      "id": "p151",
+      "name": "Lotus Asawer Konafa",
+      "cat": "oriental-sweets",
+      "price": 106,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 11,
+      "badge": "",
+      "sizes": [
+        "250grams",
+        "500grams",
+        "Kilo"
+      ],
+      "desc": "Lotus Asawer Konafa from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/lotus-asawer-konafa.jpeg",
+      "images": [
+        "images/products/lotus-asawer-konafa.jpeg"
+      ]
+    },
+    {
+      "id": "p152",
+      "name": "Assorted kunafa with Cashew",
+      "cat": "oriental-sweets",
+      "price": 163,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 55,
+      "badge": "",
+      "sizes": [
+        "250 grams",
+        "500 grams",
+        "Kilo"
+      ],
+      "desc": "Assorted golden kunafa filled with Cashew,always fresh",
+      "img": "images/products/assorted-kunafa-with-cashew.png",
+      "images": [
+        "images/products/assorted-kunafa-with-cashew.png"
+      ]
+    },
+    {
+      "id": "p153",
+      "name": "Baklawa Eish El Bolbol",
+      "cat": "oriental-sweets",
+      "price": 111,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 14,
+      "badge": "",
+      "sizes": [
+        "250 grams",
+        "500 grams",
+        "Kilo"
+      ],
+      "desc": "Baklawa Eish El Bolbol from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/baklawa-eish-el-bolbol.png",
+      "images": [
+        "images/products/baklawa-eish-el-bolbol.png"
+      ]
+    },
+    {
+      "id": "p154",
+      "name": "Balah Al Sham with Cream",
+      "cat": "oriental-sweets",
+      "price": 95,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 87,
+      "badge": "",
+      "sizes": [
+        "250 grams",
+        "500 grams",
+        "Kilo"
+      ],
+      "desc": "Relish the golden Balah El Sham with its crunchy creamy",
+      "img": "images/products/balah-al-sham-with-cream.png",
+      "images": [
+        "images/products/balah-al-sham-with-cream.png"
+      ]
+    },
+    {
+      "id": "p155",
+      "name": "Kunafa Plain",
+      "cat": "oriental-sweets",
+      "price": 81,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 33,
+      "badge": "",
+      "sizes": [
+        "250 grams",
+        "500 grams",
+        "Kilo"
+      ],
+      "desc": "Enjoy the satisfying crunch of kunafa with every bite",
+      "img": "images/products/kunafa-plain.png",
+      "images": [
+        "images/products/kunafa-plain.png"
+      ]
+    },
+    {
+      "id": "p156",
+      "name": "Asabe Zeinab",
+      "cat": "oriental-sweets",
+      "price": 81,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 50,
+      "badge": "",
+      "sizes": [
+        "250 grams",
+        "500 grams",
+        "Kilo"
+      ],
+      "desc": "Asabe Zeinab from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/asabe-zeinab.png",
+      "images": [
+        "images/products/asabe-zeinab.png"
+      ]
+    },
+    {
+      "id": "p157",
+      "name": "Plain Basbousa",
+      "cat": "oriental-sweets",
+      "price": 51,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 181,
+      "badge": "",
+      "sizes": [
+        "250 grams",
+        "500 grams",
+        "Kilo"
+      ],
+      "desc": "Indulge in the rich Basbousa taste, this tradition...",
+      "img": "images/products/plain-basbousa.png",
+      "images": [
+        "images/products/plain-basbousa.png"
+      ]
+    },
+    {
+      "id": "p158",
+      "name": "Linza",
+      "cat": "oriental-sweets",
+      "price": 56,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 9,
+      "badge": "",
+      "sizes": [
+        "250grams",
+        "500grams",
+        "Kilo"
+      ],
+      "desc": "Linza from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/linza.jpeg",
+      "images": [
+        "images/products/linza.jpeg"
+      ]
+    },
+    {
+      "id": "p159",
+      "name": "Shakalma",
+      "cat": "oriental-sweets",
+      "price": 136,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 69,
+      "badge": "",
+      "sizes": [
+        "250 grams",
+        "500 grams",
+        "Kilo"
+      ],
+      "desc": "Shakalma from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/shakalma.png",
+      "images": [
+        "images/products/shakalma.png"
+      ]
+    },
+    {
+      "id": "p160",
+      "name": "Romosh El Set",
+      "cat": "oriental-sweets",
+      "price": 73,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 46,
+      "badge": "",
+      "sizes": [
+        "250gram",
+        "500 grams",
+        "Kilo"
+      ],
+      "desc": "Romosh El Set from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/romosh-el-set.png",
+      "images": [
+        "images/products/romosh-el-set.png"
+      ]
+    },
+    {
+      "id": "p161",
+      "name": "Baklavas warbat with Nuts",
+      "cat": "oriental-sweets",
+      "price": 186,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 185,
+      "badge": "",
+      "sizes": [
+        "250 grams",
+        "500 grams",
+        "Kilo"
+      ],
+      "desc": "Baklavas warbat with Nuts from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/baklavas-warbat-with-nuts.png",
+      "images": [
+        "images/products/baklavas-warbat-with-nuts.png"
+      ]
+    },
+    {
+      "id": "p162",
+      "name": "Medala2a",
+      "cat": "oriental-sweets",
+      "price": 61,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 58,
+      "badge": "",
+      "sizes": [
+        "250 grams",
+        "500 grams",
+        "Kilo"
+      ],
+      "desc": "Medala2a from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/medala2a.png",
+      "images": [
+        "images/products/medala2a.png"
+      ]
+    },
+    {
+      "id": "p163",
+      "name": "Assorted kunafaKunafa Nutella",
+      "cat": "oriental-sweets",
+      "price": 122,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 17,
+      "badge": "",
+      "sizes": [
+        "250 grams",
+        "500 grams",
+        "Kilo"
+      ],
+      "desc": "Assorted golden kunafa filled with a rich Nutella",
+      "img": "images/products/assorted-kunafakunafa-nutella.png",
+      "images": [
+        "images/products/assorted-kunafakunafa-nutella.png"
+      ]
+    },
+    {
+      "id": "p164",
+      "name": "Asawer kunafa with cream",
+      "cat": "oriental-sweets",
+      "price": 122,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 124,
+      "badge": "",
+      "sizes": [
+        "250 grams",
+        "500 grams",
+        "Kilo"
+      ],
+      "desc": "Assorted golden kunafa filled with a rich creamy",
+      "img": "images/products/asawer-kunafa-with-cream.png",
+      "images": [
+        "images/products/asawer-kunafa-with-cream.png"
+      ]
+    },
+    {
+      "id": "p165",
+      "name": "Balah al-Sham Plain",
+      "cat": "oriental-sweets",
+      "price": 81,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 176,
+      "badge": "",
+      "sizes": [
+        "250 grams",
+        "500 grams",
+        "Kilo"
+      ],
+      "desc": "Balah al-Sham Plain from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/balah-al-sham-plain.png",
+      "images": [
+        "images/products/balah-al-sham-plain.png"
+      ]
+    },
+    {
+      "id": "p166",
+      "name": "Balah Al Sham with Nutella",
+      "cat": "oriental-sweets",
+      "price": 108,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 136,
+      "badge": "",
+      "sizes": [
+        "250 grams",
+        "500 grams",
+        "Kilo"
+      ],
+      "desc": "Relish the golden Balah El Sham with its crunchy Nutella",
+      "img": "images/products/balah-al-sham-with-nutella.png",
+      "images": [
+        "images/products/balah-al-sham-with-nutella.png"
+      ]
+    },
+    {
+      "id": "p167",
+      "name": "Basbousa with Hazelnut",
+      "cat": "oriental-sweets",
+      "price": 81,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 128,
+      "badge": "",
+      "sizes": [
+        "250 grams",
+        "500 grams",
+        "Kilo"
+      ],
+      "desc": "This rich semolina cake is perfectly baked to gold..",
+      "img": "images/products/basbousa-with-hazelnut.png",
+      "images": [
+        "images/products/basbousa-with-hazelnut.png"
+      ]
+    },
+    {
+      "id": "p168",
+      "name": "Baklavas with Walnut",
+      "cat": "oriental-sweets",
+      "price": 193,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 27,
+      "badge": "",
+      "sizes": [
+        "250 grams",
+        "500 grams",
+        "Kilo"
+      ],
+      "desc": "Dive into the layers of flaky filo dough filled with Walnut",
+      "img": "images/products/baklavas-with-walnut.png",
+      "images": [
+        "images/products/baklavas-with-walnut.png"
+      ]
+    },
+    {
+      "id": "p169",
+      "name": "Baklavas",
+      "cat": "oriental-sweets",
+      "price": 111,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 96,
+      "badge": "",
+      "sizes": [
+        "250 grams",
+        "500 grams",
+        "Kilo"
+      ],
+      "desc": "Baklavas from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/baklavas.png",
+      "images": [
+        "images/products/baklavas.png"
+      ]
+    },
+    {
+      "id": "p170",
+      "name": "Aziziya",
+      "cat": "oriental-sweets",
+      "price": 55,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 14,
+      "badge": "",
+      "sizes": [
+        "250grams",
+        "500grams",
+        "Kilo"
+      ],
+      "desc": "Aziziya from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/aziziya.jpeg",
+      "images": [
+        "images/products/aziziya.jpeg"
+      ]
+    },
+    {
+      "id": "p171",
+      "name": "Rawani",
+      "cat": "oriental-sweets",
+      "price": 275,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 57,
+      "badge": "",
+      "desc": "Rawani from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/rawani.jpeg",
+      "images": [
+        "images/products/rawani.jpeg"
+      ]
+    },
+    {
+      "id": "p172",
+      "name": "Mixed Oriental dish",
+      "cat": "oriental-sweets",
+      "price": 600,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 140,
+      "badge": "",
+      "desc": "Mixed Oriental Sweets - Weight approximately 1250grams",
+      "img": "images/products/mixed-oriental-dish.png",
+      "images": [
+        "images/products/mixed-oriental-dish.png"
+      ]
+    },
+    {
+      "id": "p173",
+      "name": "Mixed Oriental dish II",
+      "cat": "oriental-sweets",
+      "price": 445,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 94,
+      "badge": "",
+      "desc": "Mixed Oriental dish Weight approximately 1100grams",
+      "img": "images/products/mixed-oriental-dish-ii.png",
+      "images": [
+        "images/products/mixed-oriental-dish-ii.png"
+      ]
+    },
+    {
+      "id": "p174",
+      "name": "Sun Square Box",
+      "cat": "chocolate",
+      "price": 600,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 101,
+      "badge": "",
+      "desc": "A selection of square-shaped desserts presented in a box",
+      "img": "images/products/sun-square-box.jpeg",
+      "images": [
+        "images/products/sun-square-box.jpeg"
+      ]
+    },
+    {
+      "id": "p175",
+      "name": "Pistachio Chocolate",
+      "cat": "chocolate",
+      "price": 268,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 129,
+      "badge": "",
+      "desc": "Indulge in the taste of luxury of our Pistachio Chocolate. Each piece is a masterpiece, combining the rich chocolate with the delicate sweetness of pistachio, 250 grams",
+      "img": "images/products/pistachio-chocolate.png",
+      "images": [
+        "images/products/pistachio-chocolate.png"
+      ]
+    },
+    {
+      "id": "p176",
+      "name": "2 Dawr Box",
+      "cat": "chocolate",
+      "price": 725,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 156,
+      "badge": "",
+      "desc": "2 Dawr Box from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/2-dawr-box.jpeg",
+      "images": [
+        "images/products/2-dawr-box.jpeg"
+      ]
+    },
+    {
+      "id": "p177",
+      "name": "Silver oval leather chocolate box",
+      "cat": "chocolate",
+      "price": 925,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 106,
+      "badge": "",
+      "desc": "Silver oval leather chocolate box from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/silver-oval-leather-chocolate-box.jpeg",
+      "images": [
+        "images/products/silver-oval-leather-chocolate-box.jpeg"
+      ]
+    },
+    {
+      "id": "p178",
+      "name": "Hexagonal Wooden Box",
+      "cat": "chocolate",
+      "price": 595,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 65,
+      "badge": "",
+      "desc": "Hexagonal Wooden Box from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/hexagonal-wooden-box.jpeg",
+      "images": [
+        "images/products/hexagonal-wooden-box.jpeg"
+      ]
+    },
+    {
+      "id": "p179",
+      "name": "2-Door Rectangular Box",
+      "cat": "chocolate",
+      "price": 600,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 129,
+      "badge": "",
+      "desc": "2-Door Rectangular Box from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/2-door-rectangular-box.jpeg",
+      "images": [
+        "images/products/2-door-rectangular-box.jpeg"
+      ]
+    },
+    {
+      "id": "p180",
+      "name": "Red Hearts Wooden Chocolate Box",
+      "cat": "chocolate",
+      "price": 600,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 14,
+      "badge": "",
+      "desc": "A wooden box containing red, heart-shaped chocolates.",
+      "img": "images/products/red-hearts-wooden-chocolate-box.jpg",
+      "images": [
+        "images/products/red-hearts-wooden-chocolate-box.jpg"
+      ]
+    },
+    {
+      "id": "p181",
+      "name": "Dubai Kunafa Belgian Chocolate",
+      "cat": "chocolate",
+      "price": 77,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 136,
+      "badge": "",
+      "desc": "Smooth Belgian chocolate meets crunchy golden kunafa, creating a luxurious flavor that melts in your mouth while delivering an unforgettable crispy twist.",
+      "img": "images/products/dubai-kunafa-belgian-chocolate.png",
+      "images": [
+        "images/products/dubai-kunafa-belgian-chocolate.png"
+      ]
+    },
+    {
+      "id": "p182",
+      "name": "Book",
+      "cat": "chocolate",
+      "price": 600,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 180,
+      "badge": "",
+      "desc": "Book from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/book.jpeg",
+      "images": [
+        "images/products/book.jpeg"
+      ]
+    },
+    {
+      "id": "p183",
+      "name": "Crunchy Belgian Chocolate",
+      "cat": "chocolate",
+      "price": 77,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 49,
+      "badge": "",
+      "desc": "Savor the taste of pure delight with our Crunchy Belgian Chocolate Crafted from premium Belgian chocolate and blended with crispy bites for the perfect crunch in every piece. Price by piece.",
+      "img": "images/products/crunchy-belgian-chocolate.png",
+      "images": [
+        "images/products/crunchy-belgian-chocolate.png"
+      ]
+    },
+    {
+      "id": "p184",
+      "name": "Rose Hearts Wooden Chocolate Box",
+      "cat": "chocolate",
+      "price": 600,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 92,
+      "badge": "",
+      "desc": "A wooden box filled with rose-flavored, heart-shaped chocolates.",
+      "img": "images/products/rose-hearts-wooden-chocolate-box.jpeg",
+      "images": [
+        "images/products/rose-hearts-wooden-chocolate-box.jpeg"
+      ]
+    },
+    {
+      "id": "p185",
+      "name": "Chocolate Box",
+      "cat": "chocolate",
+      "price": 600,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 48,
+      "badge": "",
+      "desc": "Treat your loved ones to something sweet, Order the finest chocolate now!",
+      "img": "images/products/chocolate-box.png",
+      "images": [
+        "images/products/chocolate-box.png"
+      ]
+    },
+    {
+      "id": "p186",
+      "name": "Caramel Belgian Chocolate",
+      "cat": "chocolate",
+      "price": 77,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 136,
+      "badge": "",
+      "desc": "Indulge in pure luxury with our Belgian Chocolate filled with rich caramel 🍫✨ A perfect harmony of smooth, velvety Belgian chocolate and golden caramel filling that melts in your mouth with every bite. Price by piece",
+      "img": "images/products/caramel-belgian-chocolate.png",
+      "images": [
+        "images/products/caramel-belgian-chocolate.png"
+      ]
+    },
+    {
+      "id": "p187",
+      "name": "Lotus Belgian Chocolate",
+      "cat": "chocolate",
+      "price": 77,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 142,
+      "badge": "",
+      "desc": "Experience the perfect harmony of flavors with our Crunchy Belgian Lotus Chocolate 🍫✨ Smooth, rich Belgian chocolate infused with crunchy Lotus biscuit pieces for an irresistible caramelized crunch in every bite",
+      "img": "images/products/lotus-belgian-chocolate.png",
+      "images": [
+        "images/products/lotus-belgian-chocolate.png"
+      ]
+    },
+    {
+      "id": "p188",
+      "name": "Two Tier Wooden Box",
+      "cat": "chocolate",
+      "price": 995,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 14,
+      "badge": "",
+      "desc": "Two Tier Wooden Box from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/two-tier-wooden-box.jpeg",
+      "images": [
+        "images/products/two-tier-wooden-box.jpeg"
+      ]
+    },
+    {
+      "id": "p189",
+      "name": "Wooden tray with two handles",
+      "cat": "chocolate",
+      "price": 875,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 86,
+      "badge": "",
+      "desc": "A wooden tray with two handles, suitable for serving or presenting items.",
+      "img": "images/products/wooden-tray-with-two-handles.jpeg",
+      "images": [
+        "images/products/wooden-tray-with-two-handles.jpeg"
+      ]
+    },
+    {
+      "id": "p190",
+      "name": "Almond Chocolate",
+      "cat": "chocolate",
+      "price": 218,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 124,
+      "badge": "",
+      "desc": "Experience the timeless delight of Almond Chocolate. Each piece is a perfect harmony of smooth, rich chocolate and crunchy almonds. 250 Grams",
+      "img": "images/products/almond-chocolate.png",
+      "images": [
+        "images/products/almond-chocolate.png"
+      ]
+    },
+    {
+      "id": "p191",
+      "name": "Luxury Moments Box II",
+      "cat": "chocolate",
+      "price": 575,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 90,
+      "badge": "",
+      "desc": "Luxury Moments Box II from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/luxury-moments-box-ii.jpg",
+      "images": [
+        "images/products/luxury-moments-box-ii.jpg"
+      ]
+    },
+    {
+      "id": "p192",
+      "name": "Large round Chocolate Box",
+      "cat": "chocolate",
+      "price": 600,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 115,
+      "badge": "",
+      "desc": "Large round Chocolate Box from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/large-round-chocolate-box.jpeg",
+      "images": [
+        "images/products/large-round-chocolate-box.jpeg"
+      ]
+    },
+    {
+      "id": "p193",
+      "name": "White Hearts Box",
+      "cat": "chocolate",
+      "price": 600,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 114,
+      "badge": "",
+      "desc": "White Hearts Box from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/white-hearts-box.jpeg",
+      "images": [
+        "images/products/white-hearts-box.jpeg"
+      ]
+    },
+    {
+      "id": "p194",
+      "name": "Luxury Moments Box",
+      "cat": "chocolate",
+      "price": 595,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 176,
+      "badge": "",
+      "desc": "Luxury Moments Box from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/luxury-moments-box.jpg",
+      "images": [
+        "images/products/luxury-moments-box.jpg"
+      ]
+    },
+    {
+      "id": "p195",
+      "name": "Puff Bites(sesame)",
+      "cat": "bakery",
+      "price": 105,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 16,
+      "badge": "",
+      "desc": "Light, flaky, and baked to a perfect golden brown, these savory bites offer a satisfying crunch and a rich, herby flavor in every mouthful. They are the ideal choice for snacking, sharing, or pairing with your favorite dips. Order yours now!",
+      "img": "images/products/puff-bites-sesame.jpeg",
+      "images": [
+        "images/products/puff-bites-sesame.jpeg"
+      ]
+    },
+    {
+      "id": "p196",
+      "name": "Hazelnut Biscotti",
+      "cat": "bakery",
+      "price": 150,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 71,
+      "badge": "",
+      "desc": "Discover the perfect harmony of roasted hazelnuts, golden-baked crispness, and Italian tradition in every bite of our Hazelnut Biscotti. Order Now",
+      "img": "images/products/hazelnut-biscotti.png",
+      "images": [
+        "images/products/hazelnut-biscotti.png"
+      ]
+    },
+    {
+      "id": "p197",
+      "name": "Baton Sale",
+      "cat": "bakery",
+      "price": 105,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 144,
+      "badge": "",
+      "desc": "Delightful range of crispy, flavorful baton-style snacks made from premium ingredients. Perfect for on-the-go munching or sharing with friends, our snacks combine bold taste with satisfying crunch. 250 grams",
+      "img": "images/products/baton-sale.png",
+      "images": [
+        "images/products/baton-sale.png"
+      ]
+    },
+    {
+      "id": "p198",
+      "name": "Chocolate croissant",
+      "cat": "bakery",
+      "price": 40,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 125,
+      "badge": "",
+      "desc": "Chocolate croissant from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/chocolate-croissant.jpeg",
+      "images": [
+        "images/products/chocolate-croissant.jpeg"
+      ]
+    },
+    {
+      "id": "p199",
+      "name": "Puff Bites (Zaatar)",
+      "cat": "bakery",
+      "price": 150,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 81,
+      "badge": "",
+      "desc": "Light, flaky pastries baked to golden perfection, hese savory bites deliver a delightful crunch and a burst of herby goodness in every bite. Ideal for snacking, sharing, or pairing with your favorite dips. Order Now !",
+      "img": "images/products/puff-bites-zaatar.png",
+      "images": [
+        "images/products/puff-bites-zaatar.png"
+      ]
+    },
+    {
+      "id": "p200",
+      "name": "Toast Plain White",
+      "cat": "bakery",
+      "price": 50,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 105,
+      "badge": "",
+      "desc": "Toast Plain White from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/toast-plain-white.jpeg",
+      "images": [
+        "images/products/toast-plain-white.jpeg"
+      ]
+    },
+    {
+      "id": "p201",
+      "name": "Monginis Sablé Box VIP",
+      "cat": "bakery",
+      "price": 595,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 182,
+      "badge": "",
+      "desc": "a luxurious selection of buttery sablé cookies in irresistible flavors like Chocolate, Raspberry, Maltesers, Nutella, Lotus, Oreo, Pistachio, Cashew, and Walnut 🍪 Perfect as a gift or to treat yourself with pure happiness in every bite",
+      "img": "images/products/monginis-sable-box-vip.png",
+      "images": [
+        "images/products/monginis-sable-box-vip.png"
+      ]
+    },
+    {
+      "id": "p202",
+      "name": "Danish Custard",
+      "cat": "bakery",
+      "price": 40,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 32,
+      "badge": "",
+      "desc": "Danish Custard from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/danish-custard.jpeg",
+      "images": [
+        "images/products/danish-custard.jpeg"
+      ]
+    },
+    {
+      "id": "p203",
+      "name": "Crunchy Cookies",
+      "cat": "bakery",
+      "price": 120,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 136,
+      "badge": "",
+      "desc": "Indulge in irresistible flavor with our Lotus &amp; Cinnamon Crunchy Cookies Jar — the perfect harmony of caramelized Lotus biscuit crumbs and warm cinnamon spic - 250grams",
+      "img": "images/products/crunchy-cookies.png",
+      "images": [
+        "images/products/crunchy-cookies.png"
+      ]
+    },
+    {
+      "id": "p204",
+      "name": "Baton Sale with Black Seed",
+      "cat": "bakery",
+      "price": 105,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 176,
+      "badge": "",
+      "desc": "Crunchy, savory sticks infused with the rich, aromatic flavor of black seed (Habbat Al Barakah). A delicious snack that combines traditional taste with natural benefits—perfect for any time of day..",
+      "img": "images/products/baton-sale-with-black-seed.png",
+      "images": [
+        "images/products/baton-sale-with-black-seed.png"
+      ]
+    },
+    {
+      "id": "p205",
+      "name": "Black Seed Crackers",
+      "cat": "bakery",
+      "price": 105,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 153,
+      "badge": "",
+      "desc": "Black Seed Crackers are a savory snack inspired by traditional flavors. Baked with real black seeds, these crunchy crackers deliver a subtle, peppery aroma and earthy bite that pairs beautifully with cheese, dips, or enjoyed on their own. Order Now! 250grams",
+      "img": "images/products/black-seed-crackers.png",
+      "images": [
+        "images/products/black-seed-crackers.png"
+      ]
+    },
+    {
+      "id": "p206",
+      "name": "Puff Bites (Rumi cheese)",
+      "cat": "bakery",
+      "price": 105,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 38,
+      "badge": "",
+      "desc": "Puff Bites (Rumi cheese) from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/puff-bites-rumi-cheese.jpeg",
+      "images": [
+        "images/products/puff-bites-rumi-cheese.jpeg"
+      ]
+    },
+    {
+      "id": "p207",
+      "name": "Chocolate Petefour",
+      "cat": "bakery",
+      "price": 110,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 31,
+      "badge": "",
+      "desc": "Experience elegance in miniature with our Chocolat...",
+      "img": "images/products/chocolate-petefour.png",
+      "images": [
+        "images/products/chocolate-petefour.png"
+      ]
+    },
+    {
+      "id": "p208",
+      "name": "Toast Diet",
+      "cat": "bakery",
+      "price": 55,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 134,
+      "badge": "",
+      "desc": "Toast Diet from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/toast-diet.jpeg",
+      "images": [
+        "images/products/toast-diet.jpeg"
+      ]
+    },
+    {
+      "id": "p209",
+      "name": "Nutella Danish",
+      "cat": "bakery",
+      "price": 40,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 127,
+      "badge": "",
+      "desc": "Nutella Danish from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/nutella-danish.jpeg",
+      "images": [
+        "images/products/nutella-danish.jpeg"
+      ]
+    },
+    {
+      "id": "p210",
+      "name": "Vanilla Petefour",
+      "cat": "bakery",
+      "price": 99,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 116,
+      "badge": "",
+      "desc": "Delicately crafted and irresistibly delicious, our...",
+      "img": "images/products/vanilla-petefour.png",
+      "images": [
+        "images/products/vanilla-petefour.png"
+      ]
+    },
+    {
+      "id": "p211",
+      "name": "Plain croissant",
+      "cat": "bakery",
+      "price": 25,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 183,
+      "badge": "",
+      "desc": "Plain croissant from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/plain-croissant.jpeg",
+      "images": [
+        "images/products/plain-croissant.jpeg"
+      ]
+    },
+    {
+      "id": "p212",
+      "name": "Baton Sale Diet",
+      "cat": "bakery",
+      "price": 105,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 50,
+      "badge": "",
+      "desc": "Enjoy the classic crunch with fewer calories! Baton Sale Diet sticks offer a light snacking experience—perfect for those who crave savory flavor while maintaining a healthy lifestyle.",
+      "img": "images/products/baton-sale-diet.jpeg",
+      "images": [
+        "images/products/baton-sale-diet.jpeg"
+      ]
+    },
+    {
+      "id": "p213",
+      "name": "Feta cheese croissant",
+      "cat": "bakery",
+      "price": 30,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 44,
+      "badge": "",
+      "desc": "Feta cheese croissant from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/feta-cheese-croissant.jpeg",
+      "images": [
+        "images/products/feta-cheese-croissant.jpeg"
+      ]
+    },
+    {
+      "id": "p214",
+      "name": "Sable box",
+      "cat": "bakery",
+      "price": 385,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 99,
+      "badge": "",
+      "desc": "Discover the Monginis Sablé Box — a luxurious selection of buttery sablé cookies in irresistible flavors like Chocolate, Raspberry, Maltesers, Nutella, Lotus, Oreo, Pistachio, Cashew, and Walnut",
+      "img": "images/products/sable-box.png",
+      "images": [
+        "images/products/sable-box.png"
       ]
     },
     {
       "id": "p215",
-      "name": "Nutella Bento Cake",
-      "cat": "bento",
-      "price": 499,
+      "name": "Coconut Meringue Snacks Jar",
+      "cat": "bakery",
+      "price": 105,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 56,
+      "badge": "",
+      "desc": "Delight in every crunchy bite with our Coconut Meringue Snacks Jar — a perfect blend of airy sweetness and tropical charm Order Now!",
+      "img": "images/products/coconut-meringue-snacks-jar.png",
+      "images": [
+        "images/products/coconut-meringue-snacks-jar.png"
+      ]
+    },
+    {
+      "id": "p216",
+      "name": "Salizon Mini Croissants",
+      "cat": "bakery",
+      "price": 330,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 65,
+      "badge": "",
+      "desc": "Filling: Red Cheddar Cheese - Spicy Cheddar Cheese - Halwani Luncheon Meat / Chicken - Green Peppers - Cabbage - Green and Black Olives - Ketchup - Mayonnaise",
+      "img": "images/products/salizon-mini-croissants.jpeg",
+      "images": [
+        "images/products/salizon-mini-croissants.jpeg"
+      ]
+    },
+    {
+      "id": "p217",
+      "name": "Toast Rusk Diet",
+      "cat": "bakery",
+      "price": 55,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 63,
+      "badge": "",
+      "desc": "Toast Rusk Diet from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/toast-rusk-diet.jpeg",
+      "images": [
+        "images/products/toast-rusk-diet.jpeg"
+      ]
+    },
+    {
+      "id": "p218",
+      "name": "Sesame Crackers",
+      "cat": "bakery",
+      "price": 105,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 55,
+      "badge": "",
+      "desc": "Sesame Crackers are baked to perfection and generously coated with toasted sesame seeds for a rich, earthy flavor and satisfying crunch. These golden bites are perfect on their own or paired with cheese, dips, or salads for an extra layer of texture and taste",
+      "img": "images/products/sesame-crackers.png",
+      "images": [
+        "images/products/sesame-crackers.png"
+      ]
+    },
+    {
+      "id": "p219",
+      "name": "Almond Biscotti",
+      "cat": "bakery",
+      "price": 150,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 185,
+      "badge": "",
+      "desc": "Discover the perfect harmony of roasted almonds, golden-baked crispness, and Italian tradition in every bite of our Almond Biscotti. Order Now",
+      "img": "images/products/almond-biscotti.jpeg",
+      "images": [
+        "images/products/almond-biscotti.jpeg"
+      ]
+    },
+    {
+      "id": "p220",
+      "name": "Puff Bites (Cumin)",
+      "cat": "bakery",
+      "price": 105,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 18,
+      "badge": "",
+      "desc": "Light, flaky, and baked to a perfect golden brown, these savory bites offer a satisfying crunch and a rich, herby flavor in every mouthful. They are the ideal choice for snacking, sharing, or pairing with your favorite dips. Order yours now!",
+      "img": "images/products/puff-bites-cumin.jpeg",
+      "images": [
+        "images/products/puff-bites-cumin.jpeg"
+      ]
+    },
+    {
+      "id": "p221",
+      "name": "Walnuts Biscotti",
+      "cat": "bakery",
+      "price": 150,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 146,
+      "badge": "",
+      "desc": "Discover the perfect harmony of roasted walnuts, golden-baked crispness, and Italian tradition in every bite of our Almond Biscotti. Order Now.",
+      "img": "images/products/walnuts-biscotti.png",
+      "images": [
+        "images/products/walnuts-biscotti.png"
+      ]
+    },
+    {
+      "id": "p222",
+      "name": "Club sandwich box",
+      "cat": "bakery",
+      "price": 275,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 175,
+      "badge": "",
+      "desc": "Red Cheddar Cheese Filling - Spicy Cheddar Cheese - Halwani Chicken Luncheon Meat",
+      "img": "images/products/club-sandwich-box.jpeg",
+      "images": [
+        "images/products/club-sandwich-box.jpeg"
+      ]
+    },
+    {
+      "id": "p223",
+      "name": "Crackers (Roumy Chesse)",
+      "cat": "bakery",
+      "price": 105,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 39,
+      "badge": "",
+      "desc": "Bold, cheesy, and irresistibly crisp — our Roumy Crackers bring the iconic flavor of Egyptian Roumy cheese to a bite-sized, golden-baked snack Order Now!",
+      "img": "images/products/crackers-roumy-chesse.png",
+      "images": [
+        "images/products/crackers-roumy-chesse.png"
+      ]
+    },
+    {
+      "id": "p224",
+      "name": "Checkerboard Cookies",
+      "cat": "bakery",
+      "price": 17,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 27,
+      "badge": "",
+      "desc": "Checkerboard Cookies from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/checkerboard-cookies.jpg",
+      "images": [
+        "images/products/checkerboard-cookies.jpg"
+      ]
+    },
+    {
+      "id": "p225",
+      "name": "Turkish Bagel",
+      "cat": "bakery",
+      "price": 33,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 156,
+      "badge": "",
+      "desc": "A soft, chewy Turkish bagel with a golden crust, lightly sprinkled with sesame seeds, perfect for a satisfying breakfast or a tasty snack.",
+      "img": "images/products/turkish-bagel.jpeg",
+      "images": [
+        "images/products/turkish-bagel.jpeg"
+      ]
+    },
+    {
+      "id": "p226",
+      "name": "Salizon Mini Sandwich",
+      "cat": "bakery",
+      "price": 220,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 185,
+      "badge": "",
+      "desc": "Red Cheddar Cheese Filling - Spicy Cheddar Cheese - Chicken Halwani Luncheon Meat - Cabbage - Mayonnaise",
+      "img": "images/products/salizon-mini-sandwich.jpeg",
+      "images": [
+        "images/products/salizon-mini-sandwich.jpeg"
+      ]
+    },
+    {
+      "id": "p227",
+      "name": "Crunchy Cookies (Hazelnut Anise Chocolate Chip)",
+      "cat": "bakery",
+      "price": 150,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 28,
+      "badge": "",
+      "desc": "Experience a bold twist on a classic favorite with our Hazelnut Anise Chocolate Chip Cookies Mixed Jar. These artisan-style cookies combine the deep nuttiness of roasted hazelnuts",
+      "img": "images/products/crunchy-cookies-hazelnut-anise-chocolate-chip.png",
+      "images": [
+        "images/products/crunchy-cookies-hazelnut-anise-chocolate-chip.png"
+      ]
+    },
+    {
+      "id": "p228",
+      "name": "Rumi cheese croissant",
+      "cat": "bakery",
+      "price": 40,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 143,
+      "badge": "",
+      "desc": "Rumi cheese croissant from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/rumi-cheese-croissant.jpeg",
+      "images": [
+        "images/products/rumi-cheese-croissant.jpeg"
+      ]
+    },
+    {
+      "id": "p229",
+      "name": "Weekend Offer",
+      "cat": "delivery-offers",
+      "price": 680,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 76,
+      "badge": "Offer",
+      "desc": "Weekend Offer from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/weekend-offer.jpg",
+      "images": [
+        "images/products/weekend-offer.jpg"
+      ]
+    },
+    {
+      "id": "p230",
+      "name": "Donuts Orio",
+      "cat": "donuts",
+      "price": 39,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 61,
+      "badge": "",
+      "desc": "Donuts Orio from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/donuts-orio.jpg",
+      "images": [
+        "images/products/donuts-orio.jpg"
+      ]
+    },
+    {
+      "id": "p231",
+      "name": "Chocolate sprinkles Donuts",
+      "cat": "donuts",
+      "price": 39,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 143,
+      "badge": "",
+      "desc": "Indulge in the ultimate sweet treat with our Chocolate",
+      "img": "images/products/chocolate-sprinkles-donuts.png",
+      "images": [
+        "images/products/chocolate-sprinkles-donuts.png"
+      ]
+    },
+    {
+      "id": "p232",
+      "name": "Donuts Box",
+      "cat": "donuts",
+      "price": 105,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 41,
+      "badge": "",
+      "desc": "Donuts Box from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/donuts-box.png",
+      "images": [
+        "images/products/donuts-box.png"
+      ]
+    },
+    {
+      "id": "p233",
+      "name": "Nutella-filled donuts",
+      "cat": "donuts",
+      "price": 39,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 174,
+      "badge": "",
+      "desc": "Nutella-filled donuts from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/nutella-filled-donuts.jpg",
+      "images": [
+        "images/products/nutella-filled-donuts.jpg"
+      ]
+    },
+    {
+      "id": "p234",
+      "name": "Farmsil Colors Donuts",
+      "cat": "donuts",
+      "price": 39,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 70,
+      "badge": "",
+      "desc": "Farmsil Colors Donuts from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/farmsil-colors-donuts.jpg",
+      "images": [
+        "images/products/farmsil-colors-donuts.jpg"
+      ]
+    },
+    {
+      "id": "p235",
+      "name": "Chocolate Dont",
+      "cat": "donuts",
+      "price": 39,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 112,
+      "badge": "",
+      "desc": "Indulge in the ultimate sweet escape with our melt chocolate",
+      "img": "images/products/chocolate-dont.png",
+      "images": [
+        "images/products/chocolate-dont.png"
+      ]
+    },
+    {
+      "id": "p236",
+      "name": "Pink Chocolate Donuts",
+      "cat": "donuts",
+      "price": 39,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 168,
+      "badge": "",
+      "desc": "Pink Chocolate Donuts from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/pink-chocolate-donuts.jpg",
+      "images": [
+        "images/products/pink-chocolate-donuts.jpg"
+      ]
+    },
+    {
+      "id": "p237",
+      "name": "Strawberry-filled donuts",
+      "cat": "donuts",
+      "price": 43,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 8,
+      "badge": "",
+      "desc": "Strawberry-filled donuts from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/strawberry-filled-donuts.jpg",
+      "images": [
+        "images/products/strawberry-filled-donuts.jpg"
+      ]
+    },
+    {
+      "id": "p238",
+      "name": "Lotus Donuts",
+      "cat": "donuts",
+      "price": 39,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 105,
+      "badge": "",
+      "desc": "Lotus Donuts from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/lotus-donuts.jpg",
+      "images": [
+        "images/products/lotus-donuts.jpg"
+      ]
+    },
+    {
+      "id": "p239",
+      "name": "Golden Butterfly Premium Chocolate Base",
+      "cat": "premium-chocolate-boxes",
+      "price": 2345,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 73,
+      "badge": "",
+      "desc": "Golden Butterfly Premium Chocolate Base from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/golden-butterfly-premium-chocolate-base.jpg",
+      "images": [
+        "images/products/golden-butterfly-premium-chocolate-base.jpg"
+      ]
+    },
+    {
+      "id": "p240",
+      "name": "Silver Shimmer Luxury Chocolate Tray",
+      "cat": "premium-chocolate-boxes",
+      "price": 2325,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 134,
+      "badge": "",
+      "desc": "Silver Shimmer Luxury Chocolate Tray from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/silver-shimmer-luxury-chocolate-tray.jpg",
+      "images": [
+        "images/products/silver-shimmer-luxury-chocolate-tray.jpg"
+      ]
+    },
+    {
+      "id": "p241",
+      "name": "Golden Shimmer Luxury Chocolate Cup",
+      "cat": "premium-chocolate-boxes",
+      "price": 2675,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 82,
+      "badge": "",
+      "desc": "Golden Shimmer Luxury Chocolate Cup from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/golden-shimmer-luxury-chocolate-cup.jpg",
+      "images": [
+        "images/products/golden-shimmer-luxury-chocolate-cup.jpg"
+      ]
+    },
+    {
+      "id": "p242",
+      "name": "Royal Crown Luxury Chocolate Basket",
+      "cat": "premium-chocolate-boxes",
+      "price": 1895,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 120,
+      "badge": "",
+      "desc": "Royal Crown Luxury Chocolate Basket from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/royal-crown-luxury-chocolate-basket.jpg",
+      "images": [
+        "images/products/royal-crown-luxury-chocolate-basket.jpg"
+      ]
+    },
+    {
+      "id": "p243",
+      "name": "Golden Wings Luxury Chocolate Tray",
+      "cat": "premium-chocolate-boxes",
+      "price": 2675,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 77,
+      "badge": "",
+      "desc": "Golden Wings Luxury Chocolate Tray from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/golden-wings-luxury-chocolate-tray.jpg",
+      "images": [
+        "images/products/golden-wings-luxury-chocolate-tray.jpg"
+      ]
+    },
+    {
+      "id": "p244",
+      "name": "Fuchsia Secrets Luxury Chocolate Tray",
+      "cat": "premium-chocolate-boxes",
+      "price": 2445,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 86,
+      "badge": "",
+      "desc": "Fuchsia Secrets Luxury Chocolate Tray from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/fuchsia-secrets-luxury-chocolate-tray.jpg",
+      "images": [
+        "images/products/fuchsia-secrets-luxury-chocolate-tray.jpg"
+      ]
+    },
+    {
+      "id": "p245",
+      "name": "Golden Crown Luxury Chocolate Stand",
+      "cat": "premium-chocolate-boxes",
+      "price": 2975,
       "old": 0,
       "rating": 4.8,
       "reviews": 166,
       "badge": "",
-      "sub": "Birthday Bento Cakes",
-      "desc": "A soft chocolate sponge filled with rich Nutella cream, topped with a warm hazelnut drizzle. Every bite feels like a sweet hug for your heart.",
-      "img": "images/products/nutella-bento-cake.jpg",
+      "desc": "Golden Crown Luxury Chocolate Stand from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/golden-crown-luxury-chocolate-stand.jpg",
       "images": [
-        "images/products/nutella-bento-cake.jpg"
+        "images/products/golden-crown-luxury-chocolate-stand.jpg"
+      ]
+    },
+    {
+      "id": "p246",
+      "name": "Large Mongini Wooden Tray With Handles",
+      "cat": "premium-chocolate-boxes",
+      "price": 1045,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 108,
+      "badge": "",
+      "desc": "A large wooden tray featuring handles, branded by Mongini.",
+      "img": "images/products/large-mongini-wooden-tray-with-handles.jpeg",
+      "images": [
+        "images/products/large-mongini-wooden-tray-with-handles.jpeg"
+      ]
+    },
+    {
+      "id": "p247",
+      "name": "Pink Peak Luxury Chocolate Bonbonnière",
+      "cat": "premium-chocolate-boxes",
+      "price": 845,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 171,
+      "badge": "",
+      "desc": "Pink Peak Luxury Chocolate Bonbonnière from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/pink-peak-luxury-chocolate-bonbonniere.jpg",
+      "images": [
+        "images/products/pink-peak-luxury-chocolate-bonbonniere.jpg"
+      ]
+    },
+    {
+      "id": "p248",
+      "name": "Golden Butterflies' Shimmer Luxury Chocolate Tray",
+      "cat": "premium-chocolate-boxes",
+      "price": 2495,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 110,
+      "badge": "",
+      "desc": "Golden Butterflies' Shimmer Luxury Chocolate Tray from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/golden-butterflies-shimmer-luxury-chocolate-tray.jpg",
+      "images": [
+        "images/products/golden-butterflies-shimmer-luxury-chocolate-tray.jpg"
+      ]
+    },
+    {
+      "id": "p249",
+      "name": "Luxury Golden Chocolate Platter",
+      "cat": "premium-chocolate-boxes",
+      "price": 3095,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 123,
+      "badge": "",
+      "desc": "Luxury Golden Chocolate Platter from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/luxury-golden-chocolate-platter.jpg",
+      "images": [
+        "images/products/luxury-golden-chocolate-platter.jpg"
+      ]
+    },
+    {
+      "id": "p250",
+      "name": "Silver Purple Premium Chocolate Tray",
+      "cat": "premium-chocolate-boxes",
+      "price": 775,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 87,
+      "badge": "",
+      "desc": "Silver Purple Premium Chocolate Tray from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/silver-purple-premium-chocolate-tray.jpg",
+      "images": [
+        "images/products/silver-purple-premium-chocolate-tray.jpg"
+      ]
+    },
+    {
+      "id": "p251",
+      "name": "Elegant Pink Tulip Chocolate Stand",
+      "cat": "premium-chocolate-boxes",
+      "price": 1125,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 101,
+      "badge": "",
+      "desc": "Elegant Pink Tulip Chocolate Stand from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/elegant-pink-tulip-chocolate-stand.jpg",
+      "images": [
+        "images/products/elegant-pink-tulip-chocolate-stand.jpg"
+      ]
+    },
+    {
+      "id": "p252",
+      "name": "Golden Glamour Royal Chocolate Tray",
+      "cat": "premium-chocolate-boxes",
+      "price": 2825,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 60,
+      "badge": "",
+      "desc": "Golden Glamour Royal Chocolate Tray from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/golden-glamour-royal-chocolate-tray.jpg",
+      "images": [
+        "images/products/golden-glamour-royal-chocolate-tray.jpg"
+      ]
+    },
+    {
+      "id": "p253",
+      "name": "Medium oval multicolored tray",
+      "cat": "premium-chocolate-boxes",
+      "price": 995,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 125,
+      "badge": "",
+      "desc": "Medium oval multicolored tray from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/medium-oval-multicolored-tray.jpg",
+      "images": [
+        "images/products/medium-oval-multicolored-tray.jpg"
+      ]
+    },
+    {
+      "id": "p254",
+      "name": "Elegant Fuchsia Sparkle Chocolate Stand",
+      "cat": "premium-chocolate-boxes",
+      "price": 1125,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 76,
+      "badge": "",
+      "desc": "Elegant Fuchsia Sparkle Chocolate Stand from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/elegant-fuchsia-sparkle-chocolate-stand.jpg",
+      "images": [
+        "images/products/elegant-fuchsia-sparkle-chocolate-stand.jpg"
+      ]
+    },
+    {
+      "id": "p255",
+      "name": "Violet Crystal Luxury Chocolate Platter",
+      "cat": "premium-chocolate-boxes",
+      "price": 1045,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 115,
+      "badge": "",
+      "desc": "Violet Crystal Luxury Chocolate Platter from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/violet-crystal-luxury-chocolate-platter.jpg",
+      "images": [
+        "images/products/violet-crystal-luxury-chocolate-platter.jpg"
+      ]
+    },
+    {
+      "id": "p256",
+      "name": "Warm Gold Luxury Chocolate Basket",
+      "cat": "premium-chocolate-boxes",
+      "price": 1025,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 77,
+      "badge": "",
+      "desc": "Warm Gold Luxury Chocolate Basket from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/warm-gold-luxury-chocolate-basket.jpg",
+      "images": [
+        "images/products/warm-gold-luxury-chocolate-basket.jpg"
+      ]
+    },
+    {
+      "id": "p257",
+      "name": "Luxury Gold and Silver Chocolate Tray",
+      "cat": "premium-chocolate-boxes",
+      "price": 1575,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 118,
+      "badge": "",
+      "desc": "Luxury Gold and Silver Chocolate Tray from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/luxury-gold-and-silver-chocolate-tray.jpg",
+      "images": [
+        "images/products/luxury-gold-and-silver-chocolate-tray.jpg"
+      ]
+    },
+    {
+      "id": "p258",
+      "name": "Lavender Sparkle Luxury Chocolate Stand",
+      "cat": "premium-chocolate-boxes",
+      "price": 1125,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 63,
+      "badge": "",
+      "desc": "Lavender Sparkle Luxury Chocolate Stand from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/lavender-sparkle-luxury-chocolate-stand.jpg",
+      "images": [
+        "images/products/lavender-sparkle-luxury-chocolate-stand.jpg"
+      ]
+    },
+    {
+      "id": "p259",
+      "name": "Golden Pearl Luxury Chocolate Tray",
+      "cat": "premium-chocolate-boxes",
+      "price": 2945,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 37,
+      "badge": "",
+      "desc": "Golden Pearl Luxury Chocolate Tray from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/golden-pearl-luxury-chocolate-tray.jpg",
+      "images": [
+        "images/products/golden-pearl-luxury-chocolate-tray.jpg"
+      ]
+    },
+    {
+      "id": "p260",
+      "name": "Bridal Bouquet",
+      "cat": "chocolate-bouquets",
+      "price": 350,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 116,
+      "badge": "",
+      "desc": "Make her special day unforgettable with our elegant Bridal Bouquets. Each bouquet is handcrafted with fresh, premium flowers to match every bride’s style perfectly.",
+      "img": "images/products/bridal-bouquet.png",
+      "images": [
+        "images/products/bridal-bouquet.png"
+      ]
+    },
+    {
+      "id": "p261",
+      "name": "Purple chocolate bouquet",
+      "cat": "chocolate-bouquets",
+      "price": 655,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 112,
+      "badge": "",
+      "desc": "A decorative arrangement of chocolates, featuring purple-colored chocolate pieces or accents.",
+      "img": "images/products/purple-chocolate-bouquet.jpeg",
+      "images": [
+        "images/products/purple-chocolate-bouquet.jpeg"
+      ]
+    },
+    {
+      "id": "p262",
+      "name": "White Rose Bouquet",
+      "cat": "chocolate-bouquets",
+      "price": 600,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 88,
+      "badge": "",
+      "desc": "Celebrate every moment with Monginis’ pink and white rose bouquet — elegant and perfect for any occasion. Order online and share beauty with every bloom.",
+      "img": "images/products/white-rose-bouquet.png",
+      "images": [
+        "images/products/white-rose-bouquet.png"
+      ]
+    },
+    {
+      "id": "p263",
+      "name": "Elegant Bridal Bouquet",
+      "cat": "chocolate-bouquets",
+      "price": 450,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 118,
+      "badge": "",
+      "desc": "Celebrate your wedding day with our Elegant Bridal Bouquet, beautifully handcrafted from fresh, premium flowers. Perfectly designed to complement your bridal look and add a touch of timeless elegance. Order online for fast and reliable delivery.",
+      "img": "images/products/elegant-bridal-bouquet.png",
+      "images": [
+        "images/products/elegant-bridal-bouquet.png"
+      ]
+    },
+    {
+      "id": "p264",
+      "name": "Pink & White Bouquet",
+      "cat": "chocolate-bouquets",
+      "price": 500,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 115,
+      "badge": "",
+      "desc": "Send an elegant Pink &amp; White Rose Bouquet. Perfect for anniversaries, birthdays, or expressing love, hand-tied roses with delicate wrapping. Order now for flower delivery!.",
+      "img": "images/products/pink-and-white-bouquet.png",
+      "images": [
+        "images/products/pink-and-white-bouquet.png"
+      ]
+    },
+    {
+      "id": "p265",
+      "name": "Blue Flower Bouquet",
+      "cat": "chocolate-bouquets",
+      "price": 350,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 85,
+      "badge": "",
+      "desc": "Discover Monginis’ elegant blue and white flower bouquet — the perfect gift for any occasion. Order Blue Flower Bouquet online and spread joy with every delivery..",
+      "img": "images/products/blue-flower-bouquet.png",
+      "images": [
+        "images/products/blue-flower-bouquet.png"
+      ]
+    },
+    {
+      "id": "p266",
+      "name": "Chocolate Bouquet (Bride and Groom)",
+      "cat": "chocolate-bouquets",
+      "price": 655,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 14,
+      "badge": "",
+      "desc": "Chocolate Bouquet (Bride and Groom) from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/chocolate-bouquet-bride-and-groom.jpeg",
+      "images": [
+        "images/products/chocolate-bouquet-bride-and-groom.jpeg"
+      ]
+    },
+    {
+      "id": "p267",
+      "name": "Red Rose bouquet",
+      "cat": "chocolate-bouquets",
+      "price": 936,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 166,
+      "badge": "",
+      "desc": "Express love, passion, and elegance with Monginis’ luxurious red rose bouquet. Wrapped in sleek black paper with a bold red ribbon, this bouquet is perfect for anniversaries, romantic gestures, or simply saying “I love you.” Order a red rose bouquet online and spread joy with every delivery. Order= 48 H",
+      "img": "images/products/red-rose-bouquet.png",
+      "images": [
+        "images/products/red-rose-bouquet.png"
+      ]
+    },
+    {
+      "id": "p268",
+      "name": "Small colorful bouquet",
+      "cat": "chocolate-bouquets",
+      "price": 95,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 127,
+      "badge": "",
+      "desc": "Small colorful bouquet from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/small-colorful-bouquet.png",
+      "images": [
+        "images/products/small-colorful-bouquet.png"
+      ]
+    },
+    {
+      "id": "p269",
+      "name": "Balloon II",
+      "cat": "celebration-and-party-items",
+      "price": 30,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 98,
+      "badge": "",
+      "desc": "Balloons for Celebrations",
+      "img": "images/products/balloon-ii.jpeg",
+      "images": [
+        "images/products/balloon-ii.jpeg"
+      ]
+    },
+    {
+      "id": "p270",
+      "name": "Candle No 7",
+      "cat": "celebration-and-party-items",
+      "price": 20,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 98,
+      "badge": "",
+      "desc": "Celebrate milestones with our numbered candles",
+      "img": "images/products/candle-no-7.png",
+      "images": [
+        "images/products/candle-no-7.png"
+      ]
+    },
+    {
+      "id": "p271",
+      "name": "Candle No 1",
+      "cat": "celebration-and-party-items",
+      "price": 20,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 96,
+      "badge": "",
+      "desc": "Celebrate milestones with our numbered candles",
+      "img": "images/products/candle-no-1.png",
+      "images": [
+        "images/products/candle-no-1.png"
+      ]
+    },
+    {
+      "id": "p272",
+      "name": "Christmas snow",
+      "cat": "celebration-and-party-items",
+      "price": 50,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 86,
+      "badge": "",
+      "desc": "Christmas snow from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/christmas-snow.jpeg",
+      "images": [
+        "images/products/christmas-snow.jpeg"
+      ]
+    },
+    {
+      "id": "p273",
+      "name": "Foil Balloon",
+      "cat": "celebration-and-party-items",
+      "price": 25,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 8,
+      "badge": "",
+      "desc": "Foil Balloon from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/foil-balloon.jpeg",
+      "images": [
+        "images/products/foil-balloon.jpeg"
+      ]
+    },
+    {
+      "id": "p274",
+      "name": "Candle No 2",
+      "cat": "celebration-and-party-items",
+      "price": 20,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 93,
+      "badge": "",
+      "desc": "Celebrate milestones with our numbered candles",
+      "img": "images/products/candle-no-2.png",
+      "images": [
+        "images/products/candle-no-2.png"
+      ]
+    },
+    {
+      "id": "p275",
+      "name": "Trillogy Heart Ballon",
+      "cat": "celebration-and-party-items",
+      "price": 25,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 137,
+      "badge": "",
+      "desc": "Trillogy Heart Ballon from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/trillogy-heart-ballon.jpeg",
+      "images": [
+        "images/products/trillogy-heart-ballon.jpeg"
+      ]
+    },
+    {
+      "id": "p276",
+      "name": "Happy Birthday Candel",
+      "cat": "celebration-and-party-items",
+      "price": 20,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 133,
+      "badge": "",
+      "desc": "Our Happy Birthday candles are the perfect way to show love",
+      "img": "images/products/happy-birthday-candel.jpg",
+      "images": [
+        "images/products/happy-birthday-candel.jpg"
+      ]
+    },
+    {
+      "id": "p277",
+      "name": "Candle No 8",
+      "cat": "celebration-and-party-items",
+      "price": 20,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 87,
+      "badge": "",
+      "desc": "Celebrate milestones with our numbered candles",
+      "img": "images/products/candle-no-8.png",
+      "images": [
+        "images/products/candle-no-8.png"
+      ]
+    },
+    {
+      "id": "p278",
+      "name": "Sharshoba",
+      "cat": "celebration-and-party-items",
+      "price": 35,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 122,
+      "badge": "",
+      "desc": "Sharshoba from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/sharshoba.jpeg",
+      "images": [
+        "images/products/sharshoba.jpeg"
+      ]
+    },
+    {
+      "id": "p279",
+      "name": "Candle No 9",
+      "cat": "celebration-and-party-items",
+      "price": 20,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 88,
+      "badge": "",
+      "desc": "Celebrate milestones with our numbered candles",
+      "img": "images/products/candle-no-9.png",
+      "images": [
+        "images/products/candle-no-9.png"
+      ]
+    },
+    {
+      "id": "p280",
+      "name": "Candle No 5",
+      "cat": "celebration-and-party-items",
+      "price": 20,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 100,
+      "badge": "",
+      "desc": "Celebrate milestones with our numbered candles",
+      "img": "images/products/candle-no-5.png",
+      "images": [
+        "images/products/candle-no-5.png"
+      ]
+    },
+    {
+      "id": "p281",
+      "name": "Happy Birthday",
+      "cat": "celebration-and-party-items",
+      "price": 30,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 34,
+      "badge": "",
+      "desc": "Happy Birthday from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/happy-birthday.jpeg",
+      "images": [
+        "images/products/happy-birthday.jpeg"
+      ]
+    },
+    {
+      "id": "p282",
+      "name": "Spark Candel",
+      "cat": "celebration-and-party-items",
+      "price": 25,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 93,
+      "badge": "",
+      "desc": "Spark Candel from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/spark-candel.jpeg",
+      "images": [
+        "images/products/spark-candel.jpeg"
+      ]
+    },
+    {
+      "id": "p283",
+      "name": "Happy Birthday Candel II",
+      "cat": "celebration-and-party-items",
+      "price": 35,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 181,
+      "badge": "",
+      "desc": "Happy Birthday Candel II from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/happy-birthday-candel-ii.jpeg",
+      "images": [
+        "images/products/happy-birthday-candel-ii.jpeg"
+      ]
+    },
+    {
+      "id": "p284",
+      "name": "Candle No 3",
+      "cat": "celebration-and-party-items",
+      "price": 20,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 94,
+      "badge": "",
+      "desc": "Celebrate milestones with our numbered candles",
+      "img": "images/products/candle-no-3.png",
+      "images": [
+        "images/products/candle-no-3.png"
+      ]
+    },
+    {
+      "id": "p285",
+      "name": "Candle No 4",
+      "cat": "celebration-and-party-items",
+      "price": 20,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 99,
+      "badge": "",
+      "desc": "Celebrate milestones with our numbered candles",
+      "img": "images/products/candle-no-4.png",
+      "images": [
+        "images/products/candle-no-4.png"
+      ]
+    },
+    {
+      "id": "p286",
+      "name": "Candle No 6",
+      "cat": "celebration-and-party-items",
+      "price": 20,
+      "old": 0,
+      "rating": 4.9,
+      "reviews": 97,
+      "badge": "",
+      "desc": "Celebrate milestones with our numbered candles",
+      "img": "images/products/candle-no-6.png",
+      "images": [
+        "images/products/candle-no-6.png"
+      ]
+    },
+    {
+      "id": "p287",
+      "name": "Candy cane",
+      "cat": "candy-and-more",
+      "price": 14,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 135,
+      "badge": "",
+      "desc": "Candy cane from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/candy-cane.jpeg",
+      "images": [
+        "images/products/candy-cane.jpeg"
+      ]
+    },
+    {
+      "id": "p288",
+      "name": "Candy Can",
+      "cat": "candy-and-more",
+      "price": 110,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 84,
+      "badge": "",
+      "desc": "A candy assortment box containing a selection of delicious sweets in different and distinctive flavors to bring moments of joy and fun.",
+      "img": "images/products/candy-can.png",
+      "images": [
+        "images/products/candy-can.png"
+      ]
+    },
+    {
+      "id": "p289",
+      "name": "Candy Jar",
+      "cat": "candy-and-more",
+      "price": 95,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 75,
+      "badge": "",
+      "desc": "Enjoy 200grams of the candy you always love .",
+      "img": "images/products/candy-jar.png",
+      "images": [
+        "images/products/candy-jar.png"
+      ]
+    },
+    {
+      "id": "p290",
+      "name": "I miss you chocolates",
+      "cat": "chocolate-bars",
+      "price": 28,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 46,
+      "badge": "",
+      "desc": "\" I miss you\" chocolates",
+      "img": "images/products/i-miss-you-chocolates.jpeg",
+      "images": [
+        "images/products/i-miss-you-chocolates.jpeg"
+      ]
+    },
+    {
+      "id": "p291",
+      "name": "I love you chocolates",
+      "cat": "chocolate-bars",
+      "price": 28,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 86,
+      "badge": "",
+      "desc": "\"I love you\" chocolates",
+      "img": "images/products/i-love-you-chocolates.jpeg",
+      "images": [
+        "images/products/i-love-you-chocolates.jpeg"
+      ]
+    },
+    {
+      "id": "p292",
+      "name": "Bar Chocolate",
+      "cat": "chocolate-bars",
+      "price": 66,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 88,
+      "badge": "",
+      "desc": "Bar Chocolate from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/bar-chocolate.png",
+      "images": [
+        "images/products/bar-chocolate.png"
+      ]
+    },
+    {
+      "id": "p293",
+      "name": "Bubbles Bar Choco",
+      "cat": "chocolate-bars",
+      "price": 125,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 115,
+      "badge": "",
+      "desc": "Bubbles Bar Choco from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/bubbles-bar-choco.jpg",
+      "images": [
+        "images/products/bubbles-bar-choco.jpg"
+      ]
+    },
+    {
+      "id": "p294",
+      "name": "Bar Choco",
+      "cat": "chocolate-bars",
+      "price": 125,
+      "old": 0,
+      "rating": 4.5,
+      "reviews": 168,
+      "badge": "",
+      "desc": "Bar Choco from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/bar-choco.jpg",
+      "images": [
+        "images/products/bar-choco.jpg"
+      ]
+    },
+    {
+      "id": "p295",
+      "name": "Chocolate bar with nuts",
+      "cat": "chocolate-bars",
+      "price": 105,
+      "old": 0,
+      "rating": 4.6,
+      "reviews": 24,
+      "badge": "",
+      "desc": "Chocolate bar with nuts from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/chocolate-bar-with-nuts.jpeg",
+      "images": [
+        "images/products/chocolate-bar-with-nuts.jpeg"
+      ]
+    },
+    {
+      "id": "p296",
+      "name": "You are the most precious person in my life.",
+      "cat": "chocolate-bars",
+      "price": 28,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 136,
+      "badge": "",
+      "desc": "You are the most precious person in my life. from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/you-are-the-most-precious-person-in-my-life.jpeg",
+      "images": [
+        "images/products/you-are-the-most-precious-person-in-my-life.jpeg"
+      ]
+    },
+    {
+      "id": "p297",
+      "name": "Heart Bar Choco",
+      "cat": "chocolate-bars",
+      "price": 125,
+      "old": 0,
+      "rating": 4.7,
+      "reviews": 120,
+      "badge": "",
+      "desc": "Heart Bar Choco from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/heart-bar-choco.jpg",
+      "images": [
+        "images/products/heart-bar-choco.jpg"
+      ]
+    },
+    {
+      "id": "p298",
+      "name": "Coconut-filled chocolate",
+      "cat": "chocolate-bars",
+      "price": 50,
+      "old": 0,
+      "rating": 4.8,
+      "reviews": 41,
+      "badge": "",
+      "desc": "Coconut-filled chocolate from Monginis, made fresh and delivered the same day.",
+      "img": "images/products/coconut-filled-chocolate.jpeg",
+      "images": [
+        "images/products/coconut-filled-chocolate.jpeg"
       ]
     }
   ],
   "banners": [
-    "images/banners/banner-1.jpg",
-    "images/banners/banner-2.jpg",
+    "images/banners/banner-1.png",
+    "images/banners/banner-2.png",
     "images/banners/banner-3.jpg",
-    "images/banners/banner-4.jpg",
-    "images/banners/banner-5.jpg",
-    "images/banners/banner-6.jpg"
+    "images/banners/banner-4.png",
+    "images/banners/banner-5.png",
+    "images/banners/banner-6.png"
   ],
   "brandImages": [
     "images/brand/brand-1.jpg",
     "images/brand/brand-2.jpg",
-    "images/brand/brand-3.jpg"
+    "images/brand/brand-3.jpg",
+    "images/brand/brand-4.jpg"
   ],
   "branches": {
-    "Delhi": {
-      "Delhi": [
+    "Sharqia": {
+      "Abu Hammad": [
         {
-          "name": "Monginis Delhi",
-          "addr": "Same-day delivery across Delhi",
-          "hours": "",
-          "type": "branch"
-        }
-      ]
-    },
-    "Maharashtra": {
-      "Mumbai": [
-        {
-          "name": "Monginis Mumbai",
-          "addr": "Same-day delivery across Mumbai",
-          "hours": "",
-          "type": "branch"
+          "name": "Monginis Abu Hammad",
+          "addr": "Al Qatawyah, Abu Hammad, Al-Sharqia Governorate",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.5319772,
+          "lng": 31.6765582
         }
       ],
-      "Pune": [
+      "Abu Kabir": [
         {
-          "name": "Monginis Pune",
-          "addr": "Same-day delivery across Pune",
-          "hours": "",
-          "type": "branch"
-        }
-      ]
-    },
-    "West Bengal": {
-      "Kolkata": [
-        {
-          "name": "Monginis Kolkata",
-          "addr": "Same-day delivery across Kolkata",
-          "hours": "",
-          "type": "branch"
-        }
-      ]
-    },
-    "Gujarat": {
-      "Ahmedabad": [
-        {
-          "name": "Monginis Ahmedabad",
-          "addr": "Same-day delivery across Ahmedabad",
-          "hours": "",
-          "type": "branch"
+          "name": "Monginis Abu Kabir",
+          "addr": "Abu Kabir",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.734691,
+          "lng": 31.6749718
         }
       ],
-      "Surat": [
+      "Al Urdaniyah": [
         {
-          "name": "Monginis Surat",
-          "addr": "Same-day delivery across Surat",
-          "hours": "",
-          "type": "branch"
+          "name": "Monginis Al Urdaniyah",
+          "addr": "Abu Bakr El Sedeek St, 10th of Ramadan City 1, Al-Sharqia Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.3025865,
+          "lng": 31.7423639
+        }
+      ],
+      "Al Sanbalawain": [
+        {
+          "name": "Monginis Al Sanbalawain",
+          "addr": "Sabry Abo Alam St, El-Senbellawein City, El Senbellawein, Dakahlia Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.8905151,
+          "lng": 31.4564302
+        }
+      ],
+      "Al Asher Men Ramadan": [
+        {
+          "name": "Monginis Al Asher Men Ramadan",
+          "addr": "بجوار مطعم حضر موت, طريق الأردنية، 10th of Ramadan City 1, Al-Sharqia Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.2943345,
+          "lng": 31.7432683
+        }
+      ],
+      "Deirb Negm": [
+        {
+          "name": "Monginis Deirb Negm",
+          "addr": "Al-Sharqia Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.7442684,
+          "lng": 31.4595895
+        }
+      ],
+      "Zagazig Mohafaza": [
+        {
+          "name": "Monginis Zagazig Mohafaza",
+          "addr": "Banayos, Zagazig 2, Al-Sharqia Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.5943522,
+          "lng": 31.4991466
+        }
+      ],
+      "Belbeis Al Gadid": [
+        {
+          "name": "Monginis Belbeis Al Gadid",
+          "addr": "Belbeis - Zagazig Rd, Al-Sharqia Governorate, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.4264185,
+          "lng": 31.5659925
+        }
+      ],
+      "Zagazig Zeraa": [
+        {
+          "name": "Monginis Zagazig Zeraa",
+          "addr": "Zagazig, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.5842478,
+          "lng": 31.5246916
+        }
+      ],
+      "EL Eqlimi (Asher Men Ramadan )": [
+        {
+          "name": "Monginis EL Eqlimi (Asher Men Ramadan )",
+          "addr": "Address / Prime New Location in 10th of Ramadan City – On-Site",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.320555555555554,
+          "lng": 31.735861111111113
         }
       ]
     },
-    "Uttar Pradesh": {
-      "Agra": [
+    "Giza": {
+      "Ashmoun": [
         {
-          "name": "Monginis Agra",
-          "addr": "Same-day delivery across Agra",
-          "hours": "",
-          "type": "branch"
+          "name": "Monginis Ashmoun",
+          "addr": "Madinet Ashmoun, Ashmoun, Menofia Governorate 32811, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.2956609,
+          "lng": 30.990077
+        }
+      ],
+      "Ahmed Orabi": [
+        {
+          "name": "Monginis Ahmed Orabi",
+          "addr": "Ahmed Oraby, Al-Qalyubia Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.9824604,
+          "lng": 31.1533622
+        }
+      ],
+      "Al Tharwa Al Ma'daniyah": [
+        {
+          "name": "Monginis Al Tharwa Al Ma'daniyah",
+          "addr": "Al Haram, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.9813191,
+          "lng": 31.0971915
+        }
+      ],
+      "Al Zomor": [
+        {
+          "name": "Monginis Al Zomor",
+          "addr": "8 ش El-Zomor Canal, Al Moatamadeyah, Agouza, Giza Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.0559673,
+          "lng": 31.1888553
+        }
+      ],
+      "Al Sheikh Zayed": [
+        {
+          "name": "Monginis Al Sheikh Zayed",
+          "addr": "Badruddin Center، الشيخ زايد،،, Second Al Sheikh Zayed, Giza Governorate, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.0562871,
+          "lng": 30.9567898
+        }
+      ],
+      "Al Qawmeya": [
+        {
+          "name": "Monginis Al Qawmeya",
+          "addr": "Mohammed Imam, Giza Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.0945597,
+          "lng": 31.2043792
+        }
+      ],
+      "Al Lebeny": [
+        {
+          "name": "Monginis Al Lebeny",
+          "addr": "El Lebeny Axis, Nazlet Al Batran, Al Haram, Giza Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.9824604,
+          "lng": 31.1533622
+        }
+      ],
+      "Al Moneeb": [
+        {
+          "name": "Monginis Al Moneeb",
+          "addr": "Gesr Al Kanisa, Al Munib, Al Giza, Giza Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.9833908,
+          "lng": 31.2091503
+        }
+      ],
+      "Imbaba": [
+        {
+          "name": "Monginis Imbaba",
+          "addr": "Giza Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.0874723,
+          "lng": 31.2138284
+        }
+      ],
+      "Hadayek Al Ahram": [
+        {
+          "name": "Monginis Hadayek Al Ahram",
+          "addr": "420 Elgiesh Rd, Al Haram, Giza Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.9574107,
+          "lng": 31.0890401
+        }
+      ],
+      "AL Omranya": [
+        {
+          "name": "Monginis AL Omranya",
+          "addr": "Khatem El-Morsaleen, Al Omraneyah Ash Sharqeyah, Giza Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.0040131,
+          "lng": 31.2047914
+        }
+      ],
+      "Metwally El Shaarawy": [
+        {
+          "name": "Monginis Metwally El Shaarawy",
+          "addr": "Al Haram, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.9991944,
+          "lng": 31.1403889
+        }
+      ],
+      "Al Bashayer": [
+        {
+          "name": "Monginis Al Bashayer",
+          "addr": "6th of October City (2), Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.9714306,
+          "lng": 30.9185586
+        }
+      ],
+      "Al Sudan": [
+        {
+          "name": "Monginis Al Sudan",
+          "addr": "Ad Doqi, Dokki, Giza Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.042001,
+          "lng": 31.194257
+        }
+      ],
+      "Al Talbiya": [
+        {
+          "name": "Monginis Al Talbiya",
+          "addr": "King Faisal St, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.0102347,
+          "lng": 31.1762854
+        }
+      ],
+      "Al Sheishini": [
+        {
+          "name": "Monginis Al Sheishini",
+          "addr": "2 Al Shesheini, King Faisal St, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.001155,
+          "lng": 31.1473883
+        }
+      ],
+      "Al Eshreen": [
+        {
+          "name": "Monginis Al Eshreen",
+          "addr": "King Faisal St, Kafr Tohormos /B, Boulaq Al Dakrour, Giza Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.0109854,
+          "lng": 31.185441
+        }
+      ],
+      "Al Qanater Al Khayreya": [
+        {
+          "name": "Monginis Al Qanater Al Khayreya",
+          "addr": "El Qanater El Khayreya, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.1858566,
+          "lng": 31.141863
+        }
+      ],
+      "Al Matar": [
+        {
+          "name": "Monginis Al Matar",
+          "addr": "Imbaba, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.08138888888889,
+          "lng": 31.19425
+        }
+      ],
+      "Tersa": [
+        {
+          "name": "Monginis Tersa",
+          "addr": "Tersa, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.9888168,
+          "lng": 31.1584145
+        }
+      ],
+      "Al Thalathiny": [
+        {
+          "name": "Monginis Al Thalathiny",
+          "addr": "El-Madina El-Monawwara, El Omraniya, Giza Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.9941138,
+          "lng": 31.1912888
+        }
+      ],
+      "Al Manashi": [
+        {
+          "name": "Monginis Al Manashi",
+          "addr": "Kornish Al Nile, Al Gelatmah, Giza Governorate, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.1774199,
+          "lng": 31.1183545
+        }
+      ],
+      "October Al Ferdous": [
+        {
+          "name": "Monginis October Al Ferdous",
+          "addr": "First 6th of October, 6th of October City (3), Giza Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.948083333333333,
+          "lng": 31.04588888888889
+        }
+      ],
+      "Al Orouba Haram": [
+        {
+          "name": "Monginis Al Orouba Haram",
+          "addr": "Al Haram, Giza Governorate, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.9872419,
+          "lng": 31.1642558
+        }
+      ],
+      "Oseem": [
+        {
+          "name": "Monginis Oseem",
+          "addr": "Zawya Thabit, Ossim, Giza Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.121773,
+          "lng": 31.139936
+        }
+      ],
+      "Al Khiyam": [
+        {
+          "name": "Monginis Al Khiyam",
+          "addr": "Kerdasa, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.055558,
+          "lng": 31.156917
+        }
+      ],
+      "Hadayek October": [
+        {
+          "name": "Monginis Hadayek October",
+          "addr": "Ahmed Zewail Street, Hadayek October, Zewail Plaza Mall",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.93788888888889,
+          "lng": 31.0505
+        }
+      ]
+    },
+    "Cairo": {
+      "Al Tabbin": [
+        {
+          "name": "Monginis Al Tabbin",
+          "addr": "Nile Corniche, El Tebbin, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.7887405,
+          "lng": 31.2959301
+        }
+      ],
+      "Al Ayat": [
+        {
+          "name": "Monginis Al Ayat",
+          "addr": "Aswan Western Agricultural Rd, Madinet Al Ayat, El Ayyat, Giza Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.6257383,
+          "lng": 31.2535769
+        }
+      ],
+      "Al Moatamediya": [
+        {
+          "name": "Monginis Al Moatamediya",
+          "addr": "Al Moatamediya",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.0604561,
+          "lng": 31.2511796
+        }
+      ],
+      "Al Hadaba Al Wosta": [
+        {
+          "name": "Monginis Al Hadaba Al Wosta",
+          "addr": "8050 El gamaa el hadetha - el hadaba el wosta mokatem MokAtem, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.9911161,
+          "lng": 31.3186386
+        }
+      ],
+      "Hadayek Helwan": [
+        {
+          "name": "Monginis Hadayek Helwan",
+          "addr": "Totongi, El Masara, Cairo Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.8955,
+          "lng": 31.302111111111113
+        }
+      ],
+      "Helwan": [
+        {
+          "name": "Monginis Helwan",
+          "addr": "Emtedad Shareaa Mansour Cairo Governorate, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.843314,
+          "lng": 31.3344019
+        }
+      ],
+      "Kornish Helwan": [
+        {
+          "name": "Monginis Kornish Helwan",
+          "addr": "Nile Corniche, Hadayek Helwan, El Masara, Cairo Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.8831523,
+          "lng": 31.2897394
+        }
+      ],
+      "Madinat Badr": [
+        {
+          "name": "Monginis Madinat Badr",
+          "addr": "Badr, Cairo Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.135597,
+          "lng": 31.7178672
+        }
+      ],
+      "Al Amireya": [
+        {
+          "name": "Monginis Al Amireya",
+          "addr": "Al Sawah, Al Amireyah Ash Shamaleyah, Amreya, Cairo Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.1067137,
+          "lng": 31.2882642
+        }
+      ],
+      "Hadayek El Qobba": [
+        {
+          "name": "Monginis Hadayek El Qobba",
+          "addr": "164 Masr We Al Sodan, Mansheyat as Sadr, Hada'iq El Qobbah, Cairo Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.0875776,
+          "lng": 31.2885259
+        }
+      ],
+      "Al Badrashein": [
+        {
+          "name": "Monginis Al Badrashein",
+          "addr": "Unnamed Road, Madinet Al Badrashin, Badrshein, Giza Governorate, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.8497431,
+          "lng": 31.2818356
+        }
+      ],
+      "Al Zawya Al Hamra": [
+        {
+          "name": "Monginis Al Zawya Al Hamra",
+          "addr": "Mansheya El-Gamal, El Zawya El Hamra, Cairo Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.0940062,
+          "lng": 31.2721021
+        }
+      ],
+      "Al Ferdous (Abbaseya)": [
+        {
+          "name": "Monginis Al Ferdous (Abbaseya)",
+          "addr": "4A Sharia Ahmed Saeed, khalf Mostashfa El Gawy, oddam El Maabad El Yahoudy, ganb Alaa Moussa le kawetch el sayarat.",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.06313888888889,
+          "lng": 31.272972222222222
+        }
+      ],
+      "Al Moassasa": [
+        {
+          "name": "Monginis Al Moassasa",
+          "addr": "Shubra Al Kheimah, Dakahlia Governorate, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.1190833,
+          "lng": 31.2431539
+        }
+      ],
+      "Teraat Al Gabal": [
+        {
+          "name": "Monginis Teraat Al Gabal",
+          "addr": "Nasouh, Cairo Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.107077,
+          "lng": 31.308004
+        }
+      ],
+      "Hadayek Al Maadi": [
+        {
+          "name": "Monginis Hadayek Al Maadi",
+          "addr": "Hassanein Desouky Maadi, Cairo Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.969555555555555,
+          "lng": 31.253694444444445
+        }
+      ],
+      "Dar Al Salam": [
+        {
+          "name": "Monginis Dar Al Salam",
+          "addr": "القاهرة, Ezbet Nafie, El Basatin, Cairo Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.9934472,
+          "lng": 31.2511866
+        }
+      ],
+      "Royal": [
+        {
+          "name": "Monginis Royal",
+          "addr": "Rael, Al Masaken Al Iqtisadeyah, Helwan, Cairo Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.8477327,
+          "lng": 31.3250299
+        }
+      ],
+      "Al Sayeda Zeinab": [
+        {
+          "name": "Monginis Al Sayeda Zeinab",
+          "addr": "295 Port Said, El-Darb El-Ahmar, El Sayeda Zeinab, Cairo Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.0360523,
+          "lng": 31.2483435
+        }
+      ],
+      "Al Mokattam": [
+        {
+          "name": "Monginis Al Mokattam",
+          "addr": "27 شارع 9, Al-Mokattam St, El Khalifa, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.0138721,
+          "lng": 31.2852762
+        }
+      ],
+      "Gisr Al Suez": [
+        {
+          "name": "Monginis Gisr Al Suez",
+          "addr": "8, القاهرة Gesr Al Suez, El-Montaza, Heliopolis, Cairo Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.1013099,
+          "lng": 31.318525
+        }
+      ],
+      "Saint Terez": [
+        {
+          "name": "Monginis Saint Terez",
+          "addr": "213 El-Montaza 1, Sherif, El Sahel, Cairo Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.0892504,
+          "lng": 31.2455185
+        }
+      ],
+      "Sheraton": [
+        {
+          "name": "Monginis Sheraton",
+          "addr": "Sayed Zakaria, Cairo Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.1051914,
+          "lng": 31.3707963
+        }
+      ],
+      "Al Maadi": [
+        {
+          "name": "Monginis Al Maadi",
+          "addr": "El Basatin, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.9763748,
+          "lng": 31.272701
+        }
+      ],
+      "Al Hawamdeya": [
+        {
+          "name": "Monginis Al Hawamdeya",
+          "addr": "Madinet Al Hawamdeyah, El Hawamdeya, Giza Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.9011088,
+          "lng": 31.2698132
+        }
+      ],
+      "Al Warraq Al Gadid": [
+        {
+          "name": "Monginis Al Warraq Al Gadid",
+          "addr": "Al Warak, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.1065278,
+          "lng": 31.2181667
+        }
+      ],
+      "Al Basateen": [
+        {
+          "name": "Monginis Al Basateen",
+          "addr": "El Basatin, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.989009,
+          "lng": 31.2680906
+        }
+      ],
+      "Atfeeh": [
+        {
+          "name": "Monginis Atfeeh",
+          "addr": "Cairo, Giza Governorate, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.4081127,
+          "lng": 31.2527538
+        }
+      ],
+      "Al Shorouk": [
+        {
+          "name": "Monginis Al Shorouk",
+          "addr": "14, 62-63, El Shorouk, Cairo Governorate, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.159709,
+          "lng": 31.621715
+        }
+      ],
+      "Gardenia": [
+        {
+          "name": "Monginis Gardenia",
+          "addr": "Nasr City, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.0615243,
+          "lng": 31.4010047
+        }
+      ],
+      "Future Mall": [
+        {
+          "name": "Monginis Future Mall",
+          "addr": "New Cairo 3, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.9821145,
+          "lng": 31.4236789
+        }
+      ],
+      "Abu Al Nomros": [
+        {
+          "name": "Monginis Abu Al Nomros",
+          "addr": "Emtedad Shareaa Al Mashrouaa, Arab Al Hoson, El Matareya, Cairo Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.5586186,
+          "lng": 31.2844974
+        }
+      ],
+      "Square Five": [
+        {
+          "name": "Monginis Square Five",
+          "addr": "Square Five, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.1337448,
+          "lng": 31.6463229
+        }
+      ],
+      "Al Mazalat": [
+        {
+          "name": "Monginis Al Mazalat",
+          "addr": "Shubra El Balad - Al Mazallat, before Al Mazallat Bridge, towards Shubra Street - Al Hana Tower",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.109416666666668,
+          "lng": 31.246972222222222
+        }
+      ],
+      "El Matbaa": [
+        {
+          "name": "Monginis El Matbaa",
+          "addr": "Royal Towers Printing House, Tower (A), next to B.Tech, the printing house parking lot, and Dar El Salam Police Station",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.976916666666664,
+          "lng": 31.245361111111112
+        }
+      ]
+    },
+    "Qalyubia": {
+      "Al Khousous": [
+        {
+          "name": "Monginis Al Khousous",
+          "addr": "Khusus, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.1574009,
+          "lng": 31.3168448
+        }
+      ],
+      "Al Khanka": [
+        {
+          "name": "Monginis Al Khanka",
+          "addr": "Mogama Al Mhakem, Madinet Al Khankah, Al Khankah, Al-Qalyubia Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.2235293,
+          "lng": 31.358998
+        }
+      ],
+      "Al Khamsin": [
+        {
+          "name": "Monginis Al Khamsin",
+          "addr": "Gesr Al Suez, Al Khosous, Al Salam First, Cairo Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.1374976,
+          "lng": 31.3714567
+        }
+      ],
+      "Al Marg": [
+        {
+          "name": "Monginis Al Marg",
+          "addr": "El Marg, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.1621624,
+          "lng": 31.3346215
+        }
+      ],
+      "Bahtim": [
+        {
+          "name": "Monginis Bahtim",
+          "addr": "Bahtem, Bahtim, Shubra El Kheima 2, Al-Qalyubia Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.151617,
+          "lng": 31.2787009
+        }
+      ],
+      "Shubra El Kheima": [
+        {
+          "name": "Monginis Shubra El Kheima",
+          "addr": "Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.1333593,
+          "lng": 31.2779586
+        }
+      ],
+      "Qaha": [
+        {
+          "name": "Monginis Qaha",
+          "addr": "Qaha, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.2821189,
+          "lng": 31.2016645
+        }
+      ],
+      "Qalyoub": [
+        {
+          "name": "Monginis Qalyoub",
+          "addr": "Madinet Qelyoub, Qalyub, Al-Qalyubia Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.1808142,
+          "lng": 31.2104175
+        }
+      ],
+      "Moassaset Al Zakah": [
+        {
+          "name": "Monginis Moassaset Al Zakah",
+          "addr": "Haret Al Warsha, Al Khosous, Cairo Governorate, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.1414814,
+          "lng": 31.3454101
+        }
+      ],
+      "Minya Al Qamh": [
+        {
+          "name": "Monginis Minya Al Qamh",
+          "addr": "Wageeh Abaza St, Minya El Qamh, Markaz Minyā al Qamḩ, Al-Sharqia Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.5232338,
+          "lng": 31.3466902
+        }
+      ],
+      "Al Feroz": [
+        {
+          "name": "Monginis Al Feroz",
+          "addr": "Ain Shams Sharkeya, Ain Shams, Cairo Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.1294542,
+          "lng": 31.3219822
+        }
+      ],
+      "Al Masalla Al Gadida": [
+        {
+          "name": "Monginis Al Masalla Al Gadida",
+          "addr": "Emtedad Shareaa Al Mashrouaa, Arab Al Hoson, El Matareya, Cairo Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.1336764,
+          "lng": 31.3115513
+        }
+      ],
+      "Shebin El Qanater": [
+        {
+          "name": "Monginis Shebin El Qanater",
+          "addr": "El Sharaqa Street, next to the New Civil Registry",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.30963888888889,
+          "lng": 31.314722222222223
+        }
+      ],
+      "Mashtoul Alsuwq": [
+        {
+          "name": "Monginis Mashtoul Alsuwq",
+          "addr": "Mashtoul El Souk, El Orouba Street, after the Egyptian Telecommunications Central, opposite Hajjaj Square",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.35525,
+          "lng": 31.389277777777778
+        }
+      ],
+      "El Abour": [
+        {
+          "name": "Monginis El Abour",
+          "addr": "Uni Mall El Obour (Uni Mall, El Obour, Qalyubia, Shop No. 7 on the ground floor - Uni Mall, 9th District - El Obour City - Qalyubia Governorate)",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.13421,
+          "lng": 31.27261
+        }
+      ]
+    },
+    "Suez Canal": {
+      "Al Suez": [
+        {
+          "name": "Monginis Al Suez",
+          "addr": "Arbaeen, Suez Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.9763718,
+          "lng": 32.5470255
+        }
+      ],
+      "Al Ismailia": [
+        {
+          "name": "Monginis Al Ismailia",
+          "addr": "68 ش شبين الكوم, El Sheikh Zayed, Ismailia 2, Ismailia Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.60598,
+          "lng": 32.2729867
+        }
+      ],
+      "Ataqa": [
+        {
+          "name": "Monginis Ataqa",
+          "addr": "Attaka, Suez Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.9920153,
+          "lng": 32.4948919
+        }
+      ],
+      "Qantara Gharb": [
+        {
+          "name": "Monginis Qantara Gharb",
+          "addr": "Al Moahada, El Qantara, Ismailia Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 30.8495501,
+          "lng": 32.3045526
+        }
+      ]
+    },
+    "Upper Egypt": {
+      "Al Wasta": [
+        {
+          "name": "Monginis Al Wasta",
+          "addr": "Afwah, El Wasta, Beni Suef Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.3431261,
+          "lng": 31.20343
+        }
+      ],
+      "Bani Mazar": [
+        {
+          "name": "Monginis Bani Mazar",
+          "addr": "11 ش الابراهيمية, Bank Masr, Beni Mazar, Minya Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 28.4955072,
+          "lng": 30.8055554
+        }
+      ],
+      "Beni Suef": [
+        {
+          "name": "Monginis Beni Suef",
+          "addr": "Qism Bani Sweif, Beni Suef, Beni Suef Governorate , Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.0705938,
+          "lng": 31.0886728
+        }
+      ],
+      "Sharq Al Nile": [
+        {
+          "name": "Monginis Sharq Al Nile",
+          "addr": "Bayad Al Arab, Beni Suef Governorate, Egypt",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 29.0444117,
+          "lng": 31.1082658
+        }
+      ]
+    },
+    "Red Sea": {
+      "Hurghada": [
+        {
+          "name": "Monginis Hurghada",
+          "addr": "Al-Dahar - Al-Nasr Street - in front of the main post office and Hassan Kamel School",
+          "hours": "9:00 AM – 11:50 PM",
+          "type": "branch",
+          "lat": 27.249277777777777,
+          "lng": 33.82
         }
       ]
     }

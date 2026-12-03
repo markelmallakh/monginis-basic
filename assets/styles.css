@@ -12,7 +12,7 @@
 
 /* ------------------------------ TOKENS ------------------------------ */
 :root {
-  --price: #20124B;          /* price colour (OrderBase Generator) */
+  --price: #1B2A4A;          /* price colour (OrderBase Generator) */
   --brand: #1C1917;          /* set by theme.js */
   --on-brand: #fff;
   --accent: #B45309;
@@ -23,7 +23,7 @@
   --hot: #D92D20;               /* attention red for counts (white text 4.8:1) */
   --on-hot: #FFFFFF;
 
-  --ink: #20124B;
+  --ink: #1B2A4A;
   --ink-2: #45403A;
   --muted: #736C64;
   --paper: #FFFFFF;
@@ -5139,3 +5139,64 @@ html:not(#_) body .tier-badge--platinum .i { color: #5A6FB0 !important; }
 
 /* Monginis: last category dropdowns open to the left so they never push the page wider */
 .navdrop:nth-last-child(-n+3) .navdrop__panel { left: auto; right: 0; }
+
+/* ==========================================================================
+   Monginis Egypt style layer
+   Colours from the logo (#F92C6A) and the brand's social posts:
+   hot pink + sky blue + warm cream, with pink "tag" labels.
+   ========================================================================== */
+:root {
+  --sky: #29ABE2;          /* secondary: sky blue from the posts (decorative, navy text on it) */
+  --sky-ink: #0B6FA4;      /* sky blue that passes 4.5:1 for text on white */
+  --cream: #FFF4EA;        /* warm cream background */
+  --logo-pink: #F92C6A;    /* exact logo colour (buttons use the deeper --brand for contrast) */
+  --surface: #FFF4EA;
+}
+body { background: #FFFBF7; }
+
+/* Tag-style labels, like the pink/blue word boxes in Monginis posts */
+.eyebrow, .abx-eyebrow {
+  display: inline-block; background: var(--brand); color: #fff !important; opacity: 1 !important;
+  padding: 4px 12px 5px; border-radius: 6px; font-weight: 700; letter-spacing: 0; line-height: 1.3;
+  transform: rotate(-2deg); transform-origin: left center;
+}
+.section-head .eyebrow, .home-about .eyebrow, .abx-head .abx-eyebrow { background: var(--sky); color: var(--ink) !important; transform: rotate(1.5deg); }
+
+/* Top bar in sky blue */
+html:not(#_):not(#_) body .topbar { background: var(--sky) !important; color: var(--ink) !important; }
+html:not(#_):not(#_) body .topbar :is(a, p, span, b) { color: var(--ink) !important; }
+
+/* 3D hero: cream page with a big sky-blue wave behind the cake, like the posts */
+.hero-3d { background: var(--cream); isolation: isolate; }
+.hero-3d::before {
+  content: ""; position: absolute; z-index: -1; top: -18%; right: -12%; width: 62%; height: 136%;
+  background: var(--sky); border-radius: 58% 0 0 46% / 52% 0 0 48%;
+}
+.hero-3d__ring { background: radial-gradient(circle at 35% 30%, var(--logo-pink), var(--brand) 70%); box-shadow: 0 30px 60px -20px color-mix(in srgb, var(--ink) 45%, transparent); }
+.hero-3d__ring--2 { border-color: rgba(255, 255, 255, .75); background: none; box-shadow: none; }
+.hero-3d__product .ph, .hero-3d__product img { border-radius: 50%; }
+.hero-3d__chip { border-radius: 999px; box-shadow: 0 8px 24px -8px color-mix(in srgb, var(--ink) 35%, transparent); }
+html:not(#_) body .hero-3d__chip--b { background: var(--ink); color: #fff; }
+html:not(#_) body .hero-3d__chip--b :is(b, small) { color: #fff; }
+html:not(#_) body .hero-3d__chip--b small { opacity: .7; }
+@media (max-width: 900px) {
+  .hero-3d::before { top: -6%; right: -30%; width: 120%; height: 58%; border-radius: 0 0 50% 50% / 0 0 40% 40%; }
+}
+
+/* Sections alternate cream and white; about strip in cream with a blue edge */
+.home-about { background: var(--cream); border-top: 6px solid var(--sky); }
+
+/* Product badges: "New" in sky blue, offers in pink */
+.pcard__badge, .card__badge { border-radius: 999px; font-weight: 700; }
+
+/* Footer in deep navy with a pink top line */
+.footer { border-top: 6px solid var(--logo-pink); }
+
+/* The new Monginis wordmark is wide (6.4:1): size it by height so it never crowds the icons */
+html:not(#_):not(#_) body .header .logo-img { height: 34px; width: auto; }
+@media (max-width: 767px) { html:not(#_):not(#_) body .header .logo-img { height: 26px; } }
+
+/* 15 categories: the row shows the first 8, the rest live in "All products" */
+html[data-ly-nav="mega"] .header .container.nav > a:nth-child(n+11) { display: none; }
+@media (max-width: 1320px) { html[data-ly-nav="mega"] .header .container.nav > a:nth-child(n+9) { display: none; } }
+@media (max-width: 1100px) { html[data-ly-nav="mega"] .header .container.nav > a:nth-child(n+7) { display: none; } }

@@ -18,15 +18,15 @@
     tagline: "Storefront",
     logo: "assets/orderbase-logo.svg",   // image logo; set null to use the text logo
     logoDark: "assets/orderbase-logo-dark.svg", // light-coloured version for dark mode
-    currency: "₹",
-    countryCode: "+91",
+    currency: "EGP",
+    countryCode: "+20",
     deliveryFee: 50,
     freeShippingAt: 1000,
     walletStart: 250,          // demo wallet balance on first visit
     pointsStart: 1240,
     pointsPerCurrency: 10,     // 10 points = 1 currency unit when converting
-    announcement: 'Free delivery on orders over ₹399 — use code <b>WELCOME10</b> for 10% off',
-    phone: "+91 22 4078 6786",
+    announcement: 'Free delivery on orders over EGP 1,000 — use code <b>WELCOME10</b> for 10% off',
+    phone: "19521",
     email: "hello@yourbrand.com"
   };
 
@@ -41,7 +41,7 @@
 
   var CATEGORIES = [
     { slug: "new", name: "New Arrivals", icon: "sparkle", subs: ["This week", "Back in stock", "Limited drops", "Coming soon"] },
-    { slug: "best", name: "Best Sellers", icon: "star", subs: ["Top rated", "Most gifted", "Staff picks", "Under ₹500"] },
+    { slug: "best", name: "Best Sellers", icon: "star", subs: ["Top rated", "Most gifted", "Staff picks", "Under EGP 500"] },
     { slug: "gifts", name: "Gift Boxes", icon: "gift", menu: true, subs: ["Gift boxes", "Hampers", "Corporate gifts", "Personalised", "Gift cards", "Add-ons & cards"] },
     { slug: "essentials", name: "Essentials", icon: "box", subs: ["Everyday", "Bundles & packs", "Refills", "Travel size"] },
     { slug: "seasonal", name: "Seasonal", icon: "leaf", menu: true, subs: ["Winter edit", "Ramadan & Eid", "Holidays", "Valentine’s", "Mother’s Day"] },
@@ -84,12 +84,24 @@
   ];
 
   // Branch tree for the store picker: {City: {Area: [branches]}}
-  var STORE_TREE = {"Mumbai": {"Andheri": [{"name": "Monginis Andheri", "addr": "Andheri West, Mumbai", "hours": "9 AM – 11 PM"}]}};
+  var STORE_TREE = {"Cairo": {"Heliopolis": [{"name": "Monginis Saint Terez", "addr": "Saint Terez, Cairo", "hours": "9:00 AM – 11:50 PM"}]}};
   // City → Area → District for delivery addresses
-  var GEO = {"Mumbai": {"Andheri": ["Andheri West", "Andheri East"], "Bandra": ["Bandra West", "Bandra East"], "Powai": ["Hiranandani", "Powai Vihar"], "Kurla": ["Kurla West", "Kurla East"]}, "Delhi": {"Saket": ["Saket", "Malviya Nagar"], "Dwarka": ["Sector 10", "Sector 12"], "Connaught Place": ["Inner Circle", "Janpath"]}, "Pune": {"Koregaon Park": ["Lane 5", "North Main Road"], "Kothrud": ["Karve Road", "Paud Road"]}, "Kolkata": {"Salt Lake": ["Sector I", "Sector V"], "Park Street": ["Park Street", "Camac Street"]}, "Ahmedabad": {"Navrangpura": ["CG Road", "Stadium Road"], "Satellite": ["Jodhpur", "Prahlad Nagar"]}, "Surat": {"Adajan": ["Adajan Gam", "Pal"], "Vesu": ["VIP Road", "Althan"]}, "Agra": {"Tajganj": ["Fatehabad Road", "Basai"], "Civil Lines": ["Civil Lines", "Sanjay Place"]}};
+  var GEO = {
+    Cairo: { "New Cairo": ["Fifth Settlement", "First Settlement", "Rehab"], Maadi: ["Degla", "Sarayat", "Old Maadi"], Zamalek: ["North Zamalek", "South Zamalek"], Heliopolis: ["Korba", "Almaza"] },
+    Giza: { "Sheikh Zayed": ["District 1", "District 2", "Beverly Hills"], "6th of October": ["District 1", "Hosary"] },
+    Alexandria: { Smouha: ["Smouha"], Gleem: ["Gleem", "San Stefano"] }
+  };
   // Approximate centre of each district, used by "Use my current location" to snap the
   // device position to the nearest area we deliver to. Replace with your own zones.
-  var GEO_POINTS = [["Mumbai", "Andheri", "Andheri West", 19.136, 72.829], ["Mumbai", "Andheri", "Andheri East", 19.115, 72.869], ["Mumbai", "Bandra", "Bandra West", 19.06, 72.836], ["Mumbai", "Bandra", "Bandra East", 19.062, 72.849], ["Mumbai", "Powai", "Hiranandani", 19.118, 72.91], ["Mumbai", "Powai", "Powai Vihar", 19.124, 72.904], ["Mumbai", "Kurla", "Kurla West", 19.072, 72.879], ["Mumbai", "Kurla", "Kurla East", 19.069, 72.889], ["Delhi", "Saket", "Saket", 28.524, 77.206], ["Delhi", "Saket", "Malviya Nagar", 28.533, 77.21], ["Delhi", "Dwarka", "Sector 10", 28.581, 77.057], ["Delhi", "Dwarka", "Sector 12", 28.592, 77.04], ["Delhi", "Connaught Place", "Inner Circle", 28.631, 77.217], ["Delhi", "Connaught Place", "Janpath", 28.625, 77.218], ["Pune", "Koregaon Park", "Lane 5", 18.536, 73.893], ["Pune", "Koregaon Park", "North Main Road", 18.54, 73.9], ["Pune", "Kothrud", "Karve Road", 18.503, 73.817], ["Pune", "Kothrud", "Paud Road", 18.507, 73.805], ["Kolkata", "Salt Lake", "Sector I", 22.586, 88.412], ["Kolkata", "Salt Lake", "Sector V", 22.573, 88.432], ["Kolkata", "Park Street", "Park Street", 22.553, 88.352], ["Kolkata", "Park Street", "Camac Street", 22.546, 88.354], ["Ahmedabad", "Navrangpura", "CG Road", 23.031, 72.559], ["Ahmedabad", "Navrangpura", "Stadium Road", 23.039, 72.566], ["Ahmedabad", "Satellite", "Jodhpur", 23.01, 72.528], ["Ahmedabad", "Satellite", "Prahlad Nagar", 23.012, 72.511], ["Surat", "Adajan", "Adajan Gam", 21.194, 72.795], ["Surat", "Adajan", "Pal", 21.197, 72.77], ["Surat", "Vesu", "VIP Road", 21.142, 72.77], ["Surat", "Vesu", "Althan", 21.15, 72.8], ["Agra", "Tajganj", "Fatehabad Road", 27.162, 78.04], ["Agra", "Tajganj", "Basai", 27.16, 78.03], ["Agra", "Civil Lines", "Civil Lines", 27.2, 78.005], ["Agra", "Civil Lines", "Sanjay Place", 27.199, 78.006]];
+  var GEO_POINTS = [
+    ["Cairo", "New Cairo", "Fifth Settlement", 30.008, 31.428], ["Cairo", "New Cairo", "First Settlement", 30.059, 31.450], ["Cairo", "New Cairo", "Rehab", 30.058, 31.491],
+    ["Cairo", "Maadi", "Degla", 29.960, 31.262], ["Cairo", "Maadi", "Sarayat", 29.963, 31.249], ["Cairo", "Maadi", "Old Maadi", 29.957, 31.256],
+    ["Cairo", "Zamalek", "North Zamalek", 30.069, 31.220], ["Cairo", "Zamalek", "South Zamalek", 30.057, 31.223],
+    ["Cairo", "Heliopolis", "Korba", 30.090, 31.322], ["Cairo", "Heliopolis", "Almaza", 30.084, 31.343],
+    ["Giza", "Sheikh Zayed", "District 1", 30.044, 30.982], ["Giza", "Sheikh Zayed", "District 2", 30.050, 30.975], ["Giza", "Sheikh Zayed", "Beverly Hills", 30.064, 30.986],
+    ["Giza", "6th of October", "District 1", 29.957, 30.928], ["Giza", "6th of October", "Hosary", 29.974, 30.946],
+    ["Alexandria", "Smouha", "Smouha", 31.214, 29.944], ["Alexandria", "Gleem", "Gleem", 31.240, 29.963], ["Alexandria", "Gleem", "San Stefano", 31.245, 29.967]
+  ];
   var SERVICE_RADIUS_KM = 30;
   var SLOTS = ["10:00 AM – 12:00 PM", "12:00 PM – 2:00 PM", "2:00 PM – 4:00 PM", "4:00 PM – 6:00 PM", "6:00 PM – 8:00 PM", "8:00 PM – 10:00 PM"];
 
@@ -120,12 +132,12 @@
   }
   function activeVouchers() { return voucherList().filter(function (v) { return !v.used; }).length; }
   var TIERS = [
-    { name: "Bronze", from: 0, perk: "1 point per ₹1" },
+    { name: "Bronze", from: 0, perk: "1 point per 1 EGP" },
     { name: "Silver", from: 1000, perk: "1.25× points" },
     { name: "Gold", from: 2500, perk: "1.5× points + free delivery" },
     { name: "Platinum", from: 5000, perk: "2× points + gifts" }
   ];
-  var USER = { first: "Priya", last: "Sharma", email: "priya.sharma@example.com", phone: "9876543210", birthday: "1995-01-01" };
+  var USER = { first: "Nour", last: "Sharma", email: "priya.sharma@example.com", phone: "9876543210", birthday: "1995-01-01" };
 
   /* ---- Store data: assets/store.js (OrderBase Generator) ---- */
   // Demo content (orders, demo cart, favourites, thank-you page) only ever uses products with real photos,
@@ -192,8 +204,8 @@
     setPoints: function (p) { persist("points", Math.max(0, Math.round(p))); emit("points"); },
     addresses: function () {
       return load("addresses", [
-        { id: "a1", label: "Home", name: "Priya Sharma", phone: "1000000000", city: "Mumbai", area: "Andheri", district: "Andheri West", street: "90th Street North, near Point 90 Mall", building: "12", floor: "3", apt: "8", type: "apartment", def: true },
-        { id: "a2", label: "Work", name: "Priya Sharma", phone: "1000000000", city: "Mumbai", area: "Bandra", district: "Bandra West", street: "Business park, Tower B", building: "B", floor: "5", apt: "502", type: "office", def: false }
+        { id: "a1", label: "Home", name: "Nour Hassan", phone: "1000000000", city: "Cairo", area: "New Cairo", district: "Fifth Settlement", street: "90th Street North, near Point 90 Mall", building: "12", floor: "3", apt: "8", type: "apartment", def: true },
+        { id: "a2", label: "Work", name: "Nour Hassan", phone: "1000000000", city: "Giza", area: "Sheikh Zayed", district: "District 2", street: "Business park, Tower B", building: "B", floor: "5", apt: "502", type: "office", def: false }
       ]);
     },
     setAddresses: function (a) { persist("addresses", a); emit("addresses"); },
@@ -621,21 +633,21 @@
     var info = INFO_NAV.map(function (n) { return '<a href="' + n[0] + '"' + (here.indexOf(n[0]) === 0 || (n[0] === "blog.html" && here.indexOf("blog-post.html") === 0) ? ' class="is-active"' : "") + ">" + n[1] + "</a>"; }).join("");
     var locMenu = '<div class="locmenu" data-locmenu>' +
       '<button type="button" class="locmenu__toggle" data-loc-toggle aria-haspopup="true" aria-expanded="false"><span class="locmenu__tag">Location</span>' + icon("truck", "i-18") +
-      '<span class="locmenu__text"><span data-loc-street>Street 9</span> <b data-loc-place>| Andheri, Mumbai</b></span></button>' +
+      '<span class="locmenu__text"><span data-loc-street>Street 9</span> <b data-loc-place>| New Cairo, Cairo</b></span></button>' +
       '<form class="locmenu__panel" data-loc-form>' +
       '<p class="locmenu__title">Choose your delivery location</p>' +
       '<p class="loc-gate-only locmenu__copy">Stock differs by branch: pick your area and we’ll only show what we can deliver to you.</p>' +
       '<p class="loc-hint" data-loc-hint hidden></p>' + geoRows(false) +
       '<button type="submit" class="btn btn--primary btn--block">Confirm location</button></form></div>';
     var locBar = '<div class="header__locbar"><div class="container"><button type="button" class="locbar" data-open="location">' + icon("truck", "i-18") +
-      '<span class="locbar__text"><small>Location</small> <b><span data-loc-street>Street 9</span> <span data-loc-place>| Andheri, Mumbai</span></b></span>' + icon("down", "i-16") + "</button></div></div>";
+      '<span class="locbar__text"><small>Location</small> <b><span data-loc-street>Street 9</span> <span data-loc-place>| New Cairo, Cairo</span></b></span>' + icon("down", "i-16") + "</button></div></div>";
     var cats = CATEGORIES.map(function (c) { var h = "shop.html?cat=" + c.slug; return '<a href="' + h + '"' + (h === here ? ' class="is-active"' : "") + ">" + c.name + "</a>"; }).join("");
     var quick = '<div class="quickmenu" data-quickmenu><button type="button" class="icon-btn" data-quick-toggle aria-haspopup="true" aria-expanded="false" aria-label="Quick links">' + icon("menu") + "</button>" +
       '<div class="quickmenu__panel"><p class="quickmenu__title">Quick links</p>' + INFO_NAV.map(function (n) { return '<a href="' + n[0] + '">' + n[1] + icon("right", "i-16") + "</a>"; }).join("") +
       '<hr><a href="my-account-orders.html">Track my order' + icon("right", "i-16") + '</a><a href="my-account.html">My account' + icon("right", "i-16") + "</a></div></div>";
     mount.outerHTML =
       '<div class="topbar"><div class="container topbar__inner"><p class="topbar__promo"><span>' + CONFIG.announcement + '</span><span aria-hidden="true">' + CONFIG.announcement + "</span></p>" +
-      '<a class="topbar__flash" href="shop.html?cat=pastries">' + icon("bolt", "i-16") + "<b>Flash sale</b><span>Up to 40% off · ends in</span>" + '<span class="countdown" data-countdown></span><u>Shop now</u></a>' +
+      '<a class="topbar__flash" href="shop.html?cat=gateaux">' + icon("bolt", "i-16") + "<b>Flash sale</b><span>Up to 40% off · ends in</span>" + '<span class="countdown" data-countdown></span><u>Shop now</u></a>' +
       '<nav class="topbar__links" aria-label="Information">' + info + "</nav></div></div>" +
       '<header class="header"><div class="container header__bar">' +
       '<button type="button" class="icon-btn hamburger mtoggle" data-menu-toggle aria-label="Open menu" aria-expanded="false" aria-controls="msheet">' +
@@ -793,9 +805,9 @@
       '<div class="footer__news"><div class="footer__news-copy"><h3>Subscribe to our newsletter</h3><p>New products and offers, straight to your inbox.</p></div>' +
       '<form data-demo-form="Thanks — you are subscribed!"><input class="input" type="email" required placeholder="Your email address" aria-label="Email" /><button class="btn btn--primary">Subscribe</button></form></div>' +
       '<div class="footer__cols"><div class="footer__brand">' + logoHTML() +
-      '<p class="footer__about">Monginis has been baking cakes and treats in India since 1956.</p>' +
-      '<div class="socials">' + "<a href=\"https://www.instagram.com/monginiscelebrations/\" target=\"_blank\" rel=\"noopener\" aria-label=\"Instagram\">" + icon("insta", "i-18") + "</a>" + "<a href=\"https://www.facebook.com/monginis/\" target=\"_blank\" rel=\"noopener\" aria-label=\"Facebook\">" + icon("fb", "i-18") + "</a>" + "</div></div>" +
-      col("Shop", [["shop.html","All products"],["shop.html?cat=cakes","Cakes"],["shop.html?cat=pastries","Pastries"],["shop.html?cat=savouries","Savouries"],["shop.html?cat=snacks-box","Snacks Box"]]) +
+      '<p class="footer__about">Monginis has baked for Egypt’s celebrations since 1993, with more than 120 shops across the country.</p>' +
+      '<div class="socials">' + "<a href=\"https://www.instagram.com/monginis_egypt/\" target=\"_blank\" rel=\"noopener\" aria-label=\"Instagram\">" + icon("insta", "i-18") + "</a>" + "<a href=\"https://www.facebook.com/MonginisEgypt\" target=\"_blank\" rel=\"noopener\" aria-label=\"Facebook\">" + icon("fb", "i-18") + "</a>" + "</div></div>" +
+      col("Shop", [["shop.html","All products"],["shop.html?cat=cake","Cakes"],["shop.html?cat=gateaux","Gateaux"],["shop.html?cat=3d-cakes","3D cakes"],["shop.html?cat=oriental-sweets","Oriental sweets"]]) +
       col("Account", [["my-account.html", "My account"], ["my-account-orders.html", "Orders"], ["my-account-wallet.html", "Wallet"], ["my-account-points.html", "Loyalty points"]]) +
       col("Help", [["faqs.html", "FAQs"], ["contact.html", "Contact us"], ["branches.html", "Branches"], ["returns.html", "Return policy"], ["terms.html", "Terms & conditions"], ["privacy.html", "Privacy policy"]]) +
       '</div><div class="footer__bottom"><span>© 2026 ' + CONFIG.brand + '. All rights reserved.</span><span class="pay-logos"><span>VISA</span><span>MC</span><span>MEEZA</span></span><span class="footer__credit">Web design &amp; development by <b>MitchDesigns</b></span></div></div>' +
@@ -815,7 +827,7 @@
       '<a href="my-account.html">' + icon("user") + "<span>Account</span></a>" +
       '<a href="my-account-favorites.html">' + icon("heart") + '<span>Favourites</span><span class="badge-count" data-fav-count></span></a>' +
       "</div>" +
-      '<button type="button" class="msheet__loc" data-open="location" data-mi style="--i:1">' + icon("truck", "i-20") + '<span class="msheet__loctext"><small>Deliver to</small><b><span data-loc-street>Street 9</span> <span data-loc-place>| Andheri, Mumbai</span></b></span>' + icon("right", "i-16") + "</button>" +
+      '<button type="button" class="msheet__loc" data-open="location" data-mi style="--i:1">' + icon("truck", "i-20") + '<span class="msheet__loctext"><small>Deliver to</small><b><span data-loc-street>Street 9</span> <span data-loc-place>| New Cairo, Cairo</span></b></span>' + icon("right", "i-16") + "</button>" +
       '<nav class="msheet__nav" aria-label="Shop"><ul class="msheet__cats">' +
       catNav().map(function (n, k) { return '<li data-mi style="--i:' + (k + 2) + '"><a href="' + n[0] + '">' + n[1] + icon("arrow", "i-18") + "</a></li>"; }).join("") + "</ul>" +
       '<ul class="msheet__pages">' + INFO_NAV.concat([["my-account-orders.html", "Track my order"]]).map(function (n, k) { return '<li data-mi style="--i:' + (k + 13) + '"><a href="' + n[0] + '">' + n[1] + "</a></li>"; }).join("") + "</ul></nav>" +
@@ -888,7 +900,7 @@
     // First visit: a one-time "Allow location" prompt. Detection snaps to the nearest district in
     // GEO_POINTS (no map API); every failure lands on the manual picker, and dismissing the picker
     // during that first visit accepts the default area, so an area is always resolved.
-    var DEFAULT_LOC = { city: "Mumbai", area: "Andheri", district: "Andheri West" };
+    var DEFAULT_LOC = { city: "Cairo", area: "New Cairo", district: "Fifth Settlement" };
     var locForms = $$("[data-loc-form]"), menu = $("[data-locmenu]");
     var geos = locForms.map(function (f) { return bindGeo(f); });
     function current() { return load("location", null) || DEFAULT_LOC; }
@@ -1878,7 +1890,7 @@
     $$("[data-sticky-price]").forEach(function (el) { el.textContent = money(p.price); });
     $("[data-p-fav]").dataset.fav = p.id;
     if (p.badge) { var b = $("[data-p-badge]"); b.textContent = p.badge; b.hidden = false; }
-    // Points you earn: 1 point per ₹1, times your tier's multiplier
+    // Points you earn: 1 point per EGP 1, times your tier's multiplier
     var mult = { Bronze: 1, Silver: 1.25, Gold: 1.5, Platinum: 2 }[tierOf().cur.name] || 1;
     $$("[data-p-points]").forEach(function (el) { el.textContent = Math.round(p.price * mult).toLocaleString(); });
     var shareBtn = $("[data-p-share]");
@@ -2062,7 +2074,7 @@
 
     // ---- Address mirror into "Deliver to my address" meta ----
     var geo = bindGeo($("[data-address-block]"), mirrorAddress);
-    geo.set("Mumbai", "Andheri", "Andheri West");
+    geo.set("Cairo", "New Cairo", "Fifth Settlement");
     function mirrorAddress() { setMeta("deliver", $("[data-address-block] [data-geo-area]").value + ", " + $("[data-address-block] [data-geo-district]").value); }
     mirrorAddress();
     // Saved address chips
@@ -2089,7 +2101,7 @@
       var isNew = b.dataset.addr === "new", lbl = $("[data-addr-label]");
       $("[data-addr-form]").hidden = !isNew;
       if (isNew) { $("input", lbl).value = ""; setTimeout(function () { $("input", lbl).focus({ preventScroll: true }); }, 60); }
-      if (b.dataset.addr === "new") fillAddress({ city: "Mumbai", area: "Andheri", district: "Andheri West" });
+      if (b.dataset.addr === "new") fillAddress({ city: "Cairo", area: "New Cairo", district: "Fifth Settlement" });
       else fillAddress(Store.addresses()[+b.dataset.addr]);
     });
     var def = Store.addresses().filter(function (a) { return a.def; })[0];
@@ -2393,7 +2405,7 @@
   Pages.thankyou = function () {
     var o = Store.lastOrder();
     if (!o) {
-      o = { id: "100245", totals: { sub: 1250, delivery: 0, discount: 125, walletUsed: 0, total: 1125 }, payment: "Cash on delivery", ship: "Delivery — Andheri West, Mumbai", when: "Instant delivery", lines: [{ id: (SHOWCASE[0] || PRODUCTS[0]).id, qty: 1, v: "" }], email: USER.email };
+      o = { id: "100245", totals: { sub: 1250, delivery: 0, discount: 125, walletUsed: 0, total: 1125 }, payment: "Cash on delivery", ship: "Delivery — New Cairo, Fifth Settlement", when: "Instant delivery", lines: [{ id: (SHOWCASE[0] || PRODUCTS[0]).id, qty: 1, v: "" }], email: USER.email };
     }
     if (o.when === "As soon" + " as possible") o.when = "Instant delivery"; // orders saved before the rename
     $$("[data-ty-id]").forEach(function (el) { el.textContent = "#" + o.id; });
@@ -2436,7 +2448,7 @@
         if (bad) { bad.reportValidity(); return; }
         if (digits(phone.value).length < 9) return fail("Enter a valid mobile number.", phone);
         err.hidden = true;
-        $("[data-otp-target]", flow).textContent = (cc ? cc.value : "+91") + " " + phone.value.trim();
+        $("[data-otp-target]", flow).textContent = (cc ? cc.value : "+20") + " " + phone.value.trim();
         boxes.forEach(function (b) { b.value = ""; b.classList.remove("is-filled"); });
         show("code"); countdown(); sync();
         toast("We sent a 6-digit code to your phone");
@@ -2968,7 +2980,7 @@
     "high protein": "Meals and snacks that actually keep you full.",
     "low carb": "Carbs counted, flavour kept.",
     "clean ingredients": "Short labels and ingredients you can read.",
-    "since 1956": "Part of India's celebrations for generations."
+    "since 1993": "Part of Egypt's celebrations since 1993."
   };
   function aboutPop() {
     var root = $("[data-ab-pop]"), OS = window.OB_STORE || {}, st = OS.story || null;
